@@ -2,7 +2,7 @@
 
 **Summary**: An alternative construction for the general quadratic $Az^2 + Bz + C = 0$ via the intersection of two circles (§492, figure 99). The subtraction of the two circle equations is linear, so the eliminant is again quadratic in $z$. Euler treats this as an aside — line-plus-circle (see [[quadratic-by-line-and-circle]]) is the preferred construction because it has fewer free parameters and the [[intersection-product-degree-bound|degree bound]] of two circles ($2 \times 2 = 4$) is wasted on a quadratic.
 
-**Sources**: `raw/chapter20.pdf` (§492); figure 99 in `raw/figures99-102.pdf`.
+**Sources**: `chapter20` (§492); figure 99 in `figures99-102`.
 
 **Last updated**: 2026-05-12.
 

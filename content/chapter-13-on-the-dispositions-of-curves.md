@@ -2,7 +2,7 @@
 
 **Summary**: The local counterpart to [[chapter-12-on-the-investigation-of-the-configuration-of-curves|chapter 12]]. To study how a curve behaves near a chosen point $M = (p, q)$, Euler translates the origin to $M$ via $x = p + t$, $y = q + u$ and reads the local picture off the lowest non-vanishing homogeneous form in $(t, u)$. Linear form $At + Bu = 0$ → tangent. Quadratic form $Ct^2 + Dtu + Eu^2 = 0$ governs double points, with $D^2 - 4CE$ partitioning them into conjugate point / node / tangent contact. Cubic, quartic, ... forms govern triple, quadruple, ... points. Synthetically, a curve has a $k$-fold point at $M$ iff its equation has the form $\sum P_i(x-p)^{k-i}(y-q)^i = 0$, which forces order-by-multiplicity inequalities.
 
-**Sources**: `raw/chapter13.pdf` (§§285–302). Figures 55–60 (in `figures55-60.pdf`).
+**Sources**: `chapter13` (§§285–302). Figures 55–60 (in `figures55-60`).
 
 **Last updated**: 2026-05-07.
 

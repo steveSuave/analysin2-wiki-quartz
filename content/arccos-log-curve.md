@@ -2,7 +2,7 @@
 
 **Summary**: §525. The §511 curve $y = \cos\log x$ inverted, written as $\arccos y = \log z$ or $z = e^{\arccos y}$. Combines logarithms and circular arcs. The axis is met at $AD = e^{\pi/2}, AD^1 = e^{3\pi/2}, \ldots$ (geometric progression). The curve oscillates and is tangent to two axis-parallel lines at points $E, F$ also in geometric progression. **Asymptote is the finite interval $BC$**, not an infinite line — a non-algebraic phenomenon. Drawn as figure 107.
 
-**Sources**: chapter21.pdf §525, figures106-108.pdf (figure 107).
+**Sources**: chapter21 §525, figures106-108 (figure 107).
 
 **Last updated**: 2026-05-12
 
@@ -36,7 +36,7 @@ Converging to $A$ as $n \to \infty$. These are also a geometric progression, wit
 
 **The remarkable asymptote.** As $y$ oscillates and the curve loses amplitude (it doesn't, actually — the $\cos$ stays bounded between $\pm 1$, but the *spacing* of axis crossings grows geometrically), the inflections approach the interval $BC$ at distance $\pm 1$ from the axis:
 
-> Furthermore, the infinite number of inflections of the curve approach the line $BC$ and finally they move into that line. A particular characteristic of this curve is that the asymptote is not an infinite straight line, but the **finite interval $BC$**. This property of the curve keeps it from being an algebraic curve. (source: chapter21.pdf, §525)
+> Furthermore, the infinite number of inflections of the curve approach the line $BC$ and finally they move into that line. A particular characteristic of this curve is that the asymptote is not an infinite straight line, but the **finite interval $BC$**. This property of the curve keeps it from being an algebraic curve. (source: chapter21, §525)
 
 The "asymptote" is a finite segment — a striking phenomenon that no algebraic curve can exhibit (where asymptotes are full lines or curves).
 

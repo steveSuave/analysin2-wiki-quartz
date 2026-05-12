@@ -2,7 +2,7 @@
 
 **Summary**: The **product** of the two ordinate roots of a conic's equation, $PM \cdot PN = (\delta x^2 + \beta x + \alpha)/\zeta$, factors as $\frac{\delta}{\zeta}(x - AE)(x - AF) = \frac{\delta}{\zeta}\, PE \cdot PF$, where $AE, AF$ are the abscissas at which the axis cuts the curve. Hence for *any* two transverse-chord systems on the same conic, $\frac{PM\cdot PN}{PE\cdot PF}$ is a fixed constant — the conic's "rectangle ratio" (§§92–93). When the chord becomes a tangent, $PM \cdot PN \to PC^2$, giving the tangent rectangle property $\frac{PC^2}{PM\cdot PN} = \frac{pC^2}{pm\cdot pn}$ (§94). Iterating with inscribed quadrilaterals and trapezia (§§96–99) produces the classical projective property that $\frac{MP\cdot MQ}{MR\cdot MS}$ is constant for any point $M$ on the curve — **the property Newton calls upon throughout the *Principia***.
 
-**Sources**: chapter5.pdf §§92–100, figures19-22.pdf (figures 19, 20, 21, 22), figures23-25.pdf (figures 23, 24)
+**Sources**: chapter5 §§92–100, figures19-22 (figures 19, 20, 21, 22), figures23-25 (figures 23, 24)
 
 **Last updated**: 2026-04-25
 
@@ -31,7 +31,7 @@ $$\frac{PM \cdot PN}{PE \cdot PF} = \frac{pm \cdot pn}{pe \cdot pf} = \frac{\del
 By symmetry of the role "axis vs. ordinate," taking a different chord direction as axis:
 $$\frac{PM\cdot PN}{PE\cdot PF} = \frac{pm\cdot pn}{pe\cdot pf} = \frac{qM\cdot qN}{qe\cdot qf} = \frac{rm\cdot rn}{re\cdot rf}.$$
 
-> This is our second general property of a second order line. (source: chapter5.pdf, §93)
+> This is our second general property of a second order line. (source: chapter5, §93)
 
 The first general property is the diameter property (sum of roots → bisection locus, see [[diameter-of-conic]]); this is the second.
 
@@ -42,7 +42,7 @@ When the two points $M, N$ on the curve coincide, the chord becomes the tangent 
 Apply §93 with the chord through $C$ tangent and another transverse chord:
 $$\frac{PC^2}{PM\cdot PN} = \frac{pC^2}{pm\cdot pn}.$$
 
-> If $MN$ is any ordinate which is extended to the tangent and meets it with a given angle, then the ratio of the square of the straight line $CP$ to the rectangle $PM \cdot PN$ is always constant. (source: chapter5.pdf, §94)
+> If $MN$ is any ordinate which is extended to the tangent and meets it with a given angle, then the ratio of the square of the straight line $CP$ to the rectangle $PM \cdot PN$ is always constant. (source: chapter5, §94)
 
 ## Equation along a diameter (§95)
 
@@ -65,7 +65,7 @@ for *any* point $M$ of the curve, where $MP, MQ, MR, MS$ are the segments from $
 
 ## The general projective form (§99, figure 23)
 
-> Let $A, B, C, D$ be any four points on a second order line, and let the points be joined by straight lines to form the inscribed trapezium $ABDC$. We will deduce from what has gone before the property of conic sections. That is, if from any point $M$ of the curve, the straight lines $MP, MQ, MR$, and $MS$ are drawn so as to meet the four sides of the trapezium with the same angle, then the products of the lengths of the two lines to opposite sides are always in a constant ratio. (source: chapter5.pdf, §99)
+> Let $A, B, C, D$ be any four points on a second order line, and let the points be joined by straight lines to form the inscribed trapezium $ABDC$. We will deduce from what has gone before the property of conic sections. That is, if from any point $M$ of the curve, the straight lines $MP, MQ, MR$, and $MS$ are drawn so as to meet the four sides of the trapezium with the same angle, then the products of the lengths of the two lines to opposite sides are always in a constant ratio. (source: chapter5, §99)
 
 Concretely: pick any four points $A, B, C, D$ on the conic; their joining lines form an inscribed trapezium with four sides. From any other point $M$ on the conic, drop four lines to the four sides — all at the same fixed angle to those sides. Call the foot-of-perpendicular distances $MP, MQ, MR, MS$. Then
 $$\frac{MP \cdot MQ}{MR \cdot MS} = \text{const}$$
@@ -89,7 +89,7 @@ This is also why the projective form (§99) is unavoidable: any algebraic locus 
 
 ## Connection to Newton's *Principia*
 
-The rectangle-ratio property is the hinge on which Newton hangs his geometric proofs of Kepler's laws. Euler will say so explicitly when he reaches the tangent-construction theorem $AK\cdot BL = CE^2$ (§122; see [[tangent-properties-conic]]): "These are the main properties of conic sections from which NEWTON found the solution to many important problems in his *Principia*" (source: chapter5.pdf, §122). The §99 form is the most general statement; the §94, §122 forms are the specializations Newton actually applies.
+The rectangle-ratio property is the hinge on which Newton hangs his geometric proofs of Kepler's laws. Euler will say so explicitly when he reaches the tangent-construction theorem $AK\cdot BL = CE^2$ (§122; see [[tangent-properties-conic]]): "These are the main properties of conic sections from which NEWTON found the solution to many important problems in his *Principia*" (source: chapter5, §122). The §99 form is the most general statement; the §94, §122 forms are the specializations Newton actually applies.
 
 ## Figures
 

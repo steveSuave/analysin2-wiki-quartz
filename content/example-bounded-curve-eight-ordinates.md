@@ -2,7 +2,7 @@
 
 **Summary**: §284 worked example for the configuration program. Euler considers $2y = \pm\sqrt{6x - x^2} \pm \sqrt{6x + x^2} \pm \sqrt{36 - x^2}$, which gives eight values of the ordinate at every abscissa in $[0, 6]$ (the interval where all three radicands are nonnegative). A six-column table from $x = 0$ to $x = 6$ in unit steps yields enough sample points to draw figure 54: a bounded figure-eight-like configuration in two pieces, with two cusps at the $x = 0$ and $x = 6$ extremes and four self-intersections.
 
-**Sources**: `raw/chapter12.pdf` (§284). Figure 54 (in `figures51-54.pdf`).
+**Sources**: `chapter12` (§284). Figure 54 (in `figures51-54`).
 
 **Last updated**: 2026-05-04.
 

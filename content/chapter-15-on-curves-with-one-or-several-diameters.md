@@ -2,7 +2,7 @@
 
 **Summary**: An invariant-theoretic classification of algebraic curves with symmetry (§§336–363). The chapter generalizes the diameter / center theory of [[chapter-5-on-second-order-lines]] from conics to all orders. **Reflective symmetry** — a diameter — corresponds to even powers of one coordinate in the equation $Z(x, y) = 0$. **Point symmetry** — a center $C$ — corresponds to invariance under $(x, y) \mapsto (-x, -y)$, which decomposes into two cases: all homogeneous parts of even degree (curve has diameters too) or all of odd degree (curve has only the center, "alternately equal"). **$n$ diameters** must concur at a common center, separated by equal angles $\pi/n$, alternating in two kinds — a rational fraction of $\pi$ is mandatory, since otherwise the symmetries multiply infinitely and force the circle. The closed-form description uses *polar coordinates* $(z, s)$ centered at $C$: a curve with $n$ diameters has $z$ depending on $s$ only through $\cos ns$, equivalently on rectangular coordinates through $x^2 + y^2$ and the "Chebyshev real part" $T_n(x, y) = \mathrm{Re}(x + iy)^n$. Without reflective symmetry (rotational only), $\sin ns$ also enters — giving the "$n$ equal parts but no diameter" family. A continuity argument shows these two families exhaust all algebraic curves with two or more similar and equal parts.
 
-**Sources**: `raw/chapter15.pdf` (§§336–363). Figures 68–76 (in `figures68-71.pdf`, `figures72-75.pdf`, `figures76-80.pdf`).
+**Sources**: `chapter15` (§§336–363). Figures 68–76 (in `figures68-71`, `figures72-75`, `figures76-80`).
 
 **Last updated**: 2026-05-11.
 

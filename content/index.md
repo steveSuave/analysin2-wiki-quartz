@@ -38,7 +38,7 @@ Table of contents for the *Introductio in analysin infinitorum* — Book II wiki
 
 ## Figures
 
-- [[figures]] — index of all 40 figure plates (Figures 1–149) converted from `raw/figures*.pdf`. Each plate is also embedded in the wiki pages that reference its figures.
+- [[figures]] — index of all 40 figure plates (Figures 1–149) converted from `figures*`. Each plate is also embedded in the wiki pages that reference its figures.
 
 ## Concepts
 
@@ -273,7 +273,3 @@ Table of contents for the *Introductio in analysin infinitorum* — Book II wiki
 - [[tangent-plane-to-surface]] — §§147–149, figure 149: build the tangent plane at $M$ from tangents to two perpendicular plane sections; subtangents $s, t$ give the trace slope $t/s$ and inclination $z\sqrt{s^2+t^2}/(st)$; normal direction $PV = z^2/s$, $NW = z^2/t$.
 - [[bezout-bound-surfaces]] — §150: $mn$ bound on the projection of intersection of surfaces of orders $m, n$. 3D lift of [[intersection-product-degree-bound]].
 - [[planar-intersection-condition]] — §§151–152: intersection lies in a plane iff a common linear relation $\alpha z + \beta y + \gamma x = f$ follows from both equations. Worked example: right cone $z^2 = x^2 + y^2$ and elliptic hyperboloid $z^2 = x^2 + 2y^2 - 2ax - a^2$ meet in the plane $z = x + a$. Closes Book II.
-
-## Meta
-
-- [[log]] — chronological record of wiki operations.

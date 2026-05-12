@@ -2,7 +2,7 @@
 
 **Summary**: §§116–118 of the Appendix on Surfaces. **Genus 1** of second-order surfaces — the only bounded genus. Canonical equation $Ap^2 + Bq^2 + Cr^2 = a^2$ with all three coefficients positive (figure 143). Three principal sections are ellipses with semiaxes $CA = a/\sqrt{A}, CB = a/\sqrt{B}, CD = a/\sqrt{C}$; once these three are known the surface is determined. Three species: **sphere** ($A = B = C$, all sections circles), **spheroid** prolate or oblate ($A = B$ or two coefficients equal, one principal section a circle), and the general **triaxial ellipsoid** (all three coefficients distinct).
 
-**Sources**: `raw/appendix5.pdf`, §§116–118. Figure 143 in `raw/figures142-144.pdf`.
+**Sources**: `appendix5`, §§116–118. Figure 143 in `figures142-144`.
 
 **Last updated**: 2026-05-12.
 
@@ -21,7 +21,7 @@ Setting one variable to zero gives the three principal sections (in figure 143):
 - $q = 0$: section $ADa$ is an ellipse $Ap^2 + Cr^2 = a^2$ with semiaxes $a/\sqrt{A}, a/\sqrt{C}$.
 - $p = 0$: section $BDb$ is an ellipse $Bq^2 + Cr^2 = a^2$ with semiaxes $a/\sqrt{B}, a/\sqrt{C}$.
 
-> When we know these three principal sections, or even their semiaxes ..., the nature of this solid is determined and known. This first genus of surfaces of the second order is usually called an ellipsoid, since the three principal sections are ellipses. (source: appendix5.pdf, §117)
+> When we know these three principal sections, or even their semiaxes ..., the nature of this solid is determined and known. This first genus of surfaces of the second order is usually called an ellipsoid, since the three principal sections are ellipses. (source: appendix5, §117)
 
 ## §117 — Three pairwise-perpendicular diametral planes
 
@@ -39,7 +39,7 @@ Three sub-cases of genus 1, classified by which axes coincide:
 
 Within the spheroid species, **prolate** means the unique axis is longer than the other two ($A < B$, i.e., football-shaped); **oblate** means it is shorter ($A > B$, i.e., M&M-shaped).
 
-> The third species consists of those solids in which the three coefficients are all unequal, and so these retain the general name of *ellipsoids*. (source: appendix5.pdf, §118)
+> The third species consists of those solids in which the three coefficients are all unequal, and so these retain the general name of *ellipsoids*. (source: appendix5, §118)
 
 ## Cross-references
 

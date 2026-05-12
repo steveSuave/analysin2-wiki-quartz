@@ -2,7 +2,7 @@
 
 **Summary**: §§40–44 of the Appendix on Surfaces. Three more genera characterized by the shape of cross-sections perpendicular to a coordinate axis. **Wallis's wedge-cone** (§40, figure 124): every section perpendicular to the $x$-axis is a triangle whose vertex slides along a fixed straight line $DT$ parallel to $AP$. **Right-triangle sections** (§41, figure 125): vertex slides on a curve $AT$. **Affine-section solids** (§§42–44, figure 126): adjacent sections related by an affine scaling rather than a similarity. Each is to the cone what the next dimension up of "shape constancy" allows.
 
-**Sources**: `raw/appendix2.pdf`, §§40–44. Figures 124–126 in `raw/figures124-127.pdf`.
+**Sources**: `appendix2`, §§40–44. Figures 124–126 in `figures124-127`.
 
 **Last updated**: 2026-05-12.
 
@@ -19,7 +19,7 @@ $$
 \frac{cy}{c - z} = P(x) .
 $$
 
-> This solid differs from a cone in that it is defined on the straight edge $DT$, while the cone is defined on a single point. If the base $AVB$ happens to be a circle, then the resulting solid is that which **Wallis** discussed and called a **wedge-cone**. (source: appendix2.pdf, §40)
+> This solid differs from a cone in that it is defined on the straight edge $DT$, while the cone is defined on a single point. If the base $AVB$ happens to be a circle, then the resulting solid is that which **Wallis** discussed and called a **wedge-cone**. (source: appendix2, §40)
 
 The wedge-cone is the cone with its vertex stretched into an edge — the simplest non-conical, non-cylindrical, axis-aligned solid.
 
@@ -30,7 +30,7 @@ $$
 Pz + Qy = PQ ,\qquad \frac{z}{Q} + \frac{y}{P} = 1 .
 $$
 
-When $y$ and $z$ each appear to first power only, the solid belongs to this genus (source: appendix2.pdf, §41).
+When $y$ and $z$ each appear to first power only, the solid belongs to this genus (source: appendix2, §41).
 
 ## §§42–44 — Affine-section solids (figure 126)
 

@@ -2,7 +2,7 @@
 
 **Summary**: The four-case enumeration that produces all sixteen species of third-order line, organized by the factor structure of the cubic principal member.
 
-**Sources**: `raw/chapter9.pdf` (§§223–235).
+**Sources**: `chapter9` (§§223–235).
 
 **Last updated**: 2026-04-30.
 

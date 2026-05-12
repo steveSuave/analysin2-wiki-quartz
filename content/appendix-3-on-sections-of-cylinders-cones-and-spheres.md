@@ -2,7 +2,7 @@
 
 **Summary**: Algebraic confirmation, surface by surface, of the classical Apollonian theorem that every plane section of a cone is a conic. Worked through for the three elementary quadric solids — cylinder, cone, sphere — using the [[oblique-plane-section-method]] of chapter 2 §§47–50. Climax is the §64 *Theorem*: for any plane $\phi$-inclined to the base of a cylinder, the product of the conjugate semiaxes of the elliptical section equals the product of the base semiaxes divided by $\cos\phi$. The cone gets the parabola/ellipse/hyperbola trichotomy by sign of $\cos^2\phi - m^2\sin^2\phi$, with the §74 subcontrary-circle condition. The sphere gives a circle in every section, radius $\sqrt{a^2 - f^2\sin^2\phi}$.
 
-**Sources**: `raw/appendix3.pdf`, §§52–85. Figures 130–139 in `raw/figures128-130.pdf` and `raw/figures131-132.pdf`, `raw/figures133-134.pdf`, `raw/figures135-137.pdf`, `raw/figures138-141.pdf`.
+**Sources**: `appendix3`, §§52–85. Figures 130–139 in `figures128-130` and `figures131-132`, `figures133-134`, `figures135-137`, `figures138-141`.
 
 **Last updated**: 2026-05-12.
 

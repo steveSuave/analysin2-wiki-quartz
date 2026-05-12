@@ -2,7 +2,7 @@
 
 **Summary**: Every second-order line, written about its [[principal-axes-and-foci|orthogonal diameter]] as $y^2 = \alpha + \beta x + \gamma x^2$, falls into exactly one of three genera according to the sign of $\gamma$: hyperbola ($\gamma > 0$, four infinite branches), ellipse ($\gamma < 0$, fully bounded), parabola ($\gamma = 0$, the limit case with two infinite branches). The criterion is *behavior at infinity*: how many branches escape to $|x| = \infty$.
 
-**Sources**: chapter6.pdf §§131-137
+**Sources**: chapter6 §§131-137
 
 **Last updated**: 2026-04-26
 
@@ -10,13 +10,13 @@
 
 ## Why a classification?
 
-[[chapter-5-on-second-order-lines]] developed every property that *all* conics share — diameter, center, conjugate diameters, tangent rectangles, principal axes, focal polar equation — without distinguishing one species from another. But conics nevertheless "can be quite different from each other" as curves (source: chapter6.pdf, §131), so it is convenient to assign them to genera and study what is proper to each.
+[[chapter-5-on-second-order-lines]] developed every property that *all* conics share — diameter, center, conjugate diameters, tangent rectangles, principal axes, focal polar equation — without distinguishing one species from another. But conics nevertheless "can be quite different from each other" as curves (source: chapter6, §131), so it is convenient to assign them to genera and study what is proper to each.
 
 Euler is careful (§133) to note that not every change in the constants $\alpha, \beta, \gamma$ produces a change in genus or species. Translation of the origin shifts $\alpha, \beta$ without changing the curve's shape; magnification (as for circles of different radii) changes magnitude but not shape. So the classification must look past these inessential variations.
 
 ## The set-up
 
-Choose an [[principal-axes-and-foci|orthogonal diameter]] as the axis of abscissas (always possible for a conic). Then because each abscissa $x$ has two ordinates $\pm y$, the equation simplifies to (source: chapter6.pdf, §132):
+Choose an [[principal-axes-and-foci|orthogonal diameter]] as the axis of abscissas (always possible for a conic). Then because each abscissa $x$ has two ordinates $\pm y$, the equation simplifies to (source: chapter6, §132):
 
 $$y^2 = \alpha + \beta x + \gamma x^2.$$
 
@@ -38,7 +38,7 @@ Three free constants $\alpha, \beta, \gamma$ remain.
 | Parabola | $\gamma = 0$ | 2 | no |
 | Ellipse | $\gamma < 0$ | 0 | yes |
 
-(source: chapter6.pdf, §137)
+(source: chapter6, §137)
 
 ## Notable points
 

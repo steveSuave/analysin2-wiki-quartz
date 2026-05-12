@@ -2,7 +2,7 @@
 
 **Summary**: Problem V of chapter 22 (§535, figure 115). From a point $A$ on the unit circle, draw two chords $AB$ and $AC$ that together cut the disk into three equal-area pieces. The defining equation $s - \sin s = 120^\circ$ reduces via $u = s - 120^\circ$ to $u = \sin(60^\circ - u)$, which [[false-position-method]] solves at $u = 29^\circ\ 16'\ 27''$.
 
-**Sources**: `raw/chapter22.pdf`, §535. Figure 115 (`raw/figures115-118.pdf` p. 493).
+**Sources**: `chapter22`, §535. Figure 115 (`figures115-118` p. 493).
 
 **Last updated**: 2026-05-12.
 

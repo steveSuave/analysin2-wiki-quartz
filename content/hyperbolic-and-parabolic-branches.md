@@ -2,7 +2,7 @@
 
 **Summary**: The §218 dichotomy that closes [[chapter-8-concerning-asymptotes]] and the entire asymptotic theory of Book II. After the multiplicity-by-multiplicity catalogue of chapters 7 and 8, every infinite branch of an algebraic curve falls into exactly one of two classes. *Hyperbolic* branches converge to a straight-line asymptote — typified by the [[hyperbola]] — and have asymptotic equations $u^j = A/t^k$ for positive integers $j, k$. *Parabolic* branches do not converge to any straight line — typified by the [[parabola]] — and have asymptotic equations $u^j = A t^k$. Each class contains infinitely many species, indexed by the integer pair $(j, k)$. Each species generally produces two branches at infinity, but with a parity caveat: when both $j$ and $k$ are even, the equation may have no real solution (no branches) or two distinct real solutions (four branches).
 
-**Sources**: chapter8.pdf (§218).
+**Sources**: chapter8 (§218).
 
 **Last updated**: 2026-04-28
 

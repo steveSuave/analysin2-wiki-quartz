@@ -2,7 +2,7 @@
 
 **Summary**: From [[tangent-by-translation|the linear truncation]] $At + Bu = 0$ at the point $M = (p, q)$, the **subtangent** $PT = -Bq/A$ is the segment on the axis from $P$ (foot of ordinate at $M$) to $T$ (where the tangent meets the axis). Dropping the normal at $M$ to the axis (rectangular coordinates) gives the **subnormal** $PN = -Aq/B$, with $PN = PM^2/PT$. Tangent length $MT = \sqrt{PT^2 + PM^2}$ and normal length $MN = (PM/PT)\sqrt{PT^2 + PM^2}$. Three worked examples: the parabola yields $PT = 2p$ (recovering [[parabola|chapter 6's $PT = 2x$]]); the ellipse yields $PT = -(a^2 - p^2)/p$; a third-order seventh-species cubic yields $PT = 2p^2q^2/(ap^2 - c)$.
 
-**Sources**: `raw/chapter13.pdf` (§§289, 292). Figures 55, 59, 60 (in `figures55-60.pdf`).
+**Sources**: `chapter13` (§§289, 292). Figures 55, 59, 60 (in `figures55-60`).
 
 **Last updated**: 2026-05-07.
 

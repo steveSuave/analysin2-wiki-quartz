@@ -2,7 +2,7 @@
 
 **Summary**: §§139–146 of the Appendix on Surfaces. **A tangency is nothing but the coincidence of two intersections** — read off when the projection eliminant from [[intersection-of-two-surfaces]] has a double root or a perfect-square factor. Three types: single tangent point (eliminant has a single doubled root), tangency along a curve (eliminant divisible by a perfect square), or tangency in two points (four complex factors). Worked examples: **sphere-plane tangency** at $f = a\sqrt{\alpha^2 + \beta^2 + \gamma^2}$ (§§140–141), and **cone-sphere tangency** along a circle for the right cone with $f = a\sqrt{1+n}$ (§§143–146).
 
-**Sources**: `raw/appendix6.pdf`, §§139–146.
+**Sources**: `appendix6`, §§139–146.
 
 **Last updated**: 2026-05-12.
 
@@ -10,7 +10,7 @@
 
 ## §139 — Tangency = coincident intersections
 
-> If for a projection of this kind, we obtain an equation which has two equal roots. The reason for this is that a tangency is nothing but the coincidence of two intersections. (source: appendix6.pdf, §139)
+> If for a projection of this kind, we obtain an equation which has two equal roots. The reason for this is that a tangency is nothing but the coincidence of two intersections. (source: appendix6, §139)
 
 When two surfaces *just touch* without crossing, two of their normally-distinct intersection points coalesce. Algebraically: the projection eliminant has a double root at the tangency point.
 
@@ -36,13 +36,13 @@ $$
 \boxed{\quad (z, y, x) = \frac{a}{\sqrt{\alpha^2 + \beta^2 + \gamma^2}}(\gamma, \beta, \alpha). \quad}
 $$
 
-> This formula can be proved in elementary geometry where the tangent plane of a sphere is treated. (source: appendix6.pdf, §141)
+> This formula can be proved in elementary geometry where the tangent plane of a sphere is treated. (source: appendix6, §141)
 
 Geometrically: the plane is tangent when its signed distance from the origin equals the sphere's radius, with tangent point along the plane normal.
 
 ## §142 — General tangency rule
 
-> First we use the two equations to eliminate one of the variables. Then we determine whether the resulting equation can be written as the product of two linear factors set equal to zero. (source: appendix6.pdf, §142)
+> First we use the two equations to eliminate one of the variables. Then we determine whether the resulting equation can be written as the product of two linear factors set equal to zero. (source: appendix6, §142)
 
 Factor structure of the eliminant:
 

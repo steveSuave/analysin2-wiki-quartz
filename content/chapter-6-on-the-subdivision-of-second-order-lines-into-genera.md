@@ -2,7 +2,7 @@
 
 **Summary**: Having established in [[chapter-5-on-second-order-lines]] every property that all conics share, Euler now splits them into three genera by the sign of the leading coefficient $\gamma$ in the orthogonal-diameter form $y^2 = \alpha + \beta x + \gamma x^2$: **hyperbola** ($\gamma > 0$, four infinite branches), **ellipse** ($\gamma < 0$, bounded), **parabola** ($\gamma = 0$, two infinite branches). Each genus is then developed in turn — ellipse around the central form $y^2 = (b^2/a^2)(a^2 - x^2)$, parabola as the limit case $y^2 = 2cx$, hyperbola as the ellipse with $b^2 \to -b^2$, and the asymptotes of the hyperbola as tangents at infinity, leading to the asymptote-coordinate equation $xy = h^2$. Throughout, every property of one species is read off as the analogue or limit of properties of another, making the chapter a unified treatment rather than three independent treatises.
 
-**Sources**: chapter6.pdf, figures30-32.pdf, figures33-34.pdf
+**Sources**: chapter6, figures30-32, figures33-34
 
 **Last updated**: 2026-04-26
 

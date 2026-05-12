@@ -2,7 +2,7 @@
 
 **Summary**: §§47–50 (and again §§84–85) of the Appendix on Surfaces. The master substitution that converts a surface equation $F(x, y, z) = 0$ into the equation of its section by *any* plane. Two warm-ups (figures 128, 129) build to the full three-parameter rigid-motion substitution involving the perpendicular distance $f$ of the cutting plane from the axis, the angle $\theta$ the trace makes with the $AP$ axis, and the inclination $\phi$ of the cutting plane to the base plane $APQ$. **Algebraic surfaces have algebraic sections, of equal or lower total degree** (§50). This is the surface-level analogue of [[coordinate-transformations]] and underwrites the §51 universal-quadric-section theorem and every worked section in [[appendix-3-on-sections-of-cylinders-cones-and-spheres]].
 
-**Sources**: `raw/appendix2.pdf`, §§47–50. Repetition with figure 139 in `raw/appendix3.pdf`, §§84–85. Figures 128, 129 in `raw/figures128-130.pdf`. Figure 139 in `raw/figures138-141.pdf`.
+**Sources**: `appendix2`, §§47–50. Repetition with figure 139 in `appendix3`, §§84–85. Figures 128, 129 in `figures128-130`. Figure 139 in `figures138-141`.
 
 **Last updated**: 2026-05-12.
 
@@ -54,17 +54,17 @@ y = v\cos\phi\cos\theta - t\sin\theta - f ,\quad
 z = v\sin\phi .
 \quad}
 $$
-Substitute these for $x, y, z$ in the surface equation to obtain the equation of the section in $(t, v)$ (source: appendix2.pdf, §49).
+Substitute these for $x, y, z$ in the surface equation to obtain the equation of the section in $(t, v)$ (source: appendix2, §49).
 
 ## §50 — Algebraic sections of algebraic surfaces
 
-> If the equation for the solid is an algebraic equation in the three coordinates $x, y, z$, then all of its sections will also be algebraic. Furthermore, since the equation for the section in the coordinates $t$ and $v$ is obtained by substituting in the equation for the solid [the formulas above], it is clear that the variables $t$ and $v$ cannot appear with a total degree higher than the total degree of the original equation in $x, y, z$. It can happen, however, that the equation for a section may have a smaller total degree due to cancellations after the substitutions. (source: appendix2.pdf, §50)
+> If the equation for the solid is an algebraic equation in the three coordinates $x, y, z$, then all of its sections will also be algebraic. Furthermore, since the equation for the section in the coordinates $t$ and $v$ is obtained by substituting in the equation for the solid [the formulas above], it is clear that the variables $t$ and $v$ cannot appear with a total degree higher than the total degree of the original equation in $x, y, z$. It can happen, however, that the equation for a section may have a smaller total degree due to cancellations after the substitutions. (source: appendix2, §50)
 
 The total degree is **preserved or dropped**, never increased — the surface analogue of the [[degree-invariance]] theorem for plane curves.
 
 ## §§84–85 — Repetition in chapter 3 with figure 139
 
-Chapter 3 closes the appendix with a re-derivation of the same algorithm for the general arbitrary section (source: appendix3.pdf, §§84–85). With $AD = f$, $\angle ADE = \theta$, and $\phi$ the inclination of the cutting plane to the base:
+Chapter 3 closes the appendix with a re-derivation of the same algorithm for the general arbitrary section (source: appendix3, §§84–85). With $AD = f$, $\angle ADE = \theta$, and $\phi$ the inclination of the cutting plane to the base:
 $$
 x = f + t\cos\theta - u\sin\theta\cos\phi ,\quad
 y = t\sin\theta + u\cos\theta\cos\phi ,\quad
@@ -72,7 +72,7 @@ z = u\sin\phi .
 $$
 (The sign conventions differ slightly from §49 — the placement of the perpendicular $f$ relative to the origin moves between the two figures — but the structure is identical.)
 
-> This method is almost the same as that which we used before in section 50. (source: appendix3.pdf, §85)
+> This method is almost the same as that which we used before in section 50. (source: appendix3, §85)
 
 ## Cross-references
 

@@ -2,7 +2,7 @@
 
 **Summary**: Euler's algebraic algorithm for the tangent line to an algebraic curve at a point $M$. Substitute $x = p + t$, $y = q + u$ where $(p, q) = M$; constants cancel because $M$ lies on the curve; collect by total degree in $(t, u)$; keep only the first-degree truncation $At + Bu = 0$. As $t, u \to 0$ this straight line through $M$ coincides with the curve, so it is the tangent. The inclination is $u/t = -A/B$. Special cases: $A = 0$ → tangent parallel to the axis (figure 58); $B = 0$ → ordinate $PM$ is itself the tangent (figure 57).
 
-**Sources**: `raw/chapter13.pdf` (§§286–291). Figures 55, 57, 58 (in `figures55-60.pdf`).
+**Sources**: `chapter13` (§§286–291). Figures 55, 57, 58 (in `figures55-60`).
 
 **Last updated**: 2026-05-07.
 

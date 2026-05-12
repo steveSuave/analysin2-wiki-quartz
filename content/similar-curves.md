@@ -2,7 +2,7 @@
 
 **Summary**: Two curves are **similar** when their equations have the same form up to a common scaling of variables and parameter. Algebraically: $y$ is a first-degree homogeneous function of $x$ and the parameter $a$. Geometrically: homologous abscissas and ordinates scale by the same ratio, tangent angles are preserved, arcs scale linearly, areas quadratically, osculating radii linearly. The chapter-18 generalization of "all circles are similar" or "all parabolas are similar".
 
-**Sources**: `raw/chapter18.pdf` §§436–441, §§447–448; figures 88–89 in `raw/figures86-89.pdf`.
+**Sources**: `chapter18` §§436–441, §§447–448; figures 88–89 in `figures86-89`.
 
 **Last updated**: 2026-05-12.
 

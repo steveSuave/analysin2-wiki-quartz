@@ -2,7 +2,7 @@
 
 **Summary**: When [[tangent-by-translation|the linear truncation]] of the translated equation has both coefficients $A = B = 0$, the point $M$ is singular: no single tangent direction. The next non-vanishing homogeneous form classifies the singularity. Quadratic form $Ct^2 + Dtu + Eu^2 = 0$: $D^2 < 4CE$ → conjugate point (vanishing oval); $D^2 > 4CE$ → node (two distinct tangent directions, figure 56); $D^2 = 4CE$ → tangent contact (cusp/tacnode). Cubic form classifies triple points, quartic form quadruple points, and so on. This is the *jet-theoretic* counterpart to [[multiple-points-on-curves|chapter 12's discriminant-collision]] approach to the same taxonomy.
 
-**Sources**: `raw/chapter13.pdf` (§§293–298). Figure 56 (in `figures55-60.pdf`).
+**Sources**: `chapter13` (§§293–298). Figure 56 (in `figures55-60`).
 
 **Last updated**: 2026-05-07.
 

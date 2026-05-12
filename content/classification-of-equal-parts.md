@@ -2,7 +2,7 @@
 
 **Summary**: A completeness theorem for the chapter (§§361–363): every algebraic curve with two or more similar and equal parts is either (a) a curve with one or more diameters, classified by [[n-diameters-by-cos-ns]], or (b) a curve with several alternately equal parts but no diameter, classified by [[equal-parts-without-diameter]]. There is no third case. The proof is a continuity argument: if a putative equal-pair $OAa, OBb$ in figure 75 did *not* fit either classification, the law of continuity would force infinitely many such equal pairs — which is impossible for an algebraic curve.
 
-**Sources**: `raw/chapter15.pdf` (§§361–363); figures 75, 76 in `raw/figures72-75.pdf` and `raw/figures76-80.pdf`.
+**Sources**: `chapter15` (§§361–363); figures 75, 76 in `figures72-75` and `figures76-80`.
 
 **Last updated**: 2026-05-11.
 
@@ -21,7 +21,7 @@ The construction iterates indefinitely. The result is a sequence of equal arcs a
 
 Hence:
 
-> The curve is contained in those [classes] without a diameter which we have investigated. (source: chapter15.pdf, §361)
+> The curve is contained in those [classes] without a diameter which we have investigated. (source: chapter15, §361)
 
 ## Handling oblique placements (§§362–363, figure 76)
 
@@ -33,7 +33,7 @@ The construction: draw $AR, BS$ so that the angle $\angle OAR = \angle OBS = \tf
 
 The two classifications are therefore exhaustive:
 
-> It follows that absolutely all algebraic curves with two or more equal parts fall under the classification given in this chapter. (source: chapter15.pdf, §363)
+> It follows that absolutely all algebraic curves with two or more equal parts fall under the classification given in this chapter. (source: chapter15, §363)
 
 ## The dichotomy in summary
 

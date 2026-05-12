@@ -2,7 +2,7 @@
 
 **Summary**: Euler's 16 cubic species reduce all 72 of Newton's; the discrepancy comes entirely from Newton's added attention to bounded-region shape, which Euler proposes calling *varieties*.
 
-**Sources**: `raw/chapter9.pdf` (§§236, 238).
+**Sources**: `chapter9` (§§236, 238).
 
 **Last updated**: 2026-04-30.
 

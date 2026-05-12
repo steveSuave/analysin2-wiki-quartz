@@ -2,7 +2,7 @@
 
 **Summary**: Synthetic counterpart to [[singular-points-by-jet]]. A curve passes through $M = (p, q)$ iff its equation has the form $P(x-p) + Q(y-q) = 0$ with $P, Q$ polynomials in $x, y$ (and the linear factors $x - p$, $y - q$ irreducible against them). It has a $k$-fold point at $M$ iff the equation has the form $P_0(x-p)^k + P_1(x-p)^{k-1}(y-q) + \cdots + P_k(y-q)^k = 0$, i.e., is homogeneous of degree $k$ in the translated coordinates with polynomial coefficients. From these forms, order constraints follow via [[line-curve-intersection-bound|the chapter-4 line-intersection bound]]: cubics have at most one double point and *no* triple points; quartics have at most one triple point; fifth order is the minimum for a quadruple point; eighth order is the minimum for two quadruple points. Euler's stated bound for double points on order-$n$ curves is $r \leq n - 2$, an under-count for $n \geq 4$ relative to the modern Plücker bound $r \leq \binom{n-1}{2}$.
 
-**Sources**: `raw/chapter13.pdf` (§§299–302).
+**Sources**: `chapter13` (§§299–302).
 
 **Last updated**: 2026-05-07.
 

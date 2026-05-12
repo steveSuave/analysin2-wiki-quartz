@@ -2,7 +2,7 @@
 
 **Summary**: Euler's §237 catalogue of the simplest representative equation for each of the sixteen [[cubic-species-classification|cubic species]], together with the Newtonian species numbers each one subsumes.
 
-**Sources**: `raw/chapter9.pdf` (§237).
+**Sources**: `chapter9` (§237).
 
 **Last updated**: 2026-04-30.
 

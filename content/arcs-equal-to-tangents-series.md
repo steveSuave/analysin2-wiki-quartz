@@ -2,7 +2,7 @@
 
 **Summary**: Problem IX of chapter 22 (§§539–540). Find *all* arcs $s$ with $s = \tan s$. The first is $s = 0$; the next sits in the third quadrant just below $270^\circ$; further ones populate the fifth, seventh, ninth quadrants and so on. The countably-infinite family is parametrized by an integer $n$; Euler inverts the arctangent series to derive an explicit asymptotic expansion in $1/(2n+1)$, then tabulates the first ten arcs.
 
-**Sources**: `raw/chapter22.pdf`, §§539–540.
+**Sources**: `chapter22`, §§539–540.
 
 **Last updated**: 2026-05-12.
 

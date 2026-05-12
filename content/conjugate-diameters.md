@@ -2,7 +2,7 @@
 
 **Summary**: Two diameters $GI$ and $EF$ of a conic are called **conjugate** when each bisects all chords parallel to the other (§111). With the center as origin and any diameter as axis, the conic's equation is $y^2 = \alpha - \beta x^2$, and the chord through the center parallel to the ordinates — the diameter $EF$ with $CE = CF = \sqrt{\alpha}$ — is the conjugate of the axis diameter $GI$ with $CG = CI = \sqrt{\alpha/\beta}$. Under any oblique change of coordinates the conjugate-pair structure is preserved (§§112–115), and two metric invariants emerge: **the parallelogram circumscribed about any conjugate pair has constant area** $fg \sin q$ (§§116–117), and **the sum of squares of any pair of conjugate semidiameters is constant**, $CE^2 + CG^2 = CK^2 + CM^2$ (§§118–120).
 
-**Sources**: chapter5.pdf §§109–120, figures26-29.pdf (figures 26, 27)
+**Sources**: chapter5 §§109–120, figures26-29 (figures 26, 27)
 
 **Last updated**: 2026-04-25
 
@@ -28,7 +28,7 @@ Actually, by symmetry of the equation $y^2 = \alpha - \beta x^2$:
 
 Each diameter bisects all chords parallel to the *other*: this is the conjugate property.
 
-> These two diameters, $GI$ and $EF$, are related to each other in such a way that one bisects all chords parallel to the other. Because of this reciprocal property, these two diameters are called **CONJUGATE**. (source: chapter5.pdf, §111)
+> These two diameters, $GI$ and $EF$, are related to each other in such a way that one bisects all chords parallel to the other. Because of this reciprocal property, these two diameters are called **CONJUGATE**. (source: chapter5, §111)
 
 ## Tangents at the endpoints of a diameter (§111)
 
@@ -70,7 +70,7 @@ $$\text{Area of parallelogram on conjugate pair }(a, b) = \text{Area of parallel
 
 Geometrically: if we double each conjugate pair into a *full* diameter pair $G I, E F$ (or $g i, e f$) and circumscribe the parallelogram tangent to the conic at each endpoint (tangent at $G$ is parallel to $EF$, etc., by §111), the resulting parallelogram has area $4ab \sin(\text{angle})= 4fg\sin q$. So:
 
-> All parallelograms which are described around the pairs of conjugate diameters are equal to each other. (source: chapter5.pdf, §116)
+> All parallelograms which are described around the pairs of conjugate diameters are equal to each other. (source: chapter5, §116)
 
 This is one of the two classical metric invariants of a conic with a center.
 
@@ -86,7 +86,7 @@ $$\frac{CE^2 + CG^2}{CK^2 + CM^2} = \frac{CG^2}{CM^2}\cdot\frac{\sin q\,\sin(q+\
 Hence
 $$CE^2 + CG^2 = CK^2 + CM^2.$$
 
-> In any second order line the sum of the squares of two conjugate semidiameters is always constant. (source: chapter5.pdf, §119)
+> In any second order line the sum of the squares of two conjugate semidiameters is always constant. (source: chapter5, §119)
 
 This is the second classical metric invariant.
 

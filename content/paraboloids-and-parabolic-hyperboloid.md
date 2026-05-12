@@ -2,7 +2,7 @@
 
 **Summary**: §§123–125 of the Appendix on Surfaces. The two **paraboloid genera** in which one coefficient of the canonical form vanishes. **Genus 4** = elliptic paraboloid $Ap^2 + Bq^2 = ar$ (figure 146, both $A, B > 0$); sections perpendicular to the axis $AD$ are ellipses, sections containing it are parabolas. **Genus 5** = parabolic hyperboloid $Ap^2 - Bq^2 = ar$ (figure 147, opposite signs); first principal section is **two intersecting straight lines** $Ee, Ff$, the two perpendicular planes through which are **asymptotic planes**. Species at the boundary include the **parabolic cone** ($A = B$, round) and the **elliptic** / **hyperbolic cylinder** ($a = 0$).
 
-**Sources**: `raw/appendix5.pdf`, §§123–125. Figures 146, 147 in `raw/figures145-147.pdf`.
+**Sources**: `appendix5`, §§123–125. Figures 146, 147 in `figures145-147`.
 
 **Last updated**: 2026-05-12.
 
@@ -20,7 +20,7 @@ Ap^2 + Bq^2 = ar
 $$
 (absorbing $K, G, H$ into $r$). The center now lies at $r = \infty$.
 
-> In either case the center of the surface will lie on the axis $CD$ but at an infinite distance. (source: appendix5.pdf, §123)
+> In either case the center of the surface will lie on the axis $CD$ but at an infinite distance. (source: appendix5, §123)
 
 ## §124 — Genus 4: elliptic paraboloid (figure 146)
 
@@ -35,7 +35,7 @@ $$
 - $p = 0$: parabola $NAn$ with axis $AD$, equation $Bq^2 = ar$.
 - Section by $r = $ const: ellipse $Ap^2 + Bq^2 = $ const — every level perpendicular to axis $AD$ is an ellipse.
 
-> Since every section perpendicular to the axis $AD$ is an ellipse and every section containing this axis is a parabola, the solid of this genus is called an *elliptic paraboloid*. (source: appendix5.pdf, §124)
+> Since every section perpendicular to the axis $AD$ is an ellipse and every section containing this axis is a parabola, the solid of this genus is called an *elliptic paraboloid*. (source: appendix5, §124)
 
 **Species**:
 
@@ -52,7 +52,7 @@ $$
 
 **The two perpendicular planes** through $Ee$ and $Ff$ approach the surface at infinity — they are **asymptotic planes**. The surface has two asymptotic planes rather than an asymptotic cone — this is the genus-5 signature.
 
-> The surfaces belonging to this genus are called *parabolic hyperboloids* with two planes for an asymptote. (source: appendix5.pdf, §125)
+> The surfaces belonging to this genus are called *parabolic hyperboloids* with two planes for an asymptote. (source: appendix5, §125)
 
 The other two principal sections ($p = 0$ and $q = 0$) are parabolas as in genus 4.
 

@@ -2,7 +2,7 @@
 
 **Summary**: When the ordinate $y$, eliminated from two simultaneous curve equations, is an *irrational* function of the abscissa $z$, real roots of the resulting eliminant in $z$ need not correspond to real geometric intersections — the matching ordinate may be complex. Euler calls these *complex intersections*: algebraic phantoms of the elimination that vanish geometrically. The number of real roots of the eliminant therefore gives only an *upper bound* on the number of real intersections, with equality iff $y$ is expressible as a single-valued (non-irrational) function of $z$.
 
-**Sources**: `raw/chapter19.pdf` (§§466–473), `raw/figures94-98.pdf` (figure 96).
+**Sources**: `chapter19` (§§466–473), `figures94-98` (figure 96).
 
 **Last updated**: 2026-05-12.
 
@@ -15,11 +15,11 @@ After eliminating $y$ between two equations $F(z,y) = G(z,y) = 0$, one obtains a
 - **$y$ rational in $z$.** Each real root of $R(z) = 0$ yields a real ordinate via $y = \phi(z)$ with $\phi$ rational, so every real root corresponds to a true intersection.
 - **$y$ irrational in $z$.** The two ordinate values from each curve at a given $z$ may both be complex *and equal to each other*. Algebraically, $z$ then satisfies both equations; geometrically, no real point is created.
 
-> If it happens that the two complex values are equal, then there will be no true intersection. (source: chapter19.pdf, §466)
+> If it happens that the two complex values are equal, then there will be no true intersection. (source: chapter19, §466)
 
 Consequence (§468):
 
-> The number of real roots of the final equation in $z$ is not always the number of intersections. It can happen that there may be more roots than there are intersections, and there may be no intersections at all, even though there are two or more real roots $z$. Nevertheless, each intersection always provides a real root of $z$ in the final equation, and for this reason, there are always at least as many real roots as there are intersections. (source: chapter19.pdf, §468)
+> The number of real roots of the final equation in $z$ is not always the number of intersections. It can happen that there may be more roots than there are intersections, and there may be no intersections at all, even though there are two or more real roots $z$. Nevertheless, each intersection always provides a real root of $z$ in the final equation, and for this reason, there are always at least as many real roots as there are intersections. (source: chapter19, §468)
 
 Test: a real root $z_0$ gives a real intersection iff the corresponding $y$ is real; if $y$ is complex at $z_0$ the intersection is *complex* (i.e., nonexistent geometrically).
 

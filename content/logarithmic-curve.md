@@ -2,7 +2,7 @@
 
 **Summary**: §§512–515. The curve $y = ae^{x/b}$, or equivalently $x = b\log(y/a)$, with **constant subtangent** $b$ everywhere. Arithmetic progression in $x$ corresponds to geometric progression in $y$. The negative-$x$ axis is an asymptote. Drawn as figure 101.
 
-**Sources**: chapter21.pdf §§512–515, figures99-102.pdf (figure 101).
+**Sources**: chapter21 §§512–515, figures99-102 (figure 101).
 
 **Last updated**: 2026-05-12
 
@@ -56,7 +56,7 @@ $$PT = \frac{1}{\frac{1}{b} + \frac{u}{2b^2} + \frac{u^2}{6b^3} + \cdots}.$$
 
 As $u \to 0$, the line $NM$ becomes the tangent at $M$, and $PT \to b$.
 
-> **The logarithmic parameter $b$ is everywhere equal to the subtangent, which thus has constant length.** (source: chapter21.pdf, §514)
+> **The logarithmic parameter $b$ is everywhere equal to the subtangent, which thus has constant length.** (source: chapter21, §514)
 
 This is the *defining* property in the classical pre-calculus literature: any curve with constant subtangent is the logarithmic curve.
 

@@ -2,7 +2,7 @@
 
 **Summary**: §§506–508, 511. A curve is *transcendental* when its defining relation between $x$ and $y$ cannot be brought to polynomial form. Equivalently: $y$ is a transcendental function of $x$, or some exponent in the defining equation is neither integer nor a fraction — a *non-irrational* form is impossible. Complex exponents may produce real values.
 
-**Sources**: chapter21.pdf §§506–508, 511.
+**Sources**: chapter21 §§506–508, 511.
 
 **Last updated**: 2026-05-12
 
@@ -10,7 +10,7 @@
 
 ## Definition (§506)
 
-> A curve which is not algebraic is called transcendental. Hence a transcendental line, which is what such a curve is called, is defined to be one such that the relationship between the abscissa and the ordinate cannot be expressed by an algebraic equation. (source: chapter21.pdf, §506)
+> A curve which is not algebraic is called transcendental. Hence a transcendental line, which is what such a curve is called, is defined to be one such that the relationship between the abscissa and the ordinate cannot be expressed by an algebraic equation. (source: chapter21, §506)
 
 Equivalently, $y$ is a *transcendental function* of $x$. Examples already familiar from Book I:
 
@@ -24,7 +24,7 @@ Innumerably more than algebraic ones. Logarithms and circular arcs are only a fe
 
 ## The "non-irrational" criterion (§508)
 
-> An algebraic equation either is non-irrational, with only integral exponents, or is irrational, with fractional exponents. In the latter case the equation can always be expressed in non-irrational form. Any curve whose equation expressing the relation between the coordinates $x$ and $y$ is not non-irrational, or cannot be put into such a form, is always transcendental. (source: chapter21.pdf, §508)
+> An algebraic equation either is non-irrational, with only integral exponents, or is irrational, with fractional exponents. In the latter case the equation can always be expressed in non-irrational form. Any curve whose equation expressing the relation between the coordinates $x$ and $y$ is not non-irrational, or cannot be put into such a form, is always transcendental. (source: chapter21, §508)
 
 In modern terms: a curve is algebraic iff it is the zero locus of some polynomial $F(x, y) \in \mathbb{R}[x, y]$. Even irrational-looking equations like $y = \sqrt{x}$ rationalize to $y^2 = x$ — non-irrational. But if an exponent is irrational (e.g. $y = x^{\sqrt 2}$), no such rationalization is possible: the curve is transcendental. This produces the simplest sub-genus, the [[intercendental-curves]].
 

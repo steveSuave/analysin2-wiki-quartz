@@ -2,7 +2,7 @@
 
 **Summary**: §§509–510. Leibniz's term for the simplest sub-genus of [[transcendental-curves]]: those with irrational exponents, such as $y = x^{\sqrt 2}$. Algebraic approximations exist (orders 3, 7, 17, 41, 99, ...) but the curve itself has infinite order. Exact construction requires logarithms.
 
-**Sources**: chapter21.pdf §§509–510.
+**Sources**: chapter21 §§509–510.
 
 **Last updated**: 2026-05-12
 

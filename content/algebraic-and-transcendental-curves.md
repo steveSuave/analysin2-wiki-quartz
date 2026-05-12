@@ -2,7 +2,7 @@
 
 **Summary**: The principal division of continuous curves. A curve is *algebraic* (also called *geometric*) if $y$ is an algebraic function of $x$, i.e. the curve is cut out by a polynomial equation in $x$ and $y$; it is *transcendental* if the defining relation is transcendental.
 
-**Sources**: chapter1.pdf
+**Sources**: chapter1
 
 **Last updated**: 2026-05-12
 
@@ -10,7 +10,7 @@
 
 ## Definition (§15)
 
-> A curve will be algebraic if the ordinate $y$ is an algebraic function of the abscissa $x$, or, since the nature of the curve is expressed by an algebraic equation in the coordinates, this kind of curve is also accustomed to be called geometric. A transcendental curve is one whose nature is expressed by a transcendental equation in $x$ and $y$, or an equation in which $y$ is equal to a transcendental function [of] $x$. This is the principal division of continuous curves, whereby they are either algebraic or transcendental. (source: chapter1.pdf, §15)
+> A curve will be algebraic if the ordinate $y$ is an algebraic function of the abscissa $x$, or, since the nature of the curve is expressed by an algebraic equation in the coordinates, this kind of curve is also accustomed to be called geometric. A transcendental curve is one whose nature is expressed by a transcendental equation in $x$ and $y$, or an equation in which $y$ is equal to a transcendental function [of] $x$. This is the principal division of continuous curves, whereby they are either algebraic or transcendental. (source: chapter1, §15)
 
 ## Relation to Book I
 

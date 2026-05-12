@@ -2,7 +2,7 @@
 
 **Summary**: With the centre as origin and the principal axis as $x$-axis, the hyperbola has equation $y^2 = \frac{b^2}{a^2}(x^2 - a^2)$ — exactly the [[ellipse]] equation with $b^2$ replaced by $-b^2$. The curve has four branches going to infinity and no real conjugate axis; the foci $F, G$ on the principal axis at distance $\sqrt{a^2 + b^2}$ from the centre satisfy $GM - FM = 2a$ for every point $M$. The tangent at $M$ bisects the angle between the focal radii. Every other ellipse property transfers by the same $b^2 \mapsto -b^2$ substitution.
 
-**Sources**: chapter6.pdf §§153-157; figure 33 (in figures33-34.pdf)
+**Sources**: chapter6 §§153-157; figure 33 (in figures33-34)
 
 **Last updated**: 2026-04-26
 
@@ -14,7 +14,7 @@ A [[classification-of-conics|hyperbola]] has $\gamma > 0$ in $y^2 = \alpha + \be
 
 $$y^2 = \gamma x^2 - \gamma a^2 = \gamma(x^2 - a^2).$$
 
-The ordinate is imaginary for $|x| < a$, so the curve has **no points on the axis between $A$ and $B = (\pm a, 0)$**. For $|x| > a$ the ordinate grows continuously and reaches infinity, giving the four branches $AI, Ai, BK, Bk$ — the principal property of the hyperbola (source: chapter6.pdf, §153).
+The ordinate is imaginary for $|x| < a$, so the curve has **no points on the axis between $A$ and $B = (\pm a, 0)$**. For $|x| > a$ the ordinate grows continuously and reaches infinity, giving the four branches $AI, Ai, BK, Bk$ — the principal property of the hyperbola (source: chapter6, §153).
 
 ## No real conjugate axis; imaginary semiaxis $bi$ (§154)
 
@@ -38,7 +38,7 @@ so
 
 $$\boxed{\,GM - FM = 2a.\,}$$
 
-The **difference** of focal distances is constant and equal to the principal axis $AB = 2a$ — the hyperbolic counterpart of the ellipse's $FM + GM = 2a$ (source: chapter6.pdf, §154).
+The **difference** of focal distances is constant and equal to the principal axis $AB = 2a$ — the hyperbolic counterpart of the ellipse's $FM + GM = 2a$ (source: chapter6, §154).
 
 ## Tangent and the bisected focal angle (§155)
 
@@ -50,7 +50,7 @@ The crucial proportion is $FT/FM = a/x$ and $GT/GM = a/x$, so $FT/FM = GT/GM$ an
 
 $$\angle FMT = \angle GMT.$$
 
-The tangent at $M$ **bisects the angle $\angle FMG$ between the focal radii** (source: chapter6.pdf, §155). (For the ellipse the corresponding tangent bisects the *external* angle, since $FM + GM$ is constant; for the hyperbola, since $GM - FM$ is constant, the tangent bisects the *internal* angle. The reflection law in either case sends a focal ray off the curve through the other focus, with the appropriate inward/outward sign.)
+The tangent at $M$ **bisects the angle $\angle FMG$ between the focal radii** (source: chapter6, §155). (For the ellipse the corresponding tangent bisects the *external* angle, since $FM + GM$ is constant; for the hyperbola, since $GM - FM$ is constant, the tangent bisects the *internal* angle. The reflection law in either case sends a focal ray off the curve through the other focus, with the appropriate inward/outward sign.)
 
 The extended diameter $CM$ is the [[conjugate-diameters|oblique diameter]] bisecting every chord parallel to the tangent at $M$.
 
@@ -67,7 +67,7 @@ Erecting perpendiculars at the vertices $A, B$ to meet the tangent at $V, v$:
 
 $$AV = \frac{b^2(x - a)}{ay}, \qquad Bv = \frac{b^2(x + a)}{ay}, \qquad AV \cdot Bv = b^2.$$
 
-The product of the vertex-perpendicular intercepts equals $b^2 = FS \cdot Gs$ — **the four perpendiculars (two from foci, two from vertices) have the same constant rectangle**, an invariant generalising the ellipse identity (source: chapter6.pdf, §157).
+The product of the vertex-perpendicular intercepts equals $b^2 = FS \cdot Gs$ — **the four perpendiculars (two from foci, two from vertices) have the same constant rectangle**, an invariant generalising the ellipse identity (source: chapter6, §157).
 
 ## Notable points
 

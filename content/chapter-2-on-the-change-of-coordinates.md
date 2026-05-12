@@ -2,7 +2,7 @@
 
 **Summary**: Euler works out the full apparatus of planar coordinate transformations — translation, rotation, axis-swap, and their composition, plus the extension to oblique ordinates. The payoff is a pair of structural results: every curve has a single **general equation** containing four (or five, with obliquity) free parameters that specialize to every possible coordinate system, and the **degree of that equation is invariant** under all transformations, so different degrees mean different curves.
 
-**Sources**: chapter2.pdf
+**Sources**: chapter2
 
 **Last updated**: 2026-04-24
 
@@ -12,7 +12,7 @@
 
 Chapter 1 defined the coordinate apparatus but left two arbitrary choices — axis and origin — embedded in the equation of every curve. As a result, one curve has infinitely many equations, and it is not obvious when two equations describe the same curve. Chapter 2 answers both halves of that question: it gives the substitutions that generate all equations of a fixed curve, and it gives a decision procedure (plus a cheap necessary test) for equivalence.
 
-> Since by a change of axis or origin innumerable different equations express the nature of the same curve, all of these equations should be compared, so that when one is given, all of the others can be found. (source: chapter2.pdf, §24)
+> Since by a change of axis or origin innumerable different equations express the nature of the same curve, all of these equations should be compared, so that when one is given, all of the others can be found. (source: chapter2, §24)
 
 ## Structure of the chapter
 
@@ -20,7 +20,7 @@ Chapter 1 defined the coordinate apparatus but left two arbitrary choices — ax
 
 **§§25–28** — translation. Moving the origin along the axis substitutes $x \mapsto t - f$. Moving to a parallel axis additionally substitutes $y \mapsto u - g$. See [[coordinate-transformations]].
 
-**§§29–30** — axis swap. A new axis perpendicular to the old at the common origin simply exchanges the roles of abscissa and ordinate. Euler concludes that the two coordinates are on equal footing: "making no distinction which is called the abscissa or ordinate" (source: chapter2.pdf, §29). Sign-direction conventions for positive abscissas and positive ordinates are likewise free.
+**§§29–30** — axis swap. A new axis perpendicular to the old at the common origin simply exchanges the roles of abscissa and ordinate. Euler concludes that the two coordinates are on equal footing: "making no distinction which is called the abscissa or ordinate" (source: chapter2, §29). Sign-direction conventions for positive abscissas and positive ordinates are likewise free.
 
 **§§31–32** — rotation. A rotation by angle $q$ (with $\sin q = m$, $\cos q = n$, so $m^2 + n^2 = 1$) about the common origin uses the substitutions $x = mu + nt$, $y = nu - mt$.
 

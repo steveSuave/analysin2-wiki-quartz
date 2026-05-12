@@ -2,7 +2,7 @@
 
 **Summary**: §§129–130 of the Appendix on Surfaces. Brief preview of how the [[asymptotic-cone]] machinery extends to third-order and higher surfaces. The third-degree terms either factor (yielding asymptotic planes plus possibly an embedded second-order cone) or not (yielding a genuine third-order cone, of which there are many distinct species — far more variety than the single right/scalene split of second-order cones). Closing observation: **no third-order surface lies in a bounded region**, just as no third-order curve does.
 
-**Sources**: `raw/appendix5.pdf`, §§129–130.
+**Sources**: `appendix5`, §§129–130.
 
 **Last updated**: 2026-05-12.
 
@@ -19,7 +19,7 @@ $$
 - **No**: the third-degree expression itself is the third-order asymptotic cone. Setting it to zero gives a 3D cone (with vertex at origin) which the surface approaches at infinity.
 - **Yes**: factor into linear pieces — each real factor gives an **asymptotic plane**.
 
-> There are several different third order cones, and from this diversity we obtain several different genera. Although all second order cones are assigned to the same genus, there are right and scalene cones. Still, in the third order there is a much greater variety of cones. (source: appendix5.pdf, §129)
+> There are several different third order cones, and from this diversity we obtain several different genera. Although all second order cones are assigned to the same genus, there are right and scalene cones. Still, in the third order there is a much greater variety of cones. (source: appendix5, §129)
 
 ## §130 — Cases for the third-order homogeneous part
 
@@ -29,7 +29,7 @@ The third-degree expression has degree 3 as a polynomial. Over the reals, the po
 - **Three real linear factors**: gives three asymptotic planes. Distinguishing whether all three are distinct, two coincident, or all coincident yields multiple sub-genera.
 - **One real + two complex linear factors**: only one real asymptotic plane.
 
-> If all three linear factors are real, depending on whether two or all three are equal to each other, we have two more genera. There are no third order surfaces which lie in a bounded region. (source: appendix5.pdf, §130)
+> If all three linear factors are real, depending on whether two or all three are equal to each other, we have two more genera. There are no third order surfaces which lie in a bounded region. (source: appendix5, §130)
 
 ## No bounded third-order surface
 

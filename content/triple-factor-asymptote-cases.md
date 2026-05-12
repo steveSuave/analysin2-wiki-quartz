@@ -2,7 +2,7 @@
 
 **Summary**: When the highest member factors as $P = (ay - bx)^3 M$ — multiplicity 3 — the rotated leading equation has *four* possible alternatives at infinity, depending on which terms of $Q, R, S$ are present: I. $\alpha u^3 + \beta t^2 = 0$ (cubic, figure 41); II. $\alpha u^3 + \beta tu + \gamma t = 0$ (parabola plus refinable straight line); III. $\alpha u^3 + \beta u^2 + \gamma t = 0$ (cubic, figure 42); IV. $\alpha u^3 + \beta u^2 + \gamma u + \delta = 0$ (up to three parallel straight lines, each refinable). Equal-root sub-cases of IV demand higher refinements: a double root reduces to the [[double-factor-asymptote-cases]] family $(u - c)^2 + A(u - c)/t^p + B/t^q = 0$; a triple root produces $(u - c)^3 + a/t = 0$ or the general $(u - c)^3 + A(u - c)^2/t^p + B(u - c)/t^q + C/t^r = 0$. The $(u - c)^3 = K/t^k$ shape follows the same parity rule as the simple-factor case.
 
-**Sources**: chapter8.pdf (§§210–214), figures40-43.pdf (figures 41, 42), figures35-39.pdf (figures 36, 37 reused for cubic shape).
+**Sources**: chapter8 (§§210–214), figures40-43 (figures 41, 42), figures35-39 (figures 36, 37 reused for cubic shape).
 
 **Last updated**: 2026-04-28
 

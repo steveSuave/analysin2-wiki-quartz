@@ -2,7 +2,7 @@
 
 **Summary**: Euler's case-by-case derivation of the 146 genera of fourth-order lines. The principal member $\alpha y^4 + \beta y^3 x + \gamma y^2 x^2 + \delta y x^3 + \epsilon x^4$ falls into one of eight factor types; refinement of each real linear factor through the chapter-8 machinery gives the asymptote species, and the multiset of species defines the genus.
 
-**Sources**: `raw/chapter11.pdf` (§§260–270).
+**Sources**: `chapter11` (§§260–270).
 
 **Last updated**: 2026-05-02.
 

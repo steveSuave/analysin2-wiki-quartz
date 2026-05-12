@@ -2,7 +2,7 @@
 
 **Summary**: Euler's general method for reading the bounded-region shape of a curve whose equation is quadratic in the ordinate. Writing the equation as $y^2 = (2Py - R)/Q$ with $P, Q, R$ polynomials in $x$, the polynomial $P^2 - QR$ acts as a discriminant in $x$: its sign tells whether two ordinates are real, none are real, or two have collapsed to one. Real roots of $P^2 - QR$ partition the axis into alternating real and complex intervals — the source of conjugate ovals — and coincident roots produce nodes, cusps, and conjugate points.
 
-**Sources**: `raw/chapter12.pdf` (§§273–274, §§278–281, §283).
+**Sources**: `chapter12` (§§273–274, §§278–281, §283).
 
 **Last updated**: 2026-05-04.
 

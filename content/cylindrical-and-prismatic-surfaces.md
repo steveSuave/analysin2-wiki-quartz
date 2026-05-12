@@ -2,7 +2,7 @@
 
 **Summary**: §§32–33 of the Appendix on Surfaces. The first surface genus produced by missing a variable. If $z$ is absent from the surface equation $F(x, y) = 0$, the equation describes a curve $BMD$ in the plane $APQ$ (figure 122) and the surface is swept out by translating a vertical line indefinitely along that curve. Circle base → right cylinder, ellipse base → scalene cylinder, polygon base → prism. Either of $x, y, z$ can be the missing variable; the genus name is **cylindrical** when $BMD$ is a curve, **prismatic** when it is a polygon.
 
-**Sources**: `raw/appendix2.pdf`, §§32–33. Figure 122 in `raw/figures121-123.pdf`.
+**Sources**: `appendix2`, §§32–33. Figure 122 in `figures121-123`.
 
 **Last updated**: 2026-05-12.
 
@@ -10,7 +10,7 @@
 
 ## §32 — Construction (figure 122)
 
-If the surface equation contains no $z$, every plane $z = h$ cuts it in the same curve — by [[sections-by-coordinate-planes]] §31. So pick that constant base curve $BMD$ in the $APQ$ plane (figure 122). Now imagine the straight line perpendicular to $APQ$ at any point of $BMD$, extended indefinitely above and below; **slide that line along the curve**. The trace is the surface (source: appendix2.pdf, §32).
+If the surface equation contains no $z$, every plane $z = h$ cuts it in the same curve — by [[sections-by-coordinate-planes]] §31. So pick that constant base curve $BMD$ in the $APQ$ plane (figure 122). Now imagine the straight line perpendicular to $APQ$ at any point of $BMD$, extended indefinitely above and below; **slide that line along the curve**. The trace is the surface (source: appendix2, §32).
 
 Special bases give familiar solids:
 - $BMD$ a circle → right cylinder;
@@ -20,7 +20,7 @@ Special bases give familiar solids:
 
 ## §33 — The genus and its name
 
-The surfaces produced by this construction form a **single genus**. Euler calls them *cylindrical* (curve base) or *prismatic* (polygonal base). The base curve $BMD$ is called the **base** of the surface (source: appendix2.pdf, §33).
+The surfaces produced by this construction form a **single genus**. Euler calls them *cylindrical* (curve base) or *prismatic* (polygonal base). The base curve $BMD$ is called the **base** of the surface (source: appendix2, §33).
 
 **Algebraic test** for membership: any one of $x, y, z$ is missing from the surface equation. The missing variable picks out which of the three coordinate axes plays the role of "axis of the cylinder."
 

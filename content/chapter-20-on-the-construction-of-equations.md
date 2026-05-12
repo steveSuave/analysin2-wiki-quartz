@@ -2,7 +2,7 @@
 
 **Summary**: Chapter 20 *inverts* chapter 19. Where chapter 19 takes two given curves and reads off the polynomial whose roots are the abscissas of their intersection points, chapter 20 takes a given polynomial $\Phi(z) = 0$ and asks for two curves whose intersections realize its roots as visible line segments. The chapter develops four sample constructions — line + line for a linear equation (§488); line + circle for a quadratic (§§489–491), and two circles as an alternative (§492); circle + parabola for a biquadratic, with the cubic as a limiting case (§§493–495) — and then a general method using a single-valued first curve $P + Qy = 0$ to construct any equation of any degree (§§499–504). The intersection-degree bound $mn$ (§§496–498) governs how to factor the target degree into orders of two construction curves.
 
-**Sources**: `raw/chapter20.pdf` (§§486–505); figures 97, 98 in `raw/figures94-98.pdf`; figures 99, 100 in `raw/figures99-102.pdf`.
+**Sources**: `chapter20` (§§486–505); figures 97, 98 in `figures94-98`; figures 99, 100 in `figures99-102`.
 
 **Last updated**: 2026-05-12.
 

@@ -2,7 +2,7 @@
 
 **Summary**: The **order** of an algebraic curve is the degree of any polynomial equation that represents it, once radicals and fractions have been cleared. Because [[degree-invariance]] preserves degree under every change of axis, origin, and obliquity, the order is a genuine attribute of the curve — independent of how the coordinate system is laid down. Two rival classifying qualities Euler tries first (the *genus* of §48 and the *term-count* of §50) both fail this invariance test and are rejected.
 
-**Sources**: chapter3.pdf
+**Sources**: chapter3
 
 **Last updated**: 2026-04-24
 
@@ -10,9 +10,9 @@
 
 ## The definition (§§51–52)
 
-> Since for the same curve, whatever axis and origin is chosen or however the inclination of the coordinates may be varied, the degree of the equation always remains the same, so that the same curve is not referred to different classes. Hence the classifying property is the degree of the equation in the coordinates, whether they are rectangular or oblique. (source: chapter3.pdf, §51)
+> Since for the same curve, whatever axis and origin is chosen or however the inclination of the coordinates may be varied, the degree of the equation always remains the same, so that the same curve is not referred to different classes. Hence the classifying property is the degree of the equation in the coordinates, whether they are rectangular or oblique. (source: chapter3, §51)
 
-A curve whose equation has degree $n$ is called a **line of order $n$**. Euler prefers to call *all* algebraic curves "lines" — then the straight line is no longer a terminological exception ("lines of the first order contain no curved lines, but only straight lines," source: chapter3.pdf, §52).
+A curve whose equation has degree $n$ is called a **line of order $n$**. Euler prefers to call *all* algebraic curves "lines" — then the straight line is no longer a terminological exception ("lines of the first order contain no curved lines, but only straight lines," source: chapter3, §52).
 
 ## Why genus fails (§§48–49)
 
@@ -30,7 +30,7 @@ $$
 y^4 - a^2 y^2 + a^3 x = 0,
 $$
 
-which is fourth genus. One curve, two different genera: "the genus of the curve is ambiguous, and this is not allowable" (source: chapter3.pdf, §49).
+which is fourth genus. One curve, two different genera: "the genus of the curve is ambiguous, and this is not allowable" (source: chapter3, §49).
 
 ## Why term-count fails (§50)
 
@@ -40,7 +40,7 @@ $$
 16 u^2 - 24 t u + 9 t^2 - 55 a u + 10 a t = 0,
 $$
 
-which has 5 terms. A different axis would give 3 or 4 terms instead (source: chapter3.pdf, §50).
+which has 5 terms. A different axis would give 3 or 4 terms instead (source: chapter3, §50).
 
 ## Why degree wins (§51)
 
@@ -56,7 +56,7 @@ Given any algebraic equation in $x, y$:
 2. **Remove fractions.** $y = \dfrac{a^3 - ax^2}{a^2 + x^2}$ clears to $(a^2 + x^2)y = a^3 - a x^2$.
 3. **Read off the highest total degree** $i+j$ over all monomials $x^i y^j$.
 
-Worked examples (source: chapter3.pdf, §59):
+Worked examples (source: chapter3, §59):
 - $y^2 - a x = 0$ → order 2.
 - $y^2 = x \sqrt{a^2 - x^2}$ → order 4 (after squaring).
 - $y = (a^3 - a x^2)/(a^2 + x^2)$ → order 3 (after clearing the fraction).
@@ -67,7 +67,7 @@ The order is *total* degree, not the degree in either variable separately: $y^2 
 
 The equation $y^2 = a^2 - x^2$ describes a *circle* in rectangular coordinates and an *ellipse* in oblique coordinates. Different curves — but both are order 2, because the degree does not change with obliquity. Hence:
 
-> All of these different curves belong to the same order, since when the coordinates are changed from oblique to rectangular the order of the curve remains the same. (source: chapter3.pdf, §60)
+> All of these different curves belong to the same order, since when the coordinates are changed from oblique to rectangular the order of the curve remains the same. (source: chapter3, §60)
 
 So "order" is coarser than "species": each order contains multiple species (e.g., order 2 contains the four conic sections), but the order itself is fixed.
 

@@ -2,7 +2,7 @@
 
 **Summary**: Problem I of chapter 22 (§531). On the unit circle, find the arc $s$ such that $s = \cos s$. By [[false-position-method]], $s = 42^\circ\ 20'\ 47''\ 14'''$, arc length $0.7390847$. The same numerical constant resurfaces, via linear translation of the unknown, in Problems III and IV.
 
-**Sources**: `raw/chapter22.pdf`, §§531, 533, 534.
+**Sources**: `chapter22`, §§531, 533, 534.
 
 **Last updated**: 2026-05-12.
 

@@ -2,7 +2,7 @@
 
 **Summary**: To find the intersections of two curves expressed by equations in the common coordinates $(z, y)$, eliminate $y$ to obtain a polynomial in $z$ alone; its real roots give the abscissas of the intersections, and the corresponding ordinates are read off from either original equation. The same procedure underlies the line-curve intersection bound of [[line-curve-intersection-bound]], but generalizes to two arbitrary algebraic curves.
 
-**Sources**: `raw/chapter19.pdf` (§§457–464), `raw/figures94-98.pdf` (figures 94, 95).
+**Sources**: `chapter19` (§§457–464), `figures94-98` (figures 94, 95).
 
 **Last updated**: 2026-05-12.
 

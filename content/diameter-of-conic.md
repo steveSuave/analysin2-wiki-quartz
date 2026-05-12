@@ -2,7 +2,7 @@
 
 **Summary**: A *diameter* of a second-order line is any straight line that bisects all chords drawn parallel to a fixed direction (§90). Every conic has innumerably many diameters — one per direction. The construction comes directly from the **sum of roots** of the conic's quadratic-in-$y$ equation: for parallel chords $PMN$ and $pmn$ at abscissas $x$ and $x'$, the difference of midpoint heights is the constant $\epsilon/(2\zeta)$ times the difference of abscissas, so the midpoints lie on a single straight line (§§87–89). Where a diameter meets the curve, the tangent at that point is parallel to the chords the diameter bisects.
 
-**Sources**: chapter5.pdf §§87–91, figures19-22.pdf (figures 19, 20)
+**Sources**: chapter5 §§87–91, figures19-22 (figures 19, 20)
 
 **Last updated**: 2026-04-25
 
@@ -29,7 +29,7 @@ Drawing $m\mu, n\nu$ parallel to the axis to the original ordinate $PMN$,
 $$M\mu + N\nu = \frac{\epsilon\,Pp}{\zeta}.$$
 That is, the midpoint of one chord lies *higher* than the midpoint of the other by $\frac{\epsilon}{2\zeta}\,Pp$ — a fixed multiple of the horizontal separation.
 
-Crucially, "this ratio is the same, no matter where on the curve the straight lines $MN$ and $mn$ may be drawn, provided only that they meet the axis with the given angle" (source: chapter5.pdf, §87). The ratio depends only on the *direction* of the chords, not on which two chords are picked.
+Crucially, "this ratio is the same, no matter where on the curve the straight lines $MN$ and $mn$ may be drawn, provided only that they meet the axis with the given angle" (source: chapter5, §87). The ratio depends only on the *direction* of the chords, not on which two chords are picked.
 
 ## The bisection lemma (§§88–89, figure 20)
 
@@ -42,7 +42,7 @@ Now (§89) pick the parallel chords so that $CI = CK$. This means each chord is 
 
 ## Definition and abundance (§90)
 
-> Since the straight line $CL\ell$ cuts all ordinates parallel to the tangent into two equal parts, this line $CL\ell$ is usually called the DIAMETER of the second order line or the conic section. (source: chapter5.pdf, §90)
+> Since the straight line $CL\ell$ cuts all ordinates parallel to the tangent into two equal parts, this line $CL\ell$ is usually called the DIAMETER of the second order line or the conic section. (source: chapter5, §90)
 
 A conic has *innumerably many* diameters — one for each tangent direction at a point of the curve. Concretely: pick any point $C$ on the curve and the tangent there; draw any chord parallel to that tangent and bisect it at $L$; then $CL$ extended is the diameter for that family of parallel chords.
 
@@ -50,7 +50,7 @@ A conic has *innumerably many* diameters — one for each tangent direction at a
 
 The construction above starts from a point of tangency. The same diameter can be reached from any two parallel chords:
 
-> If a straight line $L\ell$ bisects any two parallel ordinates $MN$ and $mn$, then it also bisects all the other ordinates which are parallel to these. (source: chapter5.pdf, §91)
+> If a straight line $L\ell$ bisects any two parallel ordinates $MN$ and $mn$, then it also bisects all the other ordinates which are parallel to these. (source: chapter5, §91)
 
 So another method is: pick any two parallel chord ordinates $MN, mn$, bisect them at $L, \ell$, then $L\ell$ is a diameter and bisects every chord parallel to $MN$. Where $L\ell$ extended meets the curve at a point $C$, the tangent at $C$ is parallel to $MN$.
 

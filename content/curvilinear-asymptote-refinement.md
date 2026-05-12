@@ -2,7 +2,7 @@
 
 **Summary**: The master move of [[chapter-8-concerning-asymptotes]]. Given a straight-line asymptote $u = c$ produced by a simple real linear factor $ay - bx$ of the highest member $P$, refine it to a *curvilinear* asymptote that approximates the original curve more closely. The procedure: rotate axes onto the asymptote direction, expand $P + Q + R + \cdots = 0$ in descending powers of $t$ with coefficients in $u$, substitute $u = c$ everywhere except in the term that vanishes when $u = c$, and read off a sequence of refinements $(u - c) + A/t^k = 0$ for $k = 1, 2, \ldots, n - 1$. The first non-vanishing $A$ tells how fast and on which side the curve approaches $u = c$.
 
-**Sources**: chapter8.pdf (§§200–203), figures35-39.pdf (figures 35, 36, 37).
+**Sources**: chapter8 (§§200–203), figures35-39 (figures 35, 36, 37).
 
 **Last updated**: 2026-04-28
 

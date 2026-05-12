@@ -2,7 +2,7 @@
 
 **Summary**: A curve of order $n$ cannot intersect a straight line in more than $n$ points. The proof is a one-liner: choose the straight line as axis, substitute $y = 0$ in any equation for the curve, and read off a polynomial of degree at most $n$ in $x$ — whose at most $n$ roots are the intersection abscissas. The bound is tight only generically: complex roots or a vanishing leading coefficient can lower the actual count. The converse fails — $n$ intersections imply order $\ge n$, not $= n$ (§73).
 
-**Sources**: chapter4.pdf
+**Sources**: chapter4
 
 **Last updated**: 2026-05-12
 
@@ -10,19 +10,19 @@
 
 ## Statement (§§66, 72)
 
-> A line of the $n^{\text{th}}$ order cannot intersect a straight line in more than $n$ points. (source: chapter4.pdf, §72)
+> A line of the $n^{\text{th}}$ order cannot intersect a straight line in more than $n$ points. (source: chapter4, §72)
 
 Equivalently: the order of an algebraic curve is an upper bound for the number of times any straight line crosses it.
 
 ## Proof (§67)
 
-Given any algebraic equation $F(x, y) = 0$ for the curve, the intersections of the curve with the axis are the points where $y = 0$ and $F(x, 0) = 0$. Setting $y = 0$ in $F(x, y)$ leaves a polynomial in $x$ alone whose degree is at most the total degree $n$ of $F$. An $x$-polynomial of degree $\le n$ has at most $n$ roots, so there are at most $n$ intersections (source: chapter4.pdf, §§67–68).
+Given any algebraic equation $F(x, y) = 0$ for the curve, the intersections of the curve with the axis are the points where $y = 0$ and $F(x, 0) = 0$. Setting $y = 0$ in $F(x, y)$ leaves a polynomial in $x$ alone whose degree is at most the total degree $n$ of $F$. An $x$-polynomial of degree $\le n$ has at most $n$ roots, so there are at most $n$ intersections (source: chapter4, §§67–68).
 
 The argument applies to **any** straight line, not only the coordinate axis, because any straight line can be chosen as the axis (§68): this is exactly what [[coordinate-transformations]] and [[degree-invariance]] permit. The degree of the equation after the coordinate change is still $n$, so the same bound applies.
 
 ## Why fewer intersections sometimes occur
 
-The bound is $n$; the actual count can be less for three reasons (source: chapter4.pdf, §68):
+The bound is $n$; the actual count can be less for three reasons (source: chapter4, §68):
 
 1. **Complex roots.** The polynomial in $x$ may have some or all roots complex. Complex roots are not geometric intersections.
 2. **Vanishing leading coefficient.** If the coefficient of $x^n$ in $F(x, 0)$ is zero, the polynomial has effective degree less than $n$, and fewer roots.
@@ -30,17 +30,17 @@ The bound is $n$; the actual count can be less for three reasons (source: chapte
 
 ## Euler's case-by-case for low orders
 
-**Order 1 (§69)** — the straight line $\alpha + \beta x + \gamma y = 0$. Setting $y = 0$ gives $\alpha + \beta x = 0$: one root, one intersection. If $\beta = 0$, the reduced equation is $\alpha = 0$, which is false (unless $\alpha = 0$ too) — meaning the two lines are parallel and do not meet (source: chapter4.pdf, §69).
+**Order 1 (§69)** — the straight line $\alpha + \beta x + \gamma y = 0$. Setting $y = 0$ gives $\alpha + \beta x = 0$: one root, one intersection. If $\beta = 0$, the reduced equation is $\alpha = 0$, which is false (unless $\alpha = 0$ too) — meaning the two lines are parallel and do not meet (source: chapter4, §69).
 
 **Order 2 (§70)** — the general conic
 $$\alpha + \beta x + \gamma y + \delta x^2 + \epsilon xy + \zeta y^2 = 0$$
-with $y = 0$ leaves $\alpha + \beta x + \delta x^2 = 0$. Two real roots, one double root, or two complex roots — or, if $\delta = 0$, possibly one root. In every case, no more than two intersections (source: chapter4.pdf, §70).
+with $y = 0$ leaves $\alpha + \beta x + \delta x^2 = 0$. Two real roots, one double root, or two complex roots — or, if $\delta = 0$, possibly one root. In every case, no more than two intersections (source: chapter4, §70).
 
 **Order 3 (§71)** — the general cubic with $y = 0$ leaves $\alpha + \beta x + \gamma x^2 + \delta x^3 = 0$ (after renaming the coefficients as Euler does in §71). Up to three intersections:
 - 3 intersections if all roots real and $\delta \ne 0$;
 - 2 if $\delta = 0$ and the remaining quadratic has two real roots;
 - 1 if two roots are complex, or if $\delta = 0 = \gamma$;
-- 0 if $\delta = 0 = \gamma = \beta$ but $\alpha \ne 0$ (source: chapter4.pdf, §71).
+- 0 if $\delta = 0 = \gamma = \beta$ but $\alpha \ne 0$ (source: chapter4, §71).
 
 **Order $n$ (§72)** — same pattern: a polynomial of degree $n$ has at most $n$ real roots, and each missing root (complex, or absorbed by a vanishing leading coefficient) removes one intersection.
 
@@ -48,7 +48,7 @@ with $y = 0$ leaves $\alpha + \beta x + \delta x^2 = 0$. Two real roots, one dou
 
 From the number of intersections alone, the order cannot be inferred.
 
-> From the number of intersections which an arbitrary straight line makes with some given curve, we cannot determine to which order the curve belongs. If the number of intersections is equal to $n$, it does not follow that the curve is a line of order $n$, since it might belong to some higher order. It could be that the curve is not even algebraic, but is transcendental. (source: chapter4.pdf, §73)
+> From the number of intersections which an arbitrary straight line makes with some given curve, we cannot determine to which order the curve belongs. If the number of intersections is equal to $n$, it does not follow that the curve is a line of order $n$, since it might belong to some higher order. It could be that the curve is not even algebraic, but is transcendental. (source: chapter4, §73)
 
 The safe inference is one-sided: a curve with $n$ intersections cannot be of order less than $n$. So the intersection bound is a **lower bound** on the order of a curve, and a non-tight one at that. A curve meeting a line in 4 points is at least quartic, but could be a quintic, a sextic, or even transcendental.
 

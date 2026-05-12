@@ -4,7 +4,7 @@
 $$\frac{PL \cdot PM \cdot PN}{PB \cdot PC \cdot PD} = \frac{pl \cdot pm \cdot pn}{pB \cdot pC \cdot pD}$$
 is constant across all parallel chords (§247). Similar properties extend to fourth, fifth, and higher-order lines.
 
-**Sources**: `raw/chapter10.pdf` (§247).
+**Sources**: `chapter10` (§247).
 
 **Last updated**: 2026-05-02.
 
@@ -31,7 +31,7 @@ $$PL \cdot PM \cdot PN = \delta \cdot PB \cdot PC \cdot PD.$$
 The factor $\delta$ depends only on the leading coefficient — not on the abscissa $x$. Hence for any parallel chord $lmn$ at abscissa $x'$,
 $$\frac{PL \cdot PM \cdot PN}{PB \cdot PC \cdot PD} = \delta = \frac{pl \cdot pm \cdot pn}{pB \cdot pC \cdot pD}.$$
 
-> This property is completely analogous to the property we found above for second order lines from the product of their ordinates. (source: chapter10.pdf, §247)
+> This property is completely analogous to the property we found above for second order lines from the product of their ordinates. (source: chapter10, §247)
 
 ## Comparison with the conic case
 

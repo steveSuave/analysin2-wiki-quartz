@@ -2,7 +2,7 @@
 
 **Summary**: Inverse-problem chapter parallel to [[chapter-16-on-finding-curves-from-properties-of-the-ordinate]], but with the parallel-ordinate setup replaced by polar coordinates at a fixed point $C$. Vieta's symmetric functions of the chord-distances $CM, CN$ (and triples $CM, CN, CP$) recover the curve up to a homogeneous-decomposition rule $L - M + N = 0$; the chapter's headline result is the conchoid of Nicomedes and its node/cusp/conjugate-point relatives.
 
-**Sources**: `raw/chapter17.pdf` (§§391–434); figure 81 in `raw/figures81-85.pdf`; figures 82–85 in `raw/figures81-85.pdf`; figures 86–87 in `raw/figures86-89.pdf`.
+**Sources**: `chapter17` (§§391–434); figure 81 in `figures81-85`; figures 82–85 in `figures81-85`; figures 86–87 in `figures86-89`.
 
 **Last updated**: 2026-05-11.
 

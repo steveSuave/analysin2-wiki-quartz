@@ -4,7 +4,7 @@
 $$R \;=\; \frac{(A^2 + B^2)\sqrt{A^2 + B^2}}{2\,(A^2 E - ABD + B^2 C)}.$$
 This is the most consequential single formula of the chapter. Knowing $R$ at every point gives a complete approximate description of the curve as a chain of circular arcs.
 
-**Sources**: `raw/chapter14.pdf` (§§308–310, §318).
+**Sources**: `chapter14` (§§308–310, §318).
 
 **Last updated**: 2026-05-11.
 

@@ -6,7 +6,7 @@ Z(z)^2 = x^2 + y^2 ,
 $$
 i.e. $x$ and $y$ enter only through $x^2 + y^2$ — invariance under rotation about the $z$-axis. Euler calls these **turned** solids (the lathe analogy). Right circular cone $Z^2 = z^2$, cylinder $Z^2 = a^2$, sphere $Z^2 = a^2 - z^2$ are all in this family.
 
-**Sources**: `raw/appendix2.pdf`, §39.
+**Sources**: `appendix2`, §39.
 
 **Last updated**: 2026-05-12.
 
@@ -14,7 +14,7 @@ i.e. $x$ and $y$ enter only through $x^2 + y^2$ — invariance under rotation ab
 
 ## §39 — The lathe construction and equation
 
-> Among the solids whose sections by planes parallel to one of the principal planes are all similar, those most worthy of notice are those in which these sections are all circles whose centers lie on the same straight line $AR$, perpendicular to the plane $APQ$. These solids are turned on a lathe, and so they are called **turned**. (source: appendix2.pdf, §39)
+> Among the solids whose sections by planes parallel to one of the principal planes are all similar, those most worthy of notice are those in which these sections are all circles whose centers lie on the same straight line $AR$, perpendicular to the plane $APQ$. These solids are turned on a lathe, and so they are called **turned**. (source: appendix2, §39)
 
 For solids of this kind the general equation is
 $$
@@ -30,7 +30,7 @@ where $Z = Z(z)$ is some function of $z$ alone. Substituting $z = h$ gives $Z = 
 | $Z^2 = a^2$ | right circular cylinder | $a^2 = x^2 + y^2$ |
 | $Z^2 = a^2 - z^2$ | sphere of radius $a$ | $x^2 + y^2 + z^2 = a^2$ |
 
-(Source: appendix2.pdf, §39.)
+(Source: appendix2, §39.)
 
 The cylinder case has $z$ absent — and is also a [[cylindrical-and-prismatic-surfaces]] instance with circular base.
 The cone case is homogeneous of degree 2 — also a [[conical-and-pyramidal-surfaces]] instance.

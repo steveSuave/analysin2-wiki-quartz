@@ -2,7 +2,7 @@
 
 **Summary**: §§399–404: when every straight line through $C$ meets the curve in exactly two points $M, N$, the chord-distances $z = CM, CN$ are the roots of $z^2 - Pz + Q = 0$ with $P$ odd and $Q$ even in $\sin\phi, \cos\phi$. The non-irrational rectangular form forces $P = Mz/L$ and $Q = N(x^2+y^2)/L$, giving the general equation $L - M + N = 0$ with $L, M, N$ homogeneous of degrees $n+2, n+1, n$ — an order-$n$ curve with a **multiplicity-$(n-2)$ point at $C$**.
 
-**Sources**: `raw/chapter17.pdf` §§399–404.
+**Sources**: `chapter17` §§399–404.
 
 **Last updated**: 2026-05-11.
 

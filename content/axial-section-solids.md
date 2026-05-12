@@ -2,7 +2,7 @@
 
 **Summary**: §§45–46 of the Appendix on Surfaces. A surface for which **every section containing the axis $AP$ is a straight line** has equation $z = T + S$, where $T$ depends on $y$ and $z$ to the first power only and $S$ is independent of $y, z$. Cylinders and cones are both special cases (figure 127). §46 gives the general formula for the section through the axis at angle $\phi$: substitute $y = v\cos\phi$, $z = v\sin\phi$ to obtain a curve in the meridian plane.
 
-**Sources**: `raw/appendix2.pdf`, §§45–46. Figure 127 in `raw/figures124-127.pdf`.
+**Sources**: `appendix2`, §§45–46. Figure 127 in `figures124-127`.
 
 **Last updated**: 2026-05-12.
 
@@ -22,7 +22,7 @@ where $\alpha, \beta$ are constants depending only on the angle $\phi$ — that 
 $$
 z = T + S ,
 $$
-where $T$ is linear in $y, z$ and $S$ is independent of $y, z$ (source: appendix2.pdf, §45).
+where $T$ is linear in $y, z$ and $S$ is independent of $y, z$ (source: appendix2, §45).
 
 Cylinders ($T = 0$, $S$ arbitrary in $x$) and cones (homogeneous case, $S = 0$, $T$ linear) are both instances.
 

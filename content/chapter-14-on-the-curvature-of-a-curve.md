@@ -4,7 +4,7 @@
 $$R \;=\; \frac{(A^2 + B^2)^{3/2}}{2\,(A^2 E - ABD + B^2 C)}.$$
 The chapter then handles convexity (sign of the radical), special configurations ($A = 0$, $B = 0$), a worked ellipse example, the inflection-point classification (when $A^2 E - ABD + B^2 C = 0$), and curvature at multiple points (cusps and higher-order branches), closing with a three-genus classification of all possible local phenomena and a discussion of L'Hospital's "cusps of the second species."
 
-**Sources**: `raw/chapter14.pdf` (§§304–335). Figures 55–67 (in `figures55-60.pdf`, `figures61-67.pdf`).
+**Sources**: `chapter14` (§§304–335). Figures 55–67 (in `figures55-60`, `figures61-67`).
 
 **Last updated**: 2026-05-11.
 

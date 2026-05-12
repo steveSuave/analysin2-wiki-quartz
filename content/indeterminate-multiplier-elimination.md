@@ -2,7 +2,7 @@
 
 **Summary**: An alternative to the cascaded subtractions of [[elimination-of-ordinate]]. To eliminate $y$ from two polynomial equations of degrees $m$ and $n$ in $y$, multiply each by a polynomial in $y$ with *indeterminate* coefficients $A, B, C, \ldots$ and $a, b, c, \ldots$, then match coefficients of every power of $y$ in the two products. This yields a system of $m + n - 1$ linear equations in $m + n - 1$ unknowns whose solution provides the eliminant. Euler's §§483–485 — essentially a Bézout/Sylvester-style resultant construction.
 
-**Sources**: `raw/chapter19.pdf` (§§483–485).
+**Sources**: `chapter19` (§§483–485).
 
 **Last updated**: 2026-05-12.
 
@@ -93,7 +93,7 @@ Resolving step by step:
 
 ## Why this method (§483 framing)
 
-> Although this method for eliminating one unknown from two equations has wide applications, still we will add another method which does not require so many repeated substitutions. (source: chapter19.pdf, §483)
+> Although this method for eliminating one unknown from two equations has wide applications, still we will add another method which does not require so many repeated substitutions. (source: chapter19, §483)
 
 The cascaded-subtraction method of [[elimination-of-ordinate]] requires $\min(m, n)$ passes of doubling complexity. The indeterminate-multiplier method instead solves a linear system *all at once*, which scales better for higher $m, n$ and reveals the symmetric structure of the eliminant. It is essentially the **resultant** of two polynomials in $y$, viewed as a determinantal condition for them to share a root — modern formulation: $\operatorname{Res}_y(\text{I}, \text{II})$ as the determinant of the Sylvester matrix.
 

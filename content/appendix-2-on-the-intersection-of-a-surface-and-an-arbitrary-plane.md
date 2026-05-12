@@ -2,7 +2,7 @@
 
 **Summary**: Cuts $F(x, y, z) = 0$ by every flat. Sections by the three principal planes (set one variable to zero) and by parallel planes (set it to a constant) reveal the surface's basic geometry. Genera defined by what those sections look like: a missing variable gives **cylindrical / prismatic** surfaces; a homogeneous equation gives **conical / pyramidal** surfaces; the unified $Z(z)$ form covers both; $Z^2 = x^2 + y^2$ gives the **turned solids** (surfaces of revolution); various triangle-section solids include Wallis's wedge-cone; an axis-containing-section condition yields $z = T + S$; and the chapter closes with the §51 universal observation that every plane section of a quadric is a conic.
 
-**Sources**: `raw/appendix2.pdf`, §§26–51. Figures 121–129 in `raw/figures121-123.pdf`, `raw/figures124-127.pdf`, and `raw/figures128-130.pdf`.
+**Sources**: `appendix2`, §§26–51. Figures 121–129 in `figures121-123`, `figures124-127`, and `figures128-130`.
 
 **Last updated**: 2026-05-12.
 

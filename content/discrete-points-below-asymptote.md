@@ -2,7 +2,7 @@
 
 **Summary**: §§515, 517. A parity anomaly that produces, in transcendental curves like $y = ae^{x/b}$ and $y = (-1)^x$, infinitely many isolated points dense on lines parallel to the axis but forming no continuous branch. "A paradox which never occurs in algebraic curves."
 
-**Sources**: chapter21.pdf §§515, 517.
+**Sources**: chapter21 §§515, 517.
 
 **Last updated**: 2026-05-12
 
@@ -17,7 +17,7 @@ The continuous branch $MBm$ of the [[logarithmic-curve]] $y = ae^{x/b}$ stays ab
 
 The negative values lie *below* the asymptote. They occur exactly at even-denominator fractions in $x/b$ — a dense but countable subset of any interval. Between any two abscissas there are infinitely many even-denominator fractions, hence infinitely many such points; yet no two of them are contiguous (irrationals and odd-denominator fractions interleave). The points form no continuous branch.
 
-> An infinite number of such discrete points are below the asymptote, but they do not form a continuous branch of the curve, although infinitely small intervals constitute a continuous curve. This is a paradox which never occurs in algebraic curves. (source: chapter21.pdf, §515)
+> An infinite number of such discrete points are below the asymptote, but they do not form a continuous branch of the curve, although infinitely small intervals constitute a continuous curve. This is a paradox which never occurs in algebraic curves. (source: chapter21, §515)
 
 So the logarithmic curve technically has a "shadow" of isolated points on the opposite side of the asymptote, totally invisible to plotting but logically required by the equation.
 
@@ -29,7 +29,7 @@ Even more stark: $y = (-1)^x$.
 - $x$ an odd integer or a fraction with both numerator and denominator odd: $y = -1$ — point at unit distance below.
 - Otherwise (fraction with even denominator, or irrational): $y$ is complex — no real point.
 
-> Between any two different values for the abscissa, no matter how close they may be, there is not only one, but an infinite number of different fractions with odd denominators. To each of these fractions there corresponds a point belonging to the proposed equation. (source: chapter21.pdf, §517)
+> Between any two different values for the abscissa, no matter how close they may be, there is not only one, but an infinite number of different fractions with odd denominators. To each of these fractions there corresponds a point belonging to the proposed equation. (source: chapter21, §517)
 
 The entire curve $y = (-1)^x$ is **just** two horizontal lines $y = +1$ and $y = -1$ filled with discrete points, dense but never contiguous. The same phenomenon spreads to any equation $y = (-a)^x$ where a negative is raised to a variable power.
 

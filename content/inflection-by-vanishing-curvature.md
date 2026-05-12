@@ -2,7 +2,7 @@
 
 **Summary**: §§319–322. When the [[osculating-circle|denominator]] $A^2 E - ABD + B^2 C$ of the radius-of-curvature formula vanishes, the osculating radius is infinite — the osculating circle degenerates into a straight line, and curvature alone cannot tell whether the curve has an inflection at $M$ or merely an arc with locally constant tangent direction. Euler resolves this by going to higher-order terms: in the rotated $(r, s)$ coordinates of [[osculating-parabola|§307]], the curve satisfies $r\sqrt{A^2+B^2} = \alpha s^2 + \beta s^3 + \gamma s^4 + \delta s^5 + \cdots$, and the *first non-vanishing coefficient* among $\alpha, \beta, \gamma, \delta, \ldots$ classifies the configuration. **Odd exponent** of $s$ in the leading term → inflection point (figure 61, serpentine). **Even exponent** → both branches on the same side of the tangent (figure 62), no inflection.
 
-**Sources**: `raw/chapter14.pdf` (§§319–322). Figures 61, 62 (in `figures61-67.pdf`).
+**Sources**: `chapter14` (§§319–322). Figures 61, 62 (in `figures61-67`).
 
 **Last updated**: 2026-05-11.
 

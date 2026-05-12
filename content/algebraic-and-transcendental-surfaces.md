@@ -2,7 +2,7 @@
 
 **Summary**: §§6–7 of the Appendix on Surfaces. The principal division of regular (continuous) surfaces parallels the [[algebraic-and-transcendental-curves]] dichotomy of plane curves: a surface is **algebraic** if its equation in $x, y, z$ involves only polynomial operations, and **transcendental** otherwise. Examples of the latter: $z = x\log y$, $z = y^x$, $z = y\sin x$.
 
-**Sources**: `raw/appendix1.pdf`, §§6–7.
+**Sources**: `appendix1`, §§6–7.
 
 **Last updated**: 2026-05-12.
 
@@ -10,7 +10,7 @@
 
 ## Definition (§7)
 
-> A surface is called algebraic if its nature can be expressed by an algebraic equation in the coordinates $x, y, z$, that is, when $z$ is equal to an algebraic function in $x$ and $y$. On the other hand, if $z$ is not equal to an algebraic function in $x$ and $y$, or if in the equation between $x, y$, and $z$ there enter transcendental functions such as logarithms or those dependent on circular arcs, then the surface whose nature is expressed in this kind of equation is called transcendental. (source: appendix1.pdf, §7)
+> A surface is called algebraic if its nature can be expressed by an algebraic equation in the coordinates $x, y, z$, that is, when $z$ is equal to an algebraic function in $x$ and $y$. On the other hand, if $z$ is not equal to an algebraic function in $x$ and $y$, or if in the equation between $x, y$, and $z$ there enter transcendental functions such as logarithms or those dependent on circular arcs, then the surface whose nature is expressed in this kind of equation is called transcendental. (source: appendix1, §7)
 
 Three sample transcendental surfaces:
 - $z = x \log y$

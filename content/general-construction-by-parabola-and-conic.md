@@ -2,7 +2,7 @@
 
 **Summary**: A systematic method for constructing any equation of any degree as the intersection of two algebraic curves (§§499–504). Choose the first curve in the form $P(z) + Q(z)\,y = 0$, so that $y = -P/Q$ is single-valued in $z$ and no [[complex-intersections|complex intersections]] arise. Then the second curve is obtained by substituting this $y$ into the target equation $\Phi(z) = 0$ and rearranging. The standard worked case takes $P(z) + Q(z) y = 0$ to be the parabola $ay = z^2 + bz$; the matched second curve is a general conic, and the discriminant $A^2 - 4B - 4ac$ selects hyperbola, parabola, or ellipse — circle when $b = A/2$ and a further condition holds.
 
-**Sources**: `raw/chapter20.pdf` (§§499–504).
+**Sources**: `chapter20` (§§499–504).
 
 **Last updated**: 2026-05-12.
 

@@ -2,7 +2,7 @@
 
 **Summary**: A curve can have $n$ similar and equal parts arranged with $n$-fold rotational symmetry about a center $C$ but *no* diameter — no axis of reflection (§§355–360). The construction parallels [[n-diameters-by-cos-ns]] except that the polar invariant must now be invariant under $s \mapsto \tfrac{2\pi}{n} + s$ (rotation by $2\pi/n$) without also being invariant under $s \mapsto -s$ (reflection). Both $\cos ns$ and $\sin ns$ satisfy the rotation condition, so the curve equation involves both the "Chebyshev real part" $\cos ns$ and the "Chebyshev imaginary part" $\sin ns$. In rectangular coordinates, the latter appears as the imaginary part of $(x + iy)^n$: $2xy$ for $n=2$, $3 x^2 y - y^3$ for $n=3$, $4 x^3 y - 4 x y^3$ for $n=4$, $5 x^4 y - 10 x^2 y^3 + y^5$ for $n=5$, etc. Dropping the $\sin ns$ part recovers the diameter case.
 
-**Sources**: `raw/chapter15.pdf` (§§355–360); figures 73 ($n=2$ with no diameter), 74 ($n=3$ with no diameter) in `raw/figures72-75.pdf`.
+**Sources**: `chapter15` (§§355–360); figures 73 ($n=2$ with no diameter), 74 ($n=3$ with no diameter) in `figures72-75`.
 
 **Last updated**: 2026-05-11.
 
@@ -69,7 +69,7 @@ $$\cos ns / z^n \;=\; x^n - \binom{n}{2} x^{n-2} y^2 + \binom{n}{4} x^{n-4} y^4 
 
 (the real part, the [[n-diameters-by-cos-ns|Chebyshev real part]]). The closing observation:
 
-> If either of these last two expressions are missing, then the curve has $n$ diameters. (source: chapter15.pdf, §360)
+> If either of these last two expressions are missing, then the curve has $n$ diameters. (source: chapter15, §360)
 
 Dropping $\sin ns$ recovers the $n$-diameter case; dropping $\cos ns$ also gives a curve with $n$ diameters, but reflected by $\pi/(2n)$ — the diameters now bisect the gaps between where the original ones would have been.
 

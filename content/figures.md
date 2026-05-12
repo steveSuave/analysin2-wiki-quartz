@@ -2,13 +2,13 @@
 
 **Summary**: Index of all figure plates from Euler's *Introductio in Analysin Infinitorum*, Book II. Each plate is a single page from the original containing several labeled figures.
 
-**Sources**: raw/figures*.pdf
+**Sources**: figures*
 
 **Last updated**: 2026-05-12
 
 ---
 
-Each plate below corresponds to one `figuresX-Y.pdf` in `raw/`, converted to PNG. Figures are referenced by number throughout the [[chapter-1-on-curves-in-general]] through [[appendix-6-on-the-intersection-of-two-surfaces]] pages.
+Each plate below corresponds to one `figuresX-Y` in ``, converted to PNG. Figures are referenced by number throughout the [[chapter-1-on-curves-in-general]] through [[appendix-6-on-the-intersection-of-two-surfaces]] pages.
 
 ## Figures 1–5
 

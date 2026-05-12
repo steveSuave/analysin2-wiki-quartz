@@ -2,7 +2,7 @@
 
 **Summary**: §150 of the Appendix on Surfaces. **If two surfaces have orders $m$ and $n$, the projection of their intersection has order at most $mn$.** Two planes: order-1 projection (a line). Plane + quadric: order-2 projection (a conic). Two quadrics: order-4 projection. The 3D lift of [[intersection-product-degree-bound]] (Book II Chapter 20 §§496–498), but in projection form — the spatial curve itself can have higher complexity, only its projection is bounded this simply.
 
-**Sources**: `raw/appendix6.pdf`, §150.
+**Sources**: `appendix6`, §150.
 
 **Last updated**: 2026-05-12.
 
@@ -10,7 +10,7 @@
 
 ## §150 — The statement
 
-> First of all, two first order surfaces, that is, two planes, have a projection of their intersection which is a first order line. We have also seen that the projection cannot have order higher than the second if one of the surfaces is first order and the other is second order. In a similar way it is clear that if one surface is third order and the other is first order, the projection cannot have order greater than the third, and so forth. However, two second order surfaces can have an intersection whose projections is fourth order or less. In general, if one surface has order $m$ and the other has order $n$, then the projection of the intersection never has order greater than $mn$. (source: appendix6.pdf, §150)
+> First of all, two first order surfaces, that is, two planes, have a projection of their intersection which is a first order line. We have also seen that the projection cannot have order higher than the second if one of the surfaces is first order and the other is second order. In a similar way it is clear that if one surface is third order and the other is first order, the projection cannot have order greater than the third, and so forth. However, two second order surfaces can have an intersection whose projections is fourth order or less. In general, if one surface has order $m$ and the other has order $n$, then the projection of the intersection never has order greater than $mn$. (source: appendix6, §150)
 
 So in projection:
 

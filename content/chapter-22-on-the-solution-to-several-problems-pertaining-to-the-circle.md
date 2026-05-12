@@ -2,7 +2,7 @@
 
 **Summary**: The closing chapter of Book II. Nine numerical problems in which an arc must be found that equals some line, area, or trigonometric function attached to the circle. Each is reduced to a transcendental equation $f(s) = 0$ and solved by the **method of false position** (Problem IX uses a series instead). The chapter closes (§540) with a striking remark connecting these computations to the still-open question of the quadrature of the circle.
 
-**Sources**: `raw/chapter22.pdf`, §§529–540. Figures 112–118 in `raw/figures111-114.pdf` and `raw/figures115-118.pdf`.
+**Sources**: `chapter22`, §§529–540. Figures 112–118 in `figures111-114` and `figures115-118`.
 
 **Last updated**: 2026-05-12.
 

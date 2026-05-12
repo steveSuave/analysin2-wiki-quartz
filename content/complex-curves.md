@@ -2,7 +2,7 @@
 
 **Summary**: An algebraic equation whose polynomial factors over the rationals does not describe a single curve — it describes the union of the curves cut out by its factors. Euler calls such a bundle a **complex line** (modern terminology: a *reducible variety*), distinguishing it from a **simple** (irreducible) curve. For a curve to be "properly" of order $n$, its equation must be irreducible; otherwise the curve's order is just the sum of the orders of its simple components.
 
-**Sources**: chapter3.pdf, figures15-18.pdf (figure 16)
+**Sources**: chapter3, figures15-18 (figure 16)
 
 **Last updated**: 2026-04-24
 
@@ -10,9 +10,9 @@
 
 ## The definition (§61)
 
-> In order that a curve may be properly referred to its order, it is necessary that the equation cannot be expressed as the product of rational factors. If an equation has two or more factors, then two or more equations are involved, and each of these generates its own curve, which together express the given equation. (source: chapter3.pdf, §61)
+> In order that a curve may be properly referred to its order, it is necessary that the equation cannot be expressed as the product of rational factors. If an equation has two or more factors, then two or more equations are involved, and each of these generates its own curve, which together express the given equation. (source: chapter3, §61)
 
-Euler's vocabulary ties back to [[continuous-and-discontinuous-curves]]: a **continuous** (= *simple*, irreducible) curve is given by one expression; a **complex** curve is a collection of several continuous pieces, joined only by the algebraic accident that their equations have been multiplied together. "This connection depends on a free choice[, so] we cannot think of this equation as containing a single continuous curve" (source: chapter3.pdf, §61).
+Euler's vocabulary ties back to [[continuous-and-discontinuous-curves]]: a **continuous** (= *simple*, irreducible) curve is given by one expression; a **complex** curve is a collection of several continuous pieces, joined only by the algebraic accident that their equations have been multiplied together. "This connection depends on a free choice[, so] we cannot think of this equation as containing a single continuous curve" (source: chapter3, §61).
 
 ## Two algebraic examples (§62)
 
@@ -28,7 +28,7 @@ $$
 (y - x)(y - a) = 0.
 $$
 
-Each factor is a first-degree equation — a straight line. The "conic" is actually two straight lines: $y = x$ (through the origin at $45^\circ$) and $y = a$ (parallel to the axis at height $a$) (source: chapter3.pdf, §62).
+Each factor is a first-degree equation — a straight line. The "conic" is actually two straight lines: $y = x$ (through the origin at $45^\circ$) and $y = a$ (parallel to the axis at height $a$) (source: chapter3, §62).
 
 **Three discrete lines.** The fourth-degree equation
 
@@ -66,7 +66,7 @@ $$
 y^3 - y^2 x + y x^2 - x^3 + a y^2 + 3 a x^2 - 2 a^2 x = 0,
 $$
 
-a third-degree equation that "contains both the straight line and the circle" (source: chapter3.pdf, §64).[^sec64-typo] Euler checks at $x = \tfrac{1}{2}a$: the cubic reduces to
+a third-degree equation that "contains both the straight line and the circle" (source: chapter3, §64).[^sec64-typo] Euler checks at $x = \tfrac{1}{2}a$: the cubic reduces to
 
 $$
 y^3 + \tfrac{1}{2} a y^2 - \tfrac{3}{4} a^2 y - \tfrac{3}{8} a^3 = 0,
@@ -84,7 +84,7 @@ A complex curve of order $n$ decomposes into simple curves whose orders **sum to
 - **Order 3** is either a simple cubic, or *straight line + conic*, or *three straight lines*.
 - **Order 4** is either a simple quartic, or *line + cubic*, or *two conics*, or *conic + two lines*, or *four lines*.
 
-The pattern extends to every higher order. In particular, **curves of every lower order appear as components in every higher order** — though only as complex curves, not as simple species (source: chapter3.pdf, §65).
+The pattern extends to every higher order. In particular, **curves of every lower order appear as components in every higher order** — though only as complex curves, not as simple species (source: chapter3, §65).
 
 Stated in one line: the partitions of $n$ enumerate the possible decomposition-types of complex curves of order $n$ into simple components (with each part matched to a species of that order).
 

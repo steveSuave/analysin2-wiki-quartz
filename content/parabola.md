@@ -2,7 +2,7 @@
 
 **Summary**: With the vertex $A$ as origin and the principal axis as $x$-axis, the parabola has the simple equation $y^2 = 2cx$ where $c$ is the semilatus rectum. The focus $F$ lies on the axis at $AF = c/2$, and for every point $M$ on the curve $FM = AP + AF$ — the focal radius equals abscissa-from-vertex plus vertex-focus distance. The parabola is an [[ellipse]] with infinite major semiaxis, so every ellipse property carries over with $a = \infty$: every diameter is parallel to the axis, the triangle $MFT$ formed by tangent and axis is isosceles, and the subnormal $PW = c/2$ is constant.
 
-**Sources**: chapter6.pdf §§148-152; figure 32 (in figures30-32.pdf)
+**Sources**: chapter6 §§148-152; figure 32 (in figures30-32)
 
 **Last updated**: 2026-04-26
 
@@ -32,23 +32,23 @@ Since $AF = c/2$, we have $FP = x - c/2$. Then
 
 $$FM^2 = (x - c/2)^2 + y^2 = x^2 - cx + \tfrac14 c^2 + 2cx = x^2 + cx + \tfrac14 c^2,$$
 
-so $FM = x + c/2 = AP + AF$. The focal radius equals the distance from the vertex to the foot of the ordinate, *plus* the vertex–focus distance (source: chapter6.pdf, §149). Equivalently, every point of the parabola is equidistant from the focus $F$ and the vertical line $x = -c/2$ — the directrix, although Euler does not use this name here.
+so $FM = x + c/2 = AP + AF$. The focal radius equals the distance from the vertex to the foot of the ordinate, *plus* the vertex–focus distance (source: chapter6, §149). Equivalently, every point of the parabola is equidistant from the focus $F$ and the vertical line $x = -c/2$ — the directrix, although Euler does not use this name here.
 
 ## Tangent at infinity and oblique diameters (§§150-151)
 
-In the [[ellipse]], the tangent at $M$ meets the axis at $T$ with $CT = a^2/x$ and $AT = ax/(a - x)$. For the parabola, $a$ is infinite, so $a - x \to a$ and (source: chapter6.pdf, §150):
+In the [[ellipse]], the tangent at $M$ meets the axis at $T$ with $CT = a^2/x$ and $AT = ax/(a - x)$. For the parabola, $a$ is infinite, so $a - x \to a$ and (source: chapter6, §150):
 
 $$AT = x = AP.$$
 
 That is, **the tangent meets the axis at a point $T$ such that $AT = AP$**: the subtangent is twice the abscissa, $PT = 2x$. ([Equivalent statement.](https://en.wikipedia.org/wiki/Parabola#Tangent_at_a_point_of_the_parabola))
 
-Likewise the line $MC$ from $M$ to the (infinite) centre is **parallel to the axis** $AC$. So *every diameter of a parabola is parallel to the principal axis* — a striking simplification of the [[diameter-of-conic|diameter notion]] for ellipses, where diameters meet at a finite centre. Each such oblique diameter $Mp$ bisects all chords $mn$ parallel to the tangent $MT$ at $M$ (source: chapter6.pdf, §151), in keeping with the [[diameter-of-conic|general diameter property]].
+Likewise the line $MC$ from $M$ to the (infinite) centre is **parallel to the axis** $AC$. So *every diameter of a parabola is parallel to the principal axis* — a striking simplification of the [[diameter-of-conic|diameter notion]] for ellipses, where diameters meet at a finite centre. Each such oblique diameter $Mp$ bisects all chords $mn$ parallel to the tangent $MT$ at $M$ (source: chapter6, §151), in keeping with the [[diameter-of-conic|general diameter property]].
 
 The diameter form, with $Mp = t$ and $pm = u$, becomes $u^2 = 4FM \cdot t$, i.e. $pm^2 = 4FM \cdot Mp$. **Each oblique diameter has its own latus rectum $4 \cdot FM$** — four times the focal distance to the vertex of that diameter. This is the parabolic generalisation of the diameter-form $y^2 = (h/k)(ax - x^2)$ from [[chord-rectangle-property|§95 of chapter 5]].
 
 ## Isosceles tangent triangle (§152)
 
-Combining $FM = AP + AF$ and $AP = AT$ gives $FM = AT + AF = FT$. So **the triangle $MFT$ formed by the focus, the foot of the tangent on the axis, and the point of contact is isosceles** with $FM = FT$ (source: chapter6.pdf, §152). The angle $\angle MFr = 2\angle MTA$, doubling the tangent inclination — a parabolic version of the central angle being twice the inscribed angle.
+Combining $FM = AP + AF$ and $AP = AT$ gives $FM = AT + AF = FT$. So **the triangle $MFT$ formed by the focus, the foot of the tangent on the axis, and the point of contact is isosceles** with $FM = FT$ (source: chapter6, §152). The angle $\angle MFr = 2\angle MTA$, doubling the tangent inclination — a parabolic version of the central angle being twice the inscribed angle.
 
 The perpendicular $FS$ from the focus to the tangent satisfies $FS = \sqrt{AF \cdot FM}$ — **the focal perpendicular to the tangent is the geometric mean of $AF$ and $FM$**.
 
@@ -58,7 +58,7 @@ Drop the normal $MW$ at $M$, meeting the axis at $W$. Then from $PT/PM = PM/PW$ 
 
 $$PW = \frac{PM^2}{PT} = \frac{2cx}{2x} = c.$$
 
-Wait — Euler computes $PW = c$ where his $c$ is *twice* the modern semilatus rectum. Translating to the modern convention used above: **the distance from the foot of the ordinate to the foot of the normal is a constant, equal to half the latus rectum** (the modern semilatus rectum). The result $PW = c$ in Euler's notation is "half the latus rectum, that is, the ordinate $FH$" (source: chapter6.pdf, §152). Furthermore $FW = FT = FM$ and $MW = 2\sqrt{AF \cdot FM}$.
+Wait — Euler computes $PW = c$ where his $c$ is *twice* the modern semilatus rectum. Translating to the modern convention used above: **the distance from the foot of the ordinate to the foot of the normal is a constant, equal to half the latus rectum** (the modern semilatus rectum). The result $PW = c$ in Euler's notation is "half the latus rectum, that is, the ordinate $FH$" (source: chapter6, §152). Furthermore $FW = FT = FM$ and $MW = 2\sqrt{AF \cdot FM}$.
 
 ## Notable points
 

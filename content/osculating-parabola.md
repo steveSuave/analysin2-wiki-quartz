@@ -4,7 +4,7 @@
 $$s^2 = \frac{(A^2 + B^2)\sqrt{A^2 + B^2}}{A^2 E - ABD + B^2 C}\, r,$$
 which expresses a parabola with axis along $MN$ and latus rectum $(A^2+B^2)^{3/2}/(A^2 E - ABD + B^2 C)$. This parabola — the *osculating parabola* — kisses the curve at $M$, agreeing in tangent direction *and* in second-order behavior.
 
-**Sources**: `raw/chapter14.pdf` (§§305–307). Figure 55 (in `figures55-60.pdf`).
+**Sources**: `chapter14` (§§305–307). Figure 55 (in `figures55-60`).
 
 **Last updated**: 2026-05-11.
 

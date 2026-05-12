@@ -2,7 +2,7 @@
 
 **Summary**: §§405–409 within the two-intersection framework: $CM + CN = a$ has **no algebraic solution** because $P = Mz/L$ carries the irrationality $z = \sqrt{x^2 + y^2}$; relaxing to "more than two intersections" gives infinite-family solutions like concentric-circle pairs. By contrast $CM \cdot CN = a^2$ is satisfied by **every circle** through $C$, and from each higher order one extracts an infinite family $M/N = (x^2 + y^2 + a^2)/a^2$.
 
-**Sources**: `raw/chapter17.pdf` §§405–409.
+**Sources**: `chapter17` §§405–409.
 
 **Last updated**: 2026-05-11.
 

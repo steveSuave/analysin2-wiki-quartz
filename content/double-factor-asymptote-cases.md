@@ -2,7 +2,7 @@
 
 **Summary**: When the highest member factors as $P = (ay - bx)^2 M$ — multiplicity 2 — chapter 8 refines the [[parabolic-asymptote]] analysis. After axis rotation, two leading-equation alternatives survive at infinity: I. $\alpha u^2 + \beta t = 0$ (a parabola, figure 38) or II. $\alpha u^2 + \beta u + \gamma = 0$ (parallel-line family, complex, or double). Case II splits further by discriminant: real distinct roots give two parallel straight asymptotes, each refinable individually; a double root demands $(u - c)^2 + A/t^k = 0$ refinements. The most general form is $z^2 - Az/t^p + B/t^q = 0$ with $z = u - c$ and three sub-cases on $q$ vs $2p$; the $z^2 = C/t^k$ shapes are catalogued by parity of $k$ (figures 39, 40).
 
-**Sources**: chapter8.pdf (§§204–209), figures35-39.pdf (figures 38, 39), figures40-43.pdf (figure 40).
+**Sources**: chapter8 (§§204–209), figures35-39 (figures 38, 39), figures40-43 (figure 40).
 
 **Last updated**: 2026-04-28
 

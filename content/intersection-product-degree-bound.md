@@ -2,7 +2,7 @@
 
 **Summary**: Two algebraic curves of orders $m$ and $n$ meet in at most $mn$ points (§§496–498). Euler establishes the bound case by case — two conics ($\leq 4$), conic and cubic ($\leq 6$), two cubics ($\leq 9$), two quartics ($\leq 16$) — both by algebraic elimination and by the geometric argument that a curve of order $n$ decomposes (as a *complex curve*) into $n$ straight lines, each of which meets the other curve in at most $m$ points. The bound governs how to factor a target equation degree $N$ for a construction: pick $m \cdot n = N$ if possible, otherwise a slightly larger product with simpler factors.
 
-**Sources**: `raw/chapter20.pdf` (§§496–498).
+**Sources**: `chapter20` (§§496–498).
 
 **Last updated**: 2026-05-12.
 

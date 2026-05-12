@@ -2,7 +2,7 @@
 
 **Summary**: The chapter-22 workhorse — *regula falsi*. Given a transcendental equation $f(s) = 0$, pick two trial values bracketing the root, compute the signed errors from log tables, and linearly interpolate. Iterate, narrowing the interval first to degrees, then minutes, then seconds, etc., gaining roughly one sexagesimal digit per pass.
 
-**Sources**: `raw/chapter22.pdf`, §§531–538 (used in eight of the nine problems).
+**Sources**: `chapter22`, §§531–538 (used in eight of the nine problems).
 
 **Last updated**: 2026-05-12.
 

@@ -1,8 +1,8 @@
 # Tangent Properties of a Conic (Newton's Lemmas)
 
-**Summary**: Take any diameter $AB$ of a conic with conjugate $ECF$, and draw tangents $AK, BL$ at the diameter's two endpoints (both parallel to $ECF$, by [[conjugate-diameters]] §111). For any third tangent $MT$ at any point $M$ of the curve, intersecting the two given tangents at $K$ and $L$, the rectangle property reads $AK \cdot BL = CE^2$ (§122). Adding a fourth tangent $\lambda\mu\omega$ further intersecting at $\lambda, \omega$ on $IL, KL$, one obtains $\frac{I\ell}{I\lambda} = \frac{Ko}{K\omega}$ (§123). And any straight line cutting two of the tangents in a fixed ratio cuts the third in the same ratio (§124). Euler concludes: "These are the main properties of conic sections from which NEWTON found the solution to many important problems in his *Principia*" (source: chapter5.pdf, §122).
+**Summary**: Take any diameter $AB$ of a conic with conjugate $ECF$, and draw tangents $AK, BL$ at the diameter's two endpoints (both parallel to $ECF$, by [[conjugate-diameters]] §111). For any third tangent $MT$ at any point $M$ of the curve, intersecting the two given tangents at $K$ and $L$, the rectangle property reads $AK \cdot BL = CE^2$ (§122). Adding a fourth tangent $\lambda\mu\omega$ further intersecting at $\lambda, \omega$ on $IL, KL$, one obtains $\frac{I\ell}{I\lambda} = \frac{Ko}{K\omega}$ (§123). And any straight line cutting two of the tangents in a fixed ratio cuts the third in the same ratio (§124). Euler concludes: "These are the main properties of conic sections from which NEWTON found the solution to many important problems in his *Principia*" (source: chapter5, §122).
 
-**Sources**: chapter5.pdf §§121–125, figures26-29.pdf (figures 28, 29), figures30-32.pdf (figure 30)
+**Sources**: chapter5 §§121–125, figures26-29 (figures 28, 29), figures30-32 (figure 30)
 
 **Last updated**: 2026-04-25
 
@@ -51,7 +51,7 @@ $$\frac{PM^2}{AP \cdot BP} = \frac{CE^2}{CA^2}.$$
 Therefore:
 $$AK \cdot BL = CA^2 \cdot \frac{CE^2}{CA^2} = CE^2.$$
 
-> From this there follows the outstanding property $AK \cdot BL = CE^2$. (source: chapter5.pdf, §122)
+> From this there follows the outstanding property $AK \cdot BL = CE^2$. (source: chapter5, §122)
 
 The product of the lengths the third tangent cuts off on the two end-tangents is the **square of the conjugate semidiameter** — and is therefore the same for every choice of $M$.
 
@@ -70,7 +70,7 @@ $$\frac{AK}{Ak} = \frac{B\ell}{BL}.$$
 Now if the two tangents $KL, k\ell$ meet at $o$, then by similar triangles
 $$\frac{AK}{B\ell} = \frac{Ak}{BL} = \frac{Kk}{L\ell} = \frac{ko}{\ell o} = \frac{Ko}{Lo}.$$
 
-> These are the main properties of conic sections from which NEWTON found the solution to many important problems in his *Principia*. (source: chapter5.pdf, §122–123)
+> These are the main properties of conic sections from which NEWTON found the solution to many important problems in his *Principia*. (source: chapter5, §122–123)
 
 ## The four-tangent harmonic identity (§§123–124, figure 30)
 
@@ -82,7 +82,7 @@ $$IB \cdot KL = I\lambda \cdot K\omega \implies \frac{I\ell}{I\lambda} = \frac{K
 
 If $\ell, \omega$ are bisecting points (each cutting their respective tangent in the same fixed ratio $m : n$), then the line through them cuts $IK$ in the same ratio. **In particular**: the line through the *midpoints* of $\ell\omega$ and $\lambda o$ bisects $IK$ — and therefore passes through the *center* $C$ of the conic (because $C$ is the midpoint of $IK$ when $IB = AK$ is set to make the configuration symmetric about $C$).
 
-> If the lines $\ell\omega$ and $\lambda o$ are bisected, the straight line through the two bisecting points will also bisect the straight line $IK$. For this reason it will also pass through the center $C$ of the conic section. (source: chapter5.pdf, §123)
+> If the lines $\ell\omega$ and $\lambda o$ are bisected, the straight line through the two bisecting points will also bisect the straight line $IK$. For this reason it will also pass through the center $C$ of the conic section. (source: chapter5, §123)
 
 ## Geometric proof of the ratio invariance (§124, figure 30)
 
@@ -94,7 +94,7 @@ $$\frac{Q\ell}{R\omega} = \frac{Q\lambda}{Ro},\qquad \frac{HI}{HK} = \frac{m}{n}
 
 The conclusion (§124):
 
-> If the straight line $\ell\omega$ divides both $\ell\omega$ and $\lambda o$ in the ratio $m : n$, the straight line through the two division points divides the straight line $IK$ in the same ratio. (paraphrased from chapter5.pdf, §124)
+> If the straight line $\ell\omega$ divides both $\ell\omega$ and $\lambda o$ in the ratio $m : n$, the straight line through the two division points divides the straight line $IK$ in the same ratio. (paraphrased from chapter5, §124)
 
 ## Why these are "Newton's lemmas"
 

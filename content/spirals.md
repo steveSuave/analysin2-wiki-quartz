@@ -2,7 +2,7 @@
 
 **Summary**: §526. The general transcendental-curve family expressed in polar coordinates $z = CM$ (distance from center), $s = \angle ACM$ (angle, measured as the arc on a unit circle). Any equation in $z$ and $s$ defines a spiral. Multi-valued in the same way as the [[sine-line]]: $s, s + 2\pi, s + 4\pi, \ldots$ and $-s, 2\pi - s, \ldots$ all represent the same position of the radius $CM$, so the line $CM$ extended cuts the curve in infinitely many points.
 
-**Sources**: chapter21.pdf §526, figures106-108.pdf (figure 108).
+**Sources**: chapter21 §526, figures106-108 (figure 108).
 
 **Last updated**: 2026-05-12
 

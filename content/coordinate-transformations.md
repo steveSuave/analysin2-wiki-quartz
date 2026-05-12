@@ -2,7 +2,7 @@
 
 **Summary**: The substitutions by which a curve's equation in one orthogonal coordinate system is converted to its equation in another. Euler builds them up in stages: translation of the origin along the axis (§§25–26), translation of the axis itself (§§27–28), a right-angle swap of abscissa and ordinate (§§29–30), a rotation about the common origin (§§31–32), and finally the full rigid motion combining translation and rotation (§§33–34).
 
-**Sources**: chapter2.pdf, figures6-10.pdf (figures 7–10), figures11-14.pdf (figure 11)
+**Sources**: chapter2, figures6-10 (figures 7–10), figures11-14 (figure 11)
 
 **Last updated**: 2026-04-24
 
@@ -10,7 +10,7 @@
 
 ## Why transformations matter (§§23–24)
 
-A curve is defined once its shape is fixed, but its *equation* depends on two arbitrary choices — the axis $RS$ and the origin $A$ of the abscissas. "Since there are an infinite number of different ways of making these choices, so there are an infinite number of different equations for the same curve" (source: chapter2.pdf, §23). The reverse does not hold: different curves always give different equations. Chapter 2 gives the substitutions that carry one valid equation to another, so that the set of all equations for a fixed curve can be generated from any one of them.
+A curve is defined once its shape is fixed, but its *equation* depends on two arbitrary choices — the axis $RS$ and the origin $A$ of the abscissas. "Since there are an infinite number of different ways of making these choices, so there are an infinite number of different equations for the same curve" (source: chapter2, §23). The reverse does not hold: different curves always give different equations. Chapter 2 gives the substitutions that carry one valid equation to another, so that the set of all equations for a fixed curve can be generated from any one of them.
 
 Throughout the chapter Euler works with orthogonal coordinates on the curve side; the oblique case is handled separately in [[oblique-coordinates]].
 
@@ -40,7 +40,7 @@ $$
 x = t - f, \qquad y = u - g.
 $$
 
-Again $f$ and $g$ are arbitrary, so the pair of substitutions produces infinitely many equations for the same curve. "If two equations … differ from each other only in that one can be transformed into the other by increasing or decreasing the coordinates, then both equations, although different, still exhibit the same curve" (source: chapter2.pdf, §28).
+Again $f$ and $g$ are arbitrary, so the pair of substitutions produces infinitely many equations for the same curve. "If two equations … differ from each other only in that one can be transformed into the other by increasing or decreasing the coordinates, then both equations, although different, still exhibit the same curve" (source: chapter2, §28).
 
 ## Swap of abscissa and ordinate (§§29–30)
 

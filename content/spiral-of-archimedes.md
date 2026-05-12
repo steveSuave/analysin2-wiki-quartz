@@ -2,7 +2,7 @@
 
 **Summary**: §526. The simplest spiral, $z = as$ in polar coordinates: distance proportional to angle. Tangent to the axis $AC$ at $C$; intersects $AC$ and $BC$ at right angles infinitely many times as it spirals outward. $BCB^{-1}$ is the curve's diameter. Drawn as figure 109.
 
-**Sources**: chapter21.pdf §526, figures109-110.pdf (figure 109).
+**Sources**: chapter21 §526, figures109-110 (figure 109).
 
 **Last updated**: 2026-05-12
 
@@ -34,7 +34,7 @@ Each gives a *point* on the spiral, distinct, separated by $2\pi a$ along the sa
 
 ## Discoverer
 
-> This curve is usually called by the name of its discoverer, the **spiral of Archimedes**. (source: chapter21.pdf, §526)
+> This curve is usually called by the name of its discoverer, the **spiral of Archimedes**. (source: chapter21, §526)
 
 Once the equation $z = as$ is known, *all* intersections of the spiral with any straight line (through $C$ or elsewhere) become calculable: substitute the line's polar equation and solve.
 

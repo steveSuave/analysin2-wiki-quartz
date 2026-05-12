@@ -2,7 +2,7 @@
 
 **Summary**: The 3D analogue of Book II's chapter 2. Builds up the most general rigid motion in space in three stages — origin translation (§87), in-plane rotation $CT$ of the $xy$-axis (§§88–89, figure 140), tilt of the $xy$-plane about $AP$ (§90, figure 141), and the full composition (§§91–92) — yielding a six-parameter substitution $x = x(p, q, r), y = y(p, q, r), z = z(p, q, r)$ that leaves the surface invariant. From this Euler extracts **degree invariance** (§§93–94), **planes = first-order surfaces** (§§96–97), and the **angle of inclination** of a given plane $\alpha x + \beta y + \gamma z = a$ to each coordinate plane (§§99–100, figure 142).
 
-**Sources**: `raw/appendix4.pdf`, §§86–100. Figures 140, 141 in `raw/figures138-141.pdf`. Figure 142 in `raw/figures142-144.pdf`.
+**Sources**: `appendix4`, §§86–100. Figures 140, 141 in `figures138-141`. Figure 142 in `figures142-144`.
 
 **Last updated**: 2026-05-12.
 
@@ -41,7 +41,7 @@ $$
 
 ## §§93–96 — Degree invariance
 
-> Although the general equation is usually very complicated, still if we consider the total degree of the coordinates, that total degree is always equal to the total degree of the original coordinates $x, y, z$. (source: appendix4.pdf, §94)
+> Although the general equation is usually very complicated, still if we consider the total degree of the coordinates, that total degree is always equal to the total degree of the original coordinates $x, y, z$. (source: appendix4, §94)
 
 The sphere $x^2 + y^2 + z^2 = a^2$ is second-degree and stays second-degree (§94). An $n$th-order surface admits sections of degree $\le n$ (§95), recovering the §50 invariance of [[oblique-plane-section-method]] from a higher vantage point. See [[degree-invariance-surfaces]].
 

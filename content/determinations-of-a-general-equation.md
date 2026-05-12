@@ -2,7 +2,7 @@
 
 **Summary**: The general polynomial equation of order $n$ carries $\frac{(n+1)(n+2)}{2}$ arbitrary constants (one per monomial $x^i y^j$ with $i + j \le n$), but only $\frac{n(n+3)}{2} = \frac{(n+1)(n+2)}{2} - 1$ of them are *independent*. The missing one is absorbed by the projective scaling of the equation: multiplying every constant by a common factor leaves the curve unchanged, so the curve is determined by the *ratios* of the constants rather than by their absolute values. This is the count that governs how many points are needed to fix a curve — see [[curve-through-given-points]].
 
-**Sources**: chapter4.pdf
+**Sources**: chapter4
 
 **Last updated**: 2026-04-24
 
@@ -16,7 +16,7 @@ The naive answer from [[general-equation-of-order-n]] is $m = \frac{(n+1)(n+2)}{
 
 ## The reduction (§75)
 
-> This equation $\alpha + \beta x + \gamma y = 0$ would seem to have three different determinations, from the three constants $\alpha, \beta,$ and $\gamma$. However, we know from the nature of equations that the equation is really determined by the ratio between these constants, that is, the ratio of two of them to the third. (source: chapter4.pdf, §75)
+> This equation $\alpha + \beta x + \gamma y = 0$ would seem to have three different determinations, from the three constants $\alpha, \beta,$ and $\gamma$. However, we know from the nature of equations that the equation is really determined by the ratio between these constants, that is, the ratio of two of them to the third. (source: chapter4, §75)
 
 Euler's example: if $\beta = -\alpha$ and $\gamma = 2\alpha$, the equation $\alpha - \alpha x + 2\alpha y = 0$ is already determined — divide through by $\alpha$ (assuming $\alpha \ne 0$) and it becomes $1 - x + 2y = 0$. The $\alpha$ never had any effect on which curve was described.
 

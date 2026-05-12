@@ -6,7 +6,7 @@ $$
 $$
 a circle of radius $\sqrt{a^2 - f^2 \sin^2\phi}$ centered at the foot of the perpendicular from the sphere center. Closing §§84–85 re-state the universal oblique-section algorithm (figure 139) with $f, \theta, \phi$ — the appendix's final consolidation of the section method developed in chapters 2 and 3.
 
-**Sources**: `raw/appendix3.pdf`, §§81–85. Figures 138, 139 in `raw/figures138-141.pdf`.
+**Sources**: `appendix3`, §§81–85. Figures 138, 139 in `figures138-141`.
 
 **Last updated**: 2026-05-12.
 
@@ -16,7 +16,7 @@ a circle of radius $\sqrt{a^2 - f^2 \sin^2\phi}$ centered at the foot of the per
 
 From elementary geometry every plane section of a sphere is a circle. The §81 program makes the algebraic derivation explicit, so it can serve as the simplest verification of the methods developed through chapter 2.
 
-Sphere centered at $C$, radius $a$, in the plane of the table top (figure 138). The straight line $DT$ is the trace of the cutting plane on the table; the perpendicular from $C$ to that line is $CD = f$; the inclination of the cutting plane to the table is $\phi$ (source: appendix3.pdf, §81).
+Sphere centered at $C$, radius $a$, in the plane of the table top (figure 138). The straight line $DT$ is the trace of the cutting plane on the table; the perpendicular from $C$ to that line is $CD = f$; the inclination of the cutting plane to the table is $\phi$ (source: appendix3, §81).
 
 ## §82 — Substitution and section equation
 
@@ -44,17 +44,17 @@ This is a circle with
 $$
 \text{radius } = \sqrt{a^2 - f^2 \sin^2\phi} ,
 $$
-center at the foot of the perpendicular from the sphere center to the cutting plane (i.e., at $u = f\cos\phi, t = 0$ in section coordinates — the geometric point $c$ where the perpendicular from $C$ to the plane meets the cutting plane, source: appendix3.pdf, §83).
+center at the foot of the perpendicular from the sphere center to the cutting plane (i.e., at $u = f\cos\phi, t = 0$ in section coordinates — the geometric point $c$ where the perpendicular from $C$ to the plane meets the cutting plane, source: appendix3, §83).
 
 The radius vanishes when $f = a/\sin\phi$ — the cutting plane is tangent to the sphere. Imaginary radius when $f > a/\sin\phi$ — no intersection.
 
-> In a similar way we could investigate the section by any plane of any solid, provided we have the equation in three variables of the solid. (source: appendix3.pdf, §83)
+> In a similar way we could investigate the section by any plane of any solid, provided we have the equation in three variables of the solid. (source: appendix3, §83)
 
 ## §§84–85 — Closing general algorithm (figure 139)
 
 The appendix closes with a re-statement of the [[oblique-plane-section-method]] from §§47–50, with figure 139's labelling: $AD = f$, $\angle ADE = \theta$, plane inclination $\phi$.
 
-From any point $M$ on the section, drop $MQ \perp$ table plane and let $TM = u, DT = t$ in the cutting plane. After dropping the perpendicular $TV$ from $T$ to the axis $AD$ in the table plane (source: appendix3.pdf, §85):
+From any point $M$ on the section, drop $MQ \perp$ table plane and let $TM = u, DT = t$ in the cutting plane. After dropping the perpendicular $TV$ from $T$ to the axis $AD$ in the table plane (source: appendix3, §85):
 $$
 QM = u\sin\phi ,\quad TQ = u\cos\phi ,\quad TV = t\sin\theta ,\quad DV = t\cos\theta ,
 $$
@@ -69,7 +69,7 @@ z = u\sin\phi .
 $$
 Substituting into any surface equation $F(x, y, z) = 0$ produces the section equation in $(t, u)$.
 
-> This method is almost the same as that which we used before in section 50. (source: appendix3.pdf, §85)
+> This method is almost the same as that which we used before in section 50. (source: appendix3, §85)
 
 — ending the Appendix on Surfaces.
 

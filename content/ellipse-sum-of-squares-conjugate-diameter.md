@@ -2,7 +2,7 @@
 
 **Summary**: §368 of [[chapter-16-on-finding-curves-from-properties-of-the-ordinate]]. An elegant ellipse theorem: for any pair of conjugate diameters $AB, EF$ with circumscribed tangent parallelogram $GHIK$, the sum of squares of the two distances from the parallelogram's diagonals to the ellipse, measured along any chord parallel to one of the conjugate diameters, is constant — equal to twice the squared semi-conjugate-diameter. Geometrically a refinement of [[conjugate-diameters]]; algebraically the $n = 2$ instance of [[sum-of-ordinate-powers-curves]].
 
-**Sources**: `raw/chapter16.pdf` (§368). Figure 79 (in `figures76-80.pdf`).
+**Sources**: `chapter16` (§368). Figure 79 (in `figures76-80`).
 
 **Last updated**: 2026-05-11.
 

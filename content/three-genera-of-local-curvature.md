@@ -2,7 +2,7 @@
 
 **Summary**: §§332–335. Euler's classification claim: *every* local phenomenon on an algebraic curve falls into one of three genera. (1) **Continuous curvature** with no inflection and no cusp: osculating radius finite. (2) **Inflection point**: osculating radius infinitely large or infinitely small, with odd-exponent leading term. (3) **Cusp** (or *reflex point*): osculating radius infinitely large or infinitely small, with even-exponent leading term, two branches mutually tangent. Two configurations are *not* possible: a finite-angle corner like figure 66, and a "smooth-cusp" like figure 67 where two branches with a common tangent are one concave and one convex. The latter prohibition leads Euler into a discussion of L'Hospital's "cusps of the second species" and the subtle question of what counts as a continuation of an arc.
 
-**Sources**: `raw/chapter14.pdf` (§§332–335). Figures 63, 64, 66, 67 (in `figures61-67.pdf`).
+**Sources**: `chapter14` (§§332–335). Figures 63, 64, 66, 67 (in `figures61-67`).
 
 **Last updated**: 2026-05-11.
 

@@ -2,7 +2,7 @@
 
 **Summary**: §§367–373 of [[chapter-16-on-finding-curves-from-properties-of-the-ordinate]]. Given the symmetric condition $PM^n + PN^n = a^n$ on the two ordinates of a two-valued curve $y^2 - Py + Q = 0$, Newton's identities pin down one polynomial relation in $P, Q$. The cleanest closed form is the master equation $(P - y)^n + y^n = a^n$, expressing the fact that if $y$ is one ordinate then $P - y$ is the other. An alternate form $y^n + (Q/y)^n = a^n$ uses the product instead. The equations extend to negative-integer and fractional exponents.
 
-**Sources**: `raw/chapter16.pdf` (§§367–373). Figure 78 (in `figures76-80.pdf`) for the setup.
+**Sources**: `chapter16` (§§367–373). Figure 78 (in `figures76-80`) for the setup.
 
 **Last updated**: 2026-05-11.
 

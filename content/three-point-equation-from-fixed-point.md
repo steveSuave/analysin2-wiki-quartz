@@ -2,7 +2,7 @@
 
 **Summary**: §§426–434: the chapter-17 framework promoted to three intersections per line through $C$. With $z^3 - Pz^2 + Qz - R = 0$ ($P, R$ odd and $Q$ even in $\sin\phi, \cos\phi$), the rectangular form is $K - L + M - N = 0$ with $K, L, M, N$ homogeneous of degrees $n+3, n+2, n+1, n$, and $C$ is a **multiplicity-$n$ point** of the order-$(n+3)$ curve. Symmetric-function constraints (constant $pq + pr + qr$, $p^2 + q^2 + r^2$, $p^4 + q^4 + r^4$) are solved as in [[ordinate-powers-from-fixed-point]]; §434 closes the chapter by noting the four-intersection problem requires nothing new.
 
-**Sources**: `raw/chapter17.pdf` §§426–434.
+**Sources**: `chapter17` §§426–434.
 
 **Last updated**: 2026-05-11.
 

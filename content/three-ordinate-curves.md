@@ -2,7 +2,7 @@
 
 **Summary**: §§374–379 of [[chapter-16-on-finding-curves-from-properties-of-the-ordinate]]. The two-ordinate analysis of §§364–373 extends directly to curves with three ordinates per abscissa, $y^3 - P y^2 + Q y - R = 0$. Vieta gives sum $P$, pair-product $Q$, triple-product $R$, and Newton's identities express any symmetric polynomial in the three ordinates as a polynomial in $P, Q, R$. Concrete applications: constant power sums (§375), constant sums of square or cube roots (§§376–377), the §378 general solution via the quadratic-in-$y$ resolvent, and the §379 constant-area-triangle problem solved by Heron's formula.
 
-**Sources**: `raw/chapter16.pdf` (§§374–379). No figure references.
+**Sources**: `chapter16` (§§374–379). No figure references.
 
 **Last updated**: 2026-05-11.
 

@@ -6,7 +6,7 @@ $$
 $$
 has the property that **every plane section is a conic** — i.e. a (possibly degenerate) curve of order at most 2. Linear surfaces ($\alpha = \cdots = \zeta = 0$) are planes; every section of a plane by another plane is a straight line (Euclid). The §51 theorem is the master motivation for chapter 3's case-by-case study of cylinder, cone, and sphere sections.
 
-**Sources**: `raw/appendix2.pdf`, §51.
+**Sources**: `appendix2`, §51.
 
 **Last updated**: 2026-05-12.
 
@@ -14,7 +14,7 @@ has the property that **every plane section is a conic** — i.e. a (possibly de
 
 ## §51 — The two-part statement
 
-**Linear case.** If the equation has total degree 1, $\alpha x + \beta y + \gamma z = a$, then each section is a straight line, and the surface itself is a plane (source: appendix2.pdf, §51):
+**Linear case.** If the equation has total degree 1, $\alpha x + \beta y + \gamma z = a$, then each section is a straight line, and the surface itself is a plane (source: appendix2, §51):
 > From Euclid we know that the intersection of two planes must be a straight line.
 
 **Quadratic case.** If the equation is the general quadric
@@ -22,7 +22,7 @@ $$
 \alpha x^2 + \beta y^2 + \gamma z^2 + \delta xy + \epsilon xz + \zeta yz + ax + by + cz + e^2 = 0 ,
 $$
 then
-> [the surface] will have for every section an equation which is either a straight line or at most a second order curve. There is absolutely no section whose nature cannot be expressed by a second degree equation. (source: appendix2.pdf, §51)
+> [the surface] will have for every section an equation which is either a straight line or at most a second order curve. There is absolutely no section whose nature cannot be expressed by a second degree equation. (source: appendix2, §51)
 
 ## Why it works — via §50
 

@@ -2,7 +2,7 @@
 
 **Summary**: Euler tries three candidate principles for carving the infinite family of algebraic curves into classes. The first two — *genus* (number of ordinates per abscissa) and *number of terms in the equation* — both fail because they depend on the arbitrary choice of axis and origin. The third — *degree of the equation* — succeeds, thanks to the degree-invariance theorem of chapter 2. Euler therefore defines the **order** of an algebraic curve as the degree of any equation for it, and then surveys what each order contains: first-order lines are only straight lines; second-order lines are conic sections; higher orders have progressively more species, with $\frac{(n+1)(n+2)}{2}$ arbitrary constants at order $n$. The chapter closes with the distinction between *simple* and *complex* (reducible) curves.
 
-**Sources**: chapter3.pdf, figures15-18.pdf (figure 16)
+**Sources**: chapter3, figures15-18 (figure 16)
 
 **Last updated**: 2026-04-24
 
@@ -10,7 +10,7 @@
 
 ## Why this chapter
 
-[[chapter-1-on-curves-in-general]] gave a first cut at classification — algebraic vs. transcendental, continuous vs. discontinuous, single-valued vs. multi-valued. Those divisions are too coarse: the algebraic class alone contains an infinite variety of curves, and "the mind is aided in its examination of the curves" only if that class is sub-divided further (source: chapter3.pdf, §47). Chapter 3 is Euler's systematic search for the right sub-division. Because all information about an algebraic curve lives in its equation, the classifying principle must be extracted from the equation — but it must also be invariant under the coordinate changes of [[chapter-2-on-the-change-of-coordinates]], lest the same curve land in two different classes.
+[[chapter-1-on-curves-in-general]] gave a first cut at classification — algebraic vs. transcendental, continuous vs. discontinuous, single-valued vs. multi-valued. Those divisions are too coarse: the algebraic class alone contains an infinite variety of curves, and "the mind is aided in its examination of the curves" only if that class is sub-divided further (source: chapter3, §47). Chapter 3 is Euler's systematic search for the right sub-division. Because all information about an algebraic curve lives in its equation, the classifying principle must be extracted from the equation — but it must also be invariant under the coordinate changes of [[chapter-2-on-the-change-of-coordinates]], lest the same curve land in two different classes.
 
 ## Structure of the chapter
 

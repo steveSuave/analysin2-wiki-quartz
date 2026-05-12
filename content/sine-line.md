@@ -2,7 +2,7 @@
 
 **Summary**: §520. The curve $y/a = \arcsin(x/c)$ — the simplest transcendental curve of the circular-arc genus. Multi-valued: any vertical line cuts it in infinitely many points $s, \pi-s, 2\pi+s, 3\pi-s, \ldots$ Leibniz's name. Also the *cosine line* up to a $\pi a/2$ shift. Drawn as figure 104.
 
-**Sources**: chapter21.pdf §520, figures103-105.pdf (figure 104).
+**Sources**: chapter21 §520, figures103-105 (figure 104).
 
 **Last updated**: 2026-05-12
 
@@ -34,7 +34,7 @@ $$PM^1 = as, \quad PM^2 = a(\pi - s), \quad PM^3 = a(2\pi + s), \quad \ldots$$
 
 The curve consists of infinitely many **identical pieces** $AE^1A^1, A^1F^1A^2, A^2E^2A^3, \ldots$, each spanning a height of $\pi a$. Two distinguished parallel lines $BC$ and a mirror, passing through $E$ and $F$ at distances $AC = AB = c$, are **diameters** (the curve is symmetric across each). The intervals $E^1E^2, E^2E^3, E^1E^{-1}, \ldots$ all equal $2a\pi$, as do the intervals $F^1F^2, F^1F^{-1}, \ldots$
 
-> Leibniz called this curve the **sine line**, because it can be easily used to find the sine of any arc. (source: chapter21.pdf, §520)
+> Leibniz called this curve the **sine line**, because it can be easily used to find the sine of any arc. (source: chapter21, §520)
 
 ## Sine vs cosine
 

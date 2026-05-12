@@ -2,7 +2,7 @@
 
 **Summary**: An *osculating* curve is a simpler curve that coincides with a given curve at a point so closely that, for at least a very small distance, the two are the same. Just as the tangent line is the simplest curve that touches at a point, the osculating curve is the simplest curve that *kisses* — agrees in direction *and* in higher-order behavior. Euler develops the notion as a refinement of [[tangent-by-translation|the tangent algorithm of chapter 13]]: given a point $M$ on a curve, the osculating curve at $M$ comes from keeping more terms in the local expansion than just the linear truncation.
 
-**Sources**: `raw/chapter14.pdf` (§304).
+**Sources**: `chapter14` (§304).
 
 **Last updated**: 2026-05-11.
 

@@ -2,7 +2,7 @@
 
 **Summary**: As the abscissa of a [[hyperbola]] grows without bound, the tangent direction approaches a fixed line through the centre with slope $\pm b/a$. These two lines — never meeting the curve, but coinciding with it at infinity — are the **asymptotes**, the projective analogue of the parabola's directrix. Their angle has tangent $2ab/(a^2 - b^2)$, becoming a right angle when $a = b$ (the *equilateral hyperbola*). Taking an asymptote as axis and the parallel to the other as ordinate, the hyperbola has the simple equation $xy = (a^2 + b^2)/4$. In this frame: any chord parallel to $Gh$ has midpoint on the curve where the tangent meets it, the rectangle $QM \cdot QN$ between curve and asymptote is constant, and the rectangle $Mm \cdot Mn = b^2$ between curve and asymptote — Apollonius's principal asymptotic property — drops out as a one-line algebraic identity.
 
-**Sources**: chapter6.pdf §§158-165; figures 33-34 (in figures33-34.pdf)
+**Sources**: chapter6 §§158-165; figures 33-34 (in figures33-34)
 
 **Last updated**: 2026-04-26
 
@@ -14,7 +14,7 @@ In the [[hyperbola]] equation $y^2 = (b^2/a^2)(x^2 - a^2)$, the tangent at $M$ m
 
 $$\tan\angle PTM = \frac{PM}{PT} = \frac{b^2 x}{a^2 y}, \qquad y = \frac{b\sqrt{x^2 - a^2}}{a} \to \frac{bx}{a}\ (x \to \infty),$$
 
-so $\tan\angle ACD = b/a$ in the limit. **Erect the perpendicular $AD$ at $A$ with length $b$**; the line $CD$ extended in both directions never touches the curve, but the curve approaches it as closely as we please. The line on the opposite side $CK$ behaves the same way for the branches $Bk, Bi$. Such a line is called an **asymptote** (source: chapter6.pdf, §158). The hyperbola has *two* asymptotes, $ICk$ and $KCi$, crossing at $C$.
+so $\tan\angle ACD = b/a$ in the limit. **Erect the perpendicular $AD$ at $A$ with length $b$**; the line $CD$ extended in both directions never touches the curve, but the curve approaches it as closely as we please. The line on the opposite side $CK$ behaves the same way for the branches $Bk, Bi$. Such a line is called an **asymptote** (source: chapter6, §158). The hyperbola has *two* asymptotes, $ICk$ and $KCi$, crossing at $C$.
 
 ## Equilateral hyperbola (§159)
 
@@ -34,13 +34,13 @@ so
 
 $$\boxed{\,Mm \cdot Nm = Mm \cdot Mn = Nn \cdot Mn = Nn \cdot Nm = b^2.\,}$$
 
-The rectangle on the two intercepts of any chord between the curve and the two asymptotes is the **constant $b^2 = AD^2$** (source: chapter6.pdf, §160). This is the principal asymptotic property of the hyperbola — Apollonius's theorem in algebraic form.
+The rectangle on the two intercepts of any chord between the curve and the two asymptotes is the **constant $b^2 = AD^2$** (source: chapter6, §160). This is the principal asymptotic property of the hyperbola — Apollonius's theorem in algebraic form.
 
 Drawing $Mr$ from $M$ parallel to one asymptote $Cd$ and $Cr$ along the other, the segments $Mr$ and $Cr$ satisfy
 
 $$Mr \cdot Cr = \frac{a^2 + b^2}{4}.$$
 
-So if one extends from $A$ the line $AE$ parallel to one asymptote and meeting the other at $E$, then $AE = CE = \tfrac12\sqrt{a^2 + b^2}$ and $Mr \cdot Cr = AE \cdot CE$. This is **the principal property of the relationship between a hyperbola and its asymptotes** (source: chapter6.pdf, §160).
+So if one extends from $A$ the line $AE$ parallel to one asymptote and meeting the other at $E$, then $AE = CE = \tfrac12\sqrt{a^2 + b^2}$ and $Mr \cdot Cr = AE \cdot CE$. This is **the principal property of the relationship between a hyperbola and its asymptotes** (source: chapter6, §160).
 
 ## Hyperbola in asymptote coordinates: $xy = h^2$ (§161)
 
@@ -48,7 +48,7 @@ Take **one asymptote as the axis of abscissas, the centre $C$ as origin, and ord
 
 $$\boxed{\,xy = h^2,\qquad y = \frac{h^2}{x}.\,}$$
 
-The hyperbola appears as an inverse-square hyperbola in this oblique frame. As $x \to 0$, $y \to \infty$; as $x \to \infty$, $y \to 0$ — the two asymptotes are the coordinate axes themselves (source: chapter6.pdf, §161).
+The hyperbola appears as an inverse-square hyperbola in this oblique frame. As $x \to 0$, $y \to \infty$; as $x \to \infty$, $y \to 0$ — the two asymptotes are the coordinate axes themselves (source: chapter6, §161).
 
 This is the simplest possible equation for the hyperbola, paralleling $y^2 = 2cx$ for the [[parabola]].
 
@@ -60,7 +60,7 @@ $$u^2 - \frac{GH}{CH}\,t\,u + \frac{GH^2}{CH \cdot CG}\,h^2 = 0,$$
 
 whose two roots $QM, QN$ have sum $\frac{GH}{CH}t = QR$ and product $\frac{GH^2}{CH \cdot CG} h^2$.
 
-Sum of roots equals $QR$ means $QM + QN = QR$, hence (source: chapter6.pdf, §162):
+Sum of roots equals $QR$ means $QM + QN = QR$, hence (source: chapter6, §162):
 
 $$QM = RN \quad\text{and}\quad QN = RM.$$
 
@@ -78,7 +78,7 @@ Since the rectangle $QM \cdot QN = (GH^2 / CH \cdot CG) h^2$ depends only on the
 
 $$QM \cdot QN = QM \cdot MR = RN \cdot RM = RN \cdot NQ = q^2.$$
 
-This is **a significant property of hyperbolas drawn within their asymptotes** (source: chapter6.pdf, §163).
+This is **a significant property of hyperbolas drawn within their asymptotes** (source: chapter6, §163).
 
 ## Lines crossing both branches (§§164-165)
 
@@ -90,7 +90,7 @@ The two roots $qM$ and $-qn$ (the second negative because directed toward the ot
 
 $$qM \cdot qn = qM \cdot rM = rn \cdot qn = rn \cdot rM = \frac{Gh^2}{CG \cdot Ch}\,h^2.$$
 
-**This rectangle is constant for any line $Mn$ parallel to $Gh$**, regardless of whether the chord $Mn$ stays on one branch or crosses to the other (source: chapter6.pdf, §165).
+**This rectangle is constant for any line $Mn$ parallel to $Gh$**, regardless of whether the chord $Mn$ stays on one branch or crosses to the other (source: chapter6, §165).
 
 ## Notable points
 

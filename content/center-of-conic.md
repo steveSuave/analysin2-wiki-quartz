@@ -4,7 +4,7 @@
 $$AD = \frac{2\beta\zeta - \gamma\epsilon}{\epsilon^2 - 4\delta\zeta},\qquad CD = \frac{2\gamma\delta - \beta\epsilon}{\epsilon^2 - 4\delta\zeta},$$
 *independent of the obliquity* of the coordinate system (§§106–107). Each diameter is bisected by the center (§108). Euler defines the center in §107: "Since this point in any second order line is unique and all diameters pass through it, it is usually called the **CENTER** of the conic section."
 
-**Sources**: chapter5.pdf §§101–110, figures23-25.pdf (figures 25, 26)
+**Sources**: chapter5 §§101–110, figures23-25 (figures 25, 26)
 
 **Last updated**: 2026-04-25
 
@@ -66,17 +66,17 @@ $$(\epsilon^2 - 4\delta\zeta)g = 2\beta\zeta - \gamma\epsilon,\qquad g = \frac{2
 and
 $$h = \frac{2\gamma\delta - \beta\epsilon}{\epsilon^2 - 4\delta\zeta}.$$
 
-> In these calculations the quantities $\mu$ and $\nu$ do not appear; the obliquity of the ordinate $pMn$ depends on these, so that it is clear that the point $C$ remains the same no matter how the obliquity varies. (source: chapter5.pdf, §106)
+> In these calculations the quantities $\mu$ and $\nu$ do not appear; the obliquity of the ordinate $pMn$ depends on these, so that it is clear that the point $C$ remains the same no matter how the obliquity varies. (source: chapter5, §106)
 
 This is the key fact: every diameter — whatever its associated chord direction — passes through this single point $(g, h)$.
 
 ## All diameters pass through the center (§107)
 
-> It follows that all diameters $IG$ and $ig$ pass through the same point $C$. Once this point is found, all diameters pass through it, and conversely, all chords which pass through the point are diameters which bisect all chords drawn with a certain angle. (source: chapter5.pdf, §107)
+> It follows that all diameters $IG$ and $ig$ pass through the same point $C$. Once this point is found, all diameters pass through it, and conversely, all chords which pass through the point are diameters which bisect all chords drawn with a certain angle. (source: chapter5, §107)
 
 This justifies Euler's naming:
 
-> Since this point in any second order line is unique and all diameters pass through it, it is usually called the **CENTER** of the conic section. (source: chapter5.pdf, §107)
+> Since this point in any second order line is unique and all diameters pass through it, it is usually called the **CENTER** of the conic section. (source: chapter5, §107)
 
 The "conversely" is significant: any chord through the center *is* a diameter — it bisects all chords parallel to *some* direction (namely, the direction whose diameter is that chord). So through the center there is a one-parameter family of diameter–chord-direction pairings. We will see in [[conjugate-diameters]] that for each diameter, the chord direction it bisects is itself a diameter — its *conjugate*.
 
@@ -88,7 +88,7 @@ So the *midpoint* of the segment $KH$ on the axis is at abscissa $g = AD$ — th
 
 Since the diameter is a straight line and the center $C$ lies on it (§107), and the projection of $C$ onto the axis is the midpoint of $KH$ on the axis, $C$ is the midpoint of $KH$ on the diameter itself. Hence:
 
-> Not only do all diameters pass through the same point $C$, but they are also bisected by that point. (source: chapter5.pdf, §108)
+> Not only do all diameters pass through the same point $C$, but they are also bisected by that point. (source: chapter5, §108)
 
 ## Choosing the center as origin (§§109–110)
 
@@ -118,7 +118,7 @@ The remarkable feature of the §106 calculation is that the obliquity $(\mu, \nu
 
 This is a coordinate-invariance theorem analogous to [[degree-invariance]] (the degree of the equation is preserved under all coordinate changes). The center is intrinsic to the conic, not to the equation.
 
-> The point $C$ remains the same no matter how the obliquity varies. (source: chapter5.pdf, §106)
+> The point $C$ remains the same no matter how the obliquity varies. (source: chapter5, §106)
 
 Three intrinsic invariants of a second-order line have now been identified: order ([[order-of-an-algebraic-curve]]), the diameter family (chapter 5 §§87–91), and the center (this page). Foci, latus rectum, and principal axes are upcoming intrinsics in [[principal-axes-and-foci]].
 

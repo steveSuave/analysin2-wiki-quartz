@@ -2,7 +2,7 @@
 
 **Summary**: §516. Every number has infinitely many logarithms, only one of which is real. From $-1 = 1/(-1)$ we get $\log(-1) = -\log(-1)$ but $\log(-1) \neq 0$; combining with $\log(-1)^2 = \log 1 = 0$ produces $2\log(-1) = 0$, an apparent contradiction unless logarithms are infinitely-multi-valued.
 
-**Sources**: chapter21.pdf §516.
+**Sources**: chapter21 §516.
 
 **Last updated**: 2026-05-12
 
@@ -34,7 +34,7 @@ But $\log(-1)^2 = \log 1 = 0$, hence $2\log(-1) \equiv 0$ — meaning $2 \log(-1
 
 ## The §517 statement
 
-> Every number has an infinite number of logarithms, among which no more than one is real. (source: chapter21.pdf, §516)
+> Every number has an infinite number of logarithms, among which no more than one is real. (source: chapter21, §516)
 
 The complex logarithms of unity include $2\log(-1), 3\log\frac{-1+\sqrt{-3}}{2}, 4\log(-1), 4\log(\pm i)$, "and an infinite number of others may be obtained by the extraction of roots of unity". In modern notation, $\log 1 = 2k\pi i$ for all $k \in \mathbb{Z}$.
 
@@ -54,9 +54,9 @@ The §516 paradox is the algebraic shadow of the §515 [[discrete-points-below-a
 
 ## Euler's own assessment
 
-> It is not clear how this paradox can be reconciled with the usual idea of quantity. (source: chapter21.pdf, §516)
+> It is not clear how this paradox can be reconciled with the usual idea of quantity. (source: chapter21, §516)
 
-> Although we have explained the second paradox, the first one still retains its vigor, insofar as we have shown that the logarithmic curve has an infinite number of discrete points below the axis. (source: chapter21.pdf, §516)
+> Although we have explained the second paradox, the first one still retains its vigor, insofar as we have shown that the logarithmic curve has an infinite number of discrete points below the axis. (source: chapter21, §516)
 
 Euler is satisfied that the multi-valued-logarithm account is *consistent*, but not that it dissolves the discrete-point anomaly — that remains a genuine pre-calculus puzzle.
 

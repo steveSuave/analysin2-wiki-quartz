@@ -2,7 +2,7 @@
 
 **Summary**: A curve has $n$ diameters meeting at $C$ with angle $\pi/n$ between adjacent diameters iff, in polar coordinates $(z, s)$ centered at $C$, the equation $Z = 0$ depends on $s$ only through $\cos ns$ (§§347–354). Converting back to rectangular coordinates via $z^2 = x^2 + y^2$ and $z^n \cos ns = \mathrm{Re}\,(x + iy)^n$ — the Chebyshev expansion — the equation becomes a non-irrational function of $x^2 + y^2$ and the "Chebyshev real part" $T_n(x, y)$: $x^2 - y^2$ for $n=2$, $x^3 - 3xy^2$ for $n=3$, $x^4 - 6x^2 y^2 + y^4$ for $n=4$, $x^5 - 10 x^3 y^2 + 5 x y^4$ for $n=5$, etc. The "simplest" curve in each family — order $n$ with $n$ asymptotes bounding a regular $n$-gon centered at $C$ — falls out as $T_n(x, y) = a(x^2 + y^2)^{(n-2)/2} + \cdots + c$ (§351 for $n=3$, §353 for $n=5$).
 
-**Sources**: `raw/chapter15.pdf` (§§347–354); figures 70 ($n=2$), 71 ($n=3$), 72 ($n=4$) in `raw/figures68-71.pdf` and `raw/figures72-75.pdf`.
+**Sources**: `chapter15` (§§347–354); figures 70 ($n=2$), 71 ($n=3$), 72 ($n=4$) in `figures68-71` and `figures72-75`.
 
 **Last updated**: 2026-05-11.
 
@@ -60,7 +60,7 @@ $$z^n \cos ns \;=\; x^n - \frac{n(n-1)}{1 \cdot 2}\, x^{n-2} y^2 + \frac{n(n-1)(
 This is the real part of $(x + iy)^n$, alternating signs on the even powers of $y$. With $t = x^2 + y^2$ and $u$ this polynomial, the general $n$-diameter curve has the form
 $$0 \;=\; \alpha + \beta t + \gamma u + \delta t^2 + \epsilon t u + \zeta u^2 + \eta t^3 + \theta t^2 u + \cdots.$$
 
-> It follows that we can always find a curve with any desired number of diameters which meet in a single point $C$ with equal angles. Conversely, all algebraic curves with a given number of diameters are obtained in this way. (source: chapter15.pdf, §354)
+> It follows that we can always find a curve with any desired number of diameters which meet in a single point $C$ with equal angles. Conversely, all algebraic curves with a given number of diameters are obtained in this way. (source: chapter15, §354)
 
 This is a complete classification: every algebraic curve with exactly $n$ orthogonal diameters arises from this construction, and every such construction gives an $n$-diameter curve.
 

@@ -2,7 +2,7 @@
 
 **Summary**: The master idea of chapter 20 — inverse of chapter 19. Given a polynomial equation in $z$, find two algebraic curves $F(z, y) = 0$ and $G(z, y) = 0$ whose simultaneous intersection points, projected onto the axis, have abscissas equal to the real roots of the equation. The construction is most useful when the equation's roots are needed *as line segments*; once two suitable curves are drawn, the abscissas of their crossings are read off geometrically.
 
-**Sources**: `raw/chapter20.pdf` (§§486–487, §505).
+**Sources**: `chapter20` (§§486–487, §505).
 
 **Last updated**: 2026-05-12.
 

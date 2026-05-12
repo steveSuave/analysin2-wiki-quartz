@@ -2,7 +2,7 @@
 
 **Summary**: Closes the Appendix and Book II. **Non-planar curves** in space need three coordinates, expressed by **two equations** in $(x, y, z)$ — two surfaces whose intersection *is* the curve. Eliminating one variable yields the **projection** onto a coordinate plane (figure 148); two projections determine the curve. **Tangency** is read off when the projection eliminant has a double root: worked examples include sphere-plane tangency $f = a\sqrt{\alpha^2+\beta^2+\gamma^2}$ (§141) and cone-sphere tangency along a circle (§§143–146). The **tangent plane** at a surface point $M$ is built from tangents to two perpendicular plane sections through $M$ (§§147–149, figure 149). The Bezout-type bound: two surfaces of orders $m, n$ have intersection projection of order $\le mn$ (§150). Closing example (§152): when does the intersection lie in a plane?
 
-**Sources**: `raw/appendix6.pdf`, §§131–152. Figures 148, 149 in `raw/figures148-149.pdf`.
+**Sources**: `appendix6`, §§131–152. Figures 148, 149 in `figures148-149`.
 
 **Last updated**: 2026-05-12.
 
@@ -12,7 +12,7 @@
 
 A single equation in $(x, y, z)$ determines a surface, not a curve. Specifying a curve in space requires **two equations** in three variables; the third equation (in the remaining two) is implied by elimination.
 
-> The nature of any non-planar curve is most conveniently expressed by two equations in three variables. (source: appendix6.pdf, §133)
+> The nature of any non-planar curve is most conveniently expressed by two equations in three variables. (source: appendix6, §133)
 
 ## §§134–136 — Projection onto a coordinate plane (figure 148)
 
@@ -24,7 +24,7 @@ Given two surfaces by equations in $(x, y, z)$, the intersection is the curve sa
 
 ## §§139–146 — Tangency by double roots
 
-> A tangency is nothing but the coincidence of two intersections. (source: appendix6.pdf, §139)
+> A tangency is nothing but the coincidence of two intersections. (source: appendix6, §139)
 
 If the projection equation has a **double root** (a perfect-square factor), the two surfaces touch along the corresponding subset:
 
@@ -59,7 +59,7 @@ See [[tangent-plane-to-surface]].
 
 ## §150 — Bezout bound for surfaces
 
-> If one surface has order $m$ and the other has order $n$, then the projection of the intersection never has order greater than $mn$. (source: appendix6.pdf, §150)
+> If one surface has order $m$ and the other has order $n$, then the projection of the intersection never has order greater than $mn$. (source: appendix6, §150)
 
 Two planes: order-1 projection (a line). Plane + quadric: order-2 projection. Two quadrics: order-4 projection. In general $\le mn$. The 3D analogue of [[intersection-product-degree-bound]]. See [[bezout-bound-surfaces]].
 
@@ -71,7 +71,7 @@ The intersection of two surfaces is generically a non-planar curve, but coincide
 
 ## Closing remark — end of the Appendix
 
-> These two books have prepared the way for that science. (source: appendix6.pdf, §152)
+> These two books have prepared the way for that science. (source: appendix6, §152)
 
 Where "that science" is the calculus, the analysis of the infinite proper. Book II's surfaces appendix is the final piece of the pre-calculus apparatus: with surfaces, intersections, tangent planes, and projections in hand, the next step is differentiation.
 

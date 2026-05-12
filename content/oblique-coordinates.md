@@ -2,7 +2,7 @@
 
 **Summary**: Coordinates in which the ordinate makes a fixed but not-necessarily-right angle with the axis. Every curve admits an equation in oblique coordinates for any chosen obliquity, axis, and origin, so the family of all oblique-plus-rectangular equations for a given curve is wider than the orthogonal family alone. Euler gives the substitutions for passing between rectangular and oblique systems, derives the **most general equation** of a curve (§45), and observes that the degree of the equation is still preserved (§46).
 
-**Sources**: chapter2.pdf (figures 14–15)
+**Sources**: chapter2 (figures 14–15)
 
 **Last updated**: 2026-04-24
 
@@ -64,13 +64,13 @@ $$
 y = -mr + (\mu n + \nu m)s - g.
 $$
 
-He identifies $n\nu - m\mu = \cos(q + \phi)$ as the cosine of the angle $AVM$ the new oblique ordinate makes with the old axis, and $\mu n + \nu m = \sin(q + \phi)$ as its sine. Substituting these expressions for $x$ and $y$ into the original rectangular equation produces the **most general equation** of the curve — general in axis, origin, and obliquity alike (source: chapter2.pdf, §45).
+He identifies $n\nu - m\mu = \cos(q + \phi)$ as the cosine of the angle $AVM$ the new oblique ordinate makes with the old axis, and $\mu n + \nu m = \sin(q + \phi)$ as its sine. Substituting these expressions for $x$ and $y$ into the original rectangular equation produces the **most general equation** of the curve — general in axis, origin, and obliquity alike (source: chapter2, §45).
 
 ## Degree is still preserved (§46)
 
 The substitutions above are still first-degree in $r, s$. Hence
 
-> the most general equation is of the same degree as the original equation in $x$ and $y$. It follows that no matter how the equation of a curve may be transformed by changing the axis and the origin and the inclination of the coordinates, still the equation keeps the same degree. (source: chapter2.pdf, §46)
+> the most general equation is of the same degree as the original equation in $x$ and $y$. It follows that no matter how the equation of a curve may be transformed by changing the axis and the origin and the inclination of the coordinates, still the equation keeps the same degree. (source: chapter2, §46)
 
 Different degrees therefore remain a sure sign of different curves, even when the coordinate systems being compared are not both rectangular. See [[degree-invariance]].
 

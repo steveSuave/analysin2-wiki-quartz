@@ -2,7 +2,7 @@
 
 **Summary**: For a cubic with $\alpha = 1$, the sum-of-roots $y_1 + y_2 + y_3 = -(\beta x + \epsilon)$ defines a "diameter" — the locus of points $O$ on each chord $LMN$ such that $LO = MO + NO$ — which is a straight line $z = -(\beta x + \epsilon)/3$ (§§240–241, figure 44). This is *not* a bisecting diameter, only a sum-conserving one. Different ordinate angles give different diameters; their intersection depends on the angle, so a cubic in general has no center (§§242–244). The center exists iff the coefficients satisfy a single algebraic condition (§245), which holds for species I–V (when $\alpha = 0$) and VIII–XIII (center at origin). VI–VII have no center; XIV–XVI have all triameters parallel — "center at infinity" (§246).
 
-**Sources**: `raw/chapter10.pdf` (§§240–246); figures 44, 45 in `raw/figures44-46.pdf`.
+**Sources**: `chapter10` (§§240–246); figures 44, 45 in `figures44-46`.
 
 **Last updated**: 2026-05-02.
 
@@ -30,7 +30,7 @@ $$LO = MO + NO \qquad (\text{equivalently } lo + mo = no \text{ on a parallel ch
 Because $z$ is linear in $x$, the locus of $O$'s is a straight line $OZ$:
 $$3z + \beta x + \epsilon = 0.$$
 
-> This property is analogous to the property of a diameter which each second order line possesses. (source: chapter10.pdf, §241)
+> This property is analogous to the property of a diameter which each second order line possesses. (source: chapter10, §241)
 
 In second-order theory the diameter condition was $LO = MO$ for the two ordinates on one chord; for a cubic the natural generalization is that $O$ partition the three ordinates so that one signed sum equals the other.
 
@@ -61,7 +61,7 @@ $$AP = \frac{3\alpha\zeta - 2\beta\epsilon}{2\beta^2 - 6\alpha\gamma},\qquad PO 
 
 (Note: the §245 OCR prints "$\beta\gamma\zeta - \alpha\delta\zeta + 6\beta\delta\epsilon - \gamma^2\epsilon$" in the numerator, which appears to drop the small numerals "$9$" and "$2$" present in the §244 derivation with $\alpha = 1$. The expression above is the algebraically consistent rescaling of §244.)
 
-> Wherefore, if one chord which intersects the curve in three points is divided in such a way that two of the ordinates on one side are equal to the third on the other side, then the straight line through this division point and the center will so divide all other such chords which are parallel to the first. (source: chapter10.pdf, §245)
+> Wherefore, if one chord which intersects the curve in three points is divided in such a way that two of the ordinates on one side are equal to the third on the other side, then the straight line through this division point and the center will so divide all other such chords which are parallel to the first. (source: chapter10, §245)
 
 ## Application to the sixteen species (§246)
 

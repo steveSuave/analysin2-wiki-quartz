@@ -2,7 +2,7 @@
 
 **Summary**: §§119–122 of the Appendix on Surfaces. The two genera with a **real asymptotic cone**. **Genus 2** = elliptic hyperboloid $Ap^2 + Bq^2 - Cr^2 = a^2$ (figure 144) — one negative coefficient, one ellipse section + two hyperbolic sections, **circumscribes** its asymptotic cone $Ap^2 + Bq^2 - Cr^2 = 0$ (one-sheeted in modern terminology). **Genus 3** = hyperbolic hyperboloid $Ap^2 - Bq^2 - Cr^2 = a^2$ (figure 145) — two negative coefficients, two hyperbolic sections + one complex section, **inscribed** inside its asymptotic cone (two-sheeted). The asymptotic cone is itself the limit species $a = 0$ of either genus.
 
-**Sources**: `raw/appendix5.pdf`, §§119–122. Figures 144, 145 in `raw/figures142-144.pdf` and `raw/figures145-147.pdf`.
+**Sources**: `appendix5`, §§119–122. Figures 144, 145 in `figures142-144` and `figures145-147`.
 
 **Last updated**: 2026-05-12.
 
@@ -25,7 +25,7 @@ The surface goes to infinity along the two branches of each hyperbola.
 
 **Asymptotic cone**: $Ap^2 + Bq^2 - Cr^2 = 0$, vertex at center $C$, right (if $A = B$) or scalene (otherwise), axis $CD$ perpendicular to plane $ABa$. All sections perpendicular to $CD$ are ellipses similar to $ABab$; all sections perpendicular to $ABab$ are hyperbolas. The surface **lies outside the cone**, circumscribing it asymptotically.
 
-> Hence these surfaces are usually called *elliptic hyperboloids* circumscribed about their asymptotic cone. (source: appendix5.pdf, §120)
+> Hence these surfaces are usually called *elliptic hyperboloids* circumscribed about their asymptotic cone. (source: appendix5, §120)
 
 **Species**:
 
@@ -50,7 +50,7 @@ The surface has two disjoint sheets opening along $\pm p$ direction (two-sheeted
 
 **Asymptotic cone**: $Ap^2 - Bq^2 - Cr^2 = 0$, same as for genus 2 but the surface **lies inside** the cone — inscribed in the asymptotic cone.
 
-> The whole of this surface lies inside the asymptotic cone. For this reason this genus can be called *hyperbolic hyperboloid* inscribed in the asymptotic cone. (source: appendix5.pdf, §122)
+> The whole of this surface lies inside the asymptotic cone. For this reason this genus can be called *hyperbolic hyperboloid* inscribed in the asymptotic cone. (source: appendix5, §122)
 
 **Species**:
 

@@ -2,7 +2,7 @@
 
 **Summary**: §518. Curves with a variable in the exponent, exemplified by $y = x^x$. Treated as belonging to the logarithmic genus because $m\log y = x\log x$. Minimum at $x = 1/e$. Discrete points below the axis for negative $x$ (the same parity anomaly as the [[logarithmic-curve]]). Drawn as figure 102.
 
-**Sources**: chapter21.pdf §518, figures99-102.pdf (figure 102).
+**Sources**: chapter21 §518, figures99-102 (figure 102).
 
 **Last updated**: 2026-05-12
 
@@ -32,7 +32,7 @@ Sample values:
 
 Reading figure 102: axis $AP$ to the right, vertex at $B$ on the positive axis, $AC = 1, AB = 1$. Between $A$ and $C$ ($0 < x < 1$) the curve $BDM$ dips below height $1$, reaching its minimum at $D = (1/e, e^{-1/e}) = (0.368, 0.692)$. From $D$ outward the curve climbs steeply to infinity.
 
-> The minimum value of the ordinate occurs when the abscissa $x = 1/e = 0.36787944$ and then the ordinate $y = 0.6922005$, as we shall show in what follows. (source: chapter21.pdf, §518)
+> The minimum value of the ordinate occurs when the abscissa $x = 1/e = 0.36787944$ and then the ordinate $y = 0.6922005$, as we shall show in what follows. (source: chapter21, §518)
 
 The "as we shall show" is a forward reference to differential calculus — set $\frac{d}{dx}(x^x) = x^x(\log x + 1) = 0$ gives $\log x = -1$, i.e. $x = 1/e$.
 

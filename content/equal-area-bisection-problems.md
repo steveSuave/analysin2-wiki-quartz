@@ -2,7 +2,7 @@
 
 **Summary**: Three chapter-22 problems (II, III, IV) that all ask for a straight cut bisecting a curved region into two equal areas: a chord that bisects its sector (figure 112), an ordinate that bisects a quadrant (figure 113), and a chord through one end of a semicircle that bisects it (figure 114). Problems III and IV reduce to [[arc-equals-cosine]]; Problem II yields a fresh constant $s = 54^\circ\ 18'\ 6''\ 52'''\ 43''''\ 33'''''$.
 
-**Sources**: `raw/chapter22.pdf`, §§532–534. Figures 112 (`raw/figures111-114.pdf` p. 492), 113 (same), 114 (same).
+**Sources**: `chapter22`, §§532–534. Figures 112 (`figures111-114` p. 492), 113 (same), 114 (same).
 
 **Last updated**: 2026-05-12.
 

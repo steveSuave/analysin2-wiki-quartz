@@ -2,7 +2,7 @@
 
 **Summary**: When the highest member of the curve equation factorises as $P = (ay - bx)M$ with the linear factor occurring once, the curve has a straight-line asymptote $ay - bx = p$ whose constant $p$ is read off from the next member: $p = -Q/M$ evaluated along $y/x = b/a$, i.e. by substituting $b$ for $y$ and $a$ for $x$. Each *distinct* simple real linear factor of $P$ contributes one such asymptote and a pair of opposite branches; the hyperbola is the simplest specimen.
 
-**Sources**: chapter7.pdf (§§170-177)
+**Sources**: chapter7 (§§170-177)
 
 **Last updated**: 2026-04-28
 

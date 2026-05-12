@@ -2,7 +2,7 @@
 
 **Summary**: §§113–115 of the Appendix on Surfaces. **Every second-order surface can be reduced to** $Ap^2 + Bq^2 + Cr^2 + K = 0$ by composing a rotation (kills the three cross-terms $pq, pr, qr$) with a translation (kills the three linear terms $Gp, Hq, Ir$). The reduced form makes the **center** and the **three mutually perpendicular diametral planes** visible — the 3D lift of [[center-of-conic]] + [[principal-axes-and-foci]].
 
-**Sources**: `raw/appendix5.pdf`, §§113–115.
+**Sources**: `appendix5`, §§113–115.
 
 **Last updated**: 2026-05-12.
 
@@ -23,7 +23,7 @@ $$
 Ap^2 + Bq^2 + Cr^2 + Dpq + Epr + Fqr + Gp + Hq + Ir + K = 0.
 $$
 
-> Although the calculations are rather long, we can find the actual angles which bring this result. (source: appendix5.pdf, §114)
+> Although the calculations are rather long, we can find the actual angles which bring this result. (source: appendix5, §114)
 
 The three angles can be chosen so that $D = E = F = 0$ — i.e., the three cross-products vanish. The result:
 $$
@@ -33,7 +33,7 @@ This is the analogue of the principal-axes diagonalization for a 3D quadratic fo
 
 ## §115 — Translation kills linear terms
 
-> The coordinates $p, q$ and $r$ can be increased or decreased in such a way that the coefficients $G, H$ and $I$ also vanish. This is accomplished simply by changing the position of the origin. (source: appendix5.pdf, §115)
+> The coordinates $p, q$ and $r$ can be increased or decreased in such a way that the coefficients $G, H$ and $I$ also vanish. This is accomplished simply by changing the position of the origin. (source: appendix5, §115)
 
 A translation $p \mapsto p - G/(2A)$ etc. (the standard completing-the-square trick) eliminates the linear terms — provided all three $A, B, C$ are nonzero. The final canonical form:
 $$
@@ -47,7 +47,7 @@ In the canonical form:
 - Each of the three coordinate planes ($r = 0$, $q = 0$, $p = 0$) **bisects** the surface — substituting $r \to -r$ leaves the equation unchanged, so the surface is symmetric about $r = 0$. These are the **three mutually perpendicular diametral planes** of the surface.
 - Their common point (the new origin) is the **center** of the surface.
 
-> Every second order surface has not only a diametral plane but three mutually perpendicular planes of this kind. The point of intersection of these three planes is the center of the surface, although the center in some cases is at an infinite distance. (source: appendix5.pdf, §115)
+> Every second order surface has not only a diametral plane but three mutually perpendicular planes of this kind. The point of intersection of these three planes is the center of the surface, although the center in some cases is at an infinite distance. (source: appendix5, §115)
 
 ## Degenerate cases — center at infinity
 

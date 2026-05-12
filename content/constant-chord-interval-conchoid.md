@@ -2,7 +2,7 @@
 
 **Summary**: §§410–418. The headline of chapter 17. Starting from $CM^2 + CN^2 = 2a^2$ and generalizing to $CM^2 + n\,CM \cdot CN + CN^2 = a^2$, Euler arrives at the case $(CN - CM)^2 = $ const — equivalently the interval $MN = 2c$ is constant — and gives two polar solutions: $z = b\cos\phi \pm c$ (three varieties: conjugate point at $C$ for $b < c$, cusp for $b = c$, node for $b > c$; figures 83–85) and $z = b/\cos\phi \pm c$, which is the **conchoid of Nicomedes** (figure 86). §§417–418 extend the construction to a conchoidal-genus family in which any single-intersection curve serves as directrix (figure 87).
 
-**Sources**: `raw/chapter17.pdf` §§410–418; figures 83–85 in `raw/figures81-85.pdf`; figures 86–87 in `raw/figures86-89.pdf`.
+**Sources**: `chapter17` §§410–418; figures 83–85 in `figures81-85`; figures 86–87 in `figures86-89`.
 
 **Last updated**: 2026-05-11.
 

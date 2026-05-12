@@ -2,7 +2,7 @@
 
 **Summary**: Counterpart to [[chapter-7-on-the-investigation-of-branches-which-go-to-infinity|chapters 7–11]]: where those treated branches at infinity, this chapter asks how the curve behaves in the *bounded* region. The tool throughout is to write the equation as a quadratic in one coordinate — $y^2 = (2Py - R)/Q$ — and read the configuration off the discriminant $P^2 - QR$, whose real roots mark the points where two ordinates collapse into one and beyond which they go complex. From this Euler reads off ovals, conjugate ovals, conjugate points, nodes, and cusps as the standard repertoire of singular points.
 
-**Sources**: `raw/chapter12.pdf` (§§272–284). Figures 49, 50, 51, 52, 53 (in `figures47-50.pdf`, `figures51-54.pdf`); figure 54 (in `figures51-54.pdf`).
+**Sources**: `chapter12` (§§272–284). Figures 49, 50, 51, 52, 53 (in `figures47-50`, `figures51-54`); figure 54 (in `figures51-54`).
 
 **Last updated**: 2026-05-04.
 

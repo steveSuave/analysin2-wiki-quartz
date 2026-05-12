@@ -2,7 +2,7 @@
 
 **Summary**: §§86–92 of the Appendix on Surfaces. The master rigid-motion substitution built up in three layers — in-plane rotation (§§88–89), out-of-plane tilt (§90), and full composition (§§91–92) — that maps original coordinates $(x, y, z)$ to new coordinates $(p, q, r)$ relative to an arbitrary new origin and orthonormal frame. Six free constants $a, b, \zeta, \eta, \theta, f, g, h$ (translation triple absorbs $a, b$ into $f, g, h$). The 3D analogue of Book II's chapter-2 [[coordinate-transformations]].
 
-**Sources**: `raw/appendix4.pdf`, §§86–92. Figures 140, 141 in `raw/figures138-141.pdf`.
+**Sources**: `appendix4`, §§86–92. Figures 140, 141 in `figures138-141`.
 
 **Last updated**: 2026-05-12.
 
@@ -78,7 +78,7 @@ $$
 
 ## §93 — Use of the most general equation
 
-> It is hardly possible to give an example in which it would be convenient to find the most general equation. The usefulness of the most general equation might be seen from the possibility of choosing the arbitrary constants in such a way that the equation would take its simplest form. (source: appendix4.pdf, §93)
+> It is hardly possible to give an example in which it would be convenient to find the most general equation. The usefulness of the most general equation might be seen from the possibility of choosing the arbitrary constants in such a way that the equation would take its simplest form. (source: appendix4, §93)
 
 In practice §92's substitution is too unwieldy for direct calculation but invaluable as a theoretical instrument — it powers degree invariance (§94, see [[degree-invariance-surfaces]]), the canonical reduction of quadrics (Appendix Ch. 5 §§113–115, see [[quadric-canonical-form]]), and the proof that first-order surfaces are planes (§§97–98).
 

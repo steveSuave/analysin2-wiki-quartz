@@ -2,7 +2,7 @@
 
 **Summary**: §§147–149 of the Appendix on Surfaces. **Construction of the tangent plane at a point $M$ on a surface** (figure 149). Cut the surface with two perpendicular planes through $M$ — one perpendicular to $APQ$ along $QS$ parallel to $AP$, the other perpendicular along $QP$. Each gives a plane curve whose tangent at $M$ can be computed by Book II's [[tangent-by-translation]] method, with subtangents $QS = s, QT = t$. The tangent plane is the plane $SMT$ spanned by these two tangents. From the construction Euler reads off the trace direction $\tan AXS = t/s$, the inclination $\tan(MRQ) = z\sqrt{s^2+t^2}/(st)$, and the normal direction.
 
-**Sources**: `raw/appendix6.pdf`, §§147–149. Figure 149 in `raw/figures148-149.pdf`.
+**Sources**: `appendix6`, §§147–149. Figure 149 in `figures148-149`.
 
 **Last updated**: 2026-05-12.
 
@@ -10,7 +10,7 @@
 
 ## §147 — Heuristic
 
-> There is a much simpler way of finding the tangent plane for any surface. We use the method of finding tangents to curves... we suppose that the nature of the surface, whose tangent plane we are seeking, is given by an equation in the three coordinates $AP = x, PQ = y$, and $QM = z$. (source: appendix6.pdf, §147)
+> There is a much simpler way of finding the tangent plane for any surface. We use the method of finding tangents to curves... we suppose that the nature of the surface, whose tangent plane we are seeking, is given by an equation in the three coordinates $AP = x, PQ = y$, and $QM = z$. (source: appendix6, §147)
 
 The key idea: a tangent plane is determined by any two tangent lines through the point. Take two plane sections through $M$ (using two different cutting planes that intersect in some line through $M$), compute the tangent to each section at $M$ using the plane-curve method [[tangent-by-translation]] from Book II Chapter 13, and the tangent plane is spanned by these two tangents.
 

@@ -2,7 +2,7 @@
 
 **Summary**: §519. A curve with both coordinates in exponents. The line $y = z$ is one component; the equation also has a non-trivial branch $RS$ asymptotic to the axes, parametrized by $z = (1 + 1/u)^u$, $y = (1 + 1/u)^{u+1}$, meeting the line at $z = y = e$. Drawn as figure 103.
 
-**Sources**: chapter21.pdf §519, figures103-105.pdf (figure 103).
+**Sources**: chapter21 §519, figures103-105 (figure 103).
 
 **Last updated**: 2026-05-12
 

@@ -2,7 +2,7 @@
 
 **Summary**: Carries the chapter-9 method (classify by branches at infinity) over to the quartic. Eight cases on the linear-factor structure of the principal member produce one hundred forty-six genera in total. Euler enumerates the first 24 in detail and only sketches the bulk of the rest, conceding the work is too long to complete here. Closes with the observation that fifth and higher orders would each demand a whole volume.
 
-**Sources**: `raw/chapter11.pdf` (§§260–271).
+**Sources**: `chapter11` (§§260–271).
 
 **Last updated**: 2026-05-02.
 

@@ -2,7 +2,7 @@
 
 **Summary**: Classification of the surfaces $\alpha z^2 + \beta yz + \gamma xz + \delta y^2 + \epsilon xy + \zeta x^2 + \eta z + \theta y + \iota x + \kappa = 0$. The principal tool is the **asymptotic cone** — the homogeneous degree-2 part — whose factorization or non-factorization controls whether the surface is bounded, hyperbolic, or parabolic. Reduction by rotation + translation gives the canonical form $Ap^2 + Bq^2 + Cr^2 + K = 0$ (§§113–115). Six genera, each with figure: **ellipsoid** (genus 1, figure 143), **elliptic hyperboloid** circumscribing its cone (genus 2, figure 144), **hyperbolic hyperboloid** inscribed in its cone (genus 3, figure 145), **elliptic paraboloid** (genus 4, figure 146), **parabolic hyperboloid** with two asymptotic planes (genus 5, figure 147), **parabolic cylinder** (genus 6, with parallel-planes quasi-species). Closing §§127–130: read the genus directly off the original equation's six second-degree terms; brief preview of third-order surfaces.
 
-**Sources**: `raw/appendix5.pdf`, §§101–130. Figures 143, 144 in `raw/figures142-144.pdf`. Figures 145, 146, 147 in `raw/figures145-147.pdf`.
+**Sources**: `appendix5`, §§101–130. Figures 143, 144 in `figures142-144`. Figures 145, 146, 147 in `figures145-147`.
 
 **Last updated**: 2026-05-12.
 
@@ -10,7 +10,7 @@
 
 ## §§101–104 — The general equation, two main classes, and the part going to infinity
 
-> No matter what three coordinates may be chosen, the equation always has this form. (source: appendix5.pdf, §102)
+> No matter what three coordinates may be chosen, the equation always has this form. (source: appendix5, §102)
 
 Surfaces split into **bounded** and **going-to-infinity** classes (§103) — no odd-order surface is bounded, since any plane section of an odd-order surface is odd-order and hence unbounded. To capture the infinite part, set $z = \infty$: the linear and constant terms $\eta z, \theta y, \iota x, \kappa$ are negligible relative to the degree-2 terms, leaving (§104) the **homogeneous part**
 $$
@@ -87,7 +87,7 @@ When two coefficients vanish: $Ap^2 = aq$ — a parabolic cylinder whose perpend
 
 ## §§127–128 — Algorithm: read genus from the original equation
 
-> We make our decision from the second degree terms. (source: appendix5.pdf, §127)
+> We make our decision from the second degree terms. (source: appendix5, §127)
 
 Given the full equation in $x, y, z$, look only at $\alpha z^2 + \beta yz + \gamma xz + \delta y^2 + \epsilon xy + \zeta x^2$:
 

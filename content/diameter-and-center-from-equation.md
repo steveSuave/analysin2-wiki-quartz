@@ -2,7 +2,7 @@
 
 **Summary**: Three reflective / point-symmetry conditions read directly off the parity of exponents in the curve equation $Z=0$ (§§337–343). Even powers of $y$ only ($Z = Z(x, y^2)$) → the abscissa axis $AB$ is an **orthogonal diameter**, dividing the curve into two equal parts (§338). Even powers of $x$ only ($Z = Z(x^2, y)$) → $EF$ is a diameter (§339). Substitution $(x, y) \mapsto (-x, -y)$ leaving the equation invariant → a **center** $C$, where every line through $C$ is bisected by $C$; the equation is a sum of homogeneous parts all of even degree (curve has diameters) or all of odd degree (curve has only a center) (§§340–341). Even powers of *both* $x$ and $y$ ($Z = Z(x^2, y^2)$) → two perpendicular diameters $AB \perp EF$, and the curve belongs to an even order (§§342–343).
 
-**Sources**: `raw/chapter15.pdf` (§§336–343); figure 68 in `raw/figures68-71.pdf`.
+**Sources**: `chapter15` (§§336–343); figure 68 in `figures68-71`.
 
 **Last updated**: 2026-05-11.
 

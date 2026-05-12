@@ -2,7 +2,7 @@
 
 **Summary**: §540 — Euler's closing reflection on chapter 22 and on Book II. The nine problems were "made up in order that the nature of the circle might be penetrated more deeply." The point is hidden in plain sight: if any of the transcendental quantities computed here had happened to be commensurable with the radius, a quadrature of the circle (or of part of it) would have followed. Since none of them did, Euler stops short of asserting impossibility but acknowledges that no better method is available.
 
-**Sources**: `raw/chapter22.pdf`, §540 (final paragraph of Book II).
+**Sources**: `chapter22`, §540 (final paragraph of Book II).
 
 **Last updated**: 2026-05-12.
 

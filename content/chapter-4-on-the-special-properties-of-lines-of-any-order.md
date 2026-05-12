@@ -2,7 +2,7 @@
 
 **Summary**: Having defined the order of an algebraic curve in chapter 3, Euler now derives the first structural theorems about order. Three results anchor the chapter: (i) a line of order $n$ cannot intersect a straight line in more than $n$ points, proved by taking the straight line as axis and reading the polynomial in $x$ that results from $y = 0$; (ii) the general equation of order $n$ has $\frac{(n+1)(n+2)}{2}$ arbitrary constants but only $\frac{n(n+3)}{2}$ *independent* determinations, because the equation is fixed only up to a common scalar; and (iii) an order-$n$ curve is therefore completely determined by $\frac{n(n+3)}{2}$ points — giving the sequence 2 (line), 5 (conic), 9 (cubic), 14 (quartic), 20 (quintic), …. The chapter closes with a detailed worked example: fitting a conic through five given points in oblique coordinates.
 
-**Sources**: chapter4.pdf, figures15-18.pdf (figures 17, 18)
+**Sources**: chapter4, figures15-18 (figures 17, 18)
 
 **Last updated**: 2026-04-24
 
@@ -23,7 +23,7 @@
 - **§71**: order 3. Three intersections generically, possibly fewer if $\delta$ or other top coefficients vanish or roots are complex.
 - **§72**: general $n$. A line of order $n$ cannot meet a straight line in more than $n$ points; equality is not forced, and there may even be no intersection.
 
-**§73** — the converse fails. From the number of intersections with a single straight line, the order cannot be inferred: $n$ intersections guarantee order $\ge n$, but the curve could be of higher order or even transcendental (see [[algebraic-and-transcendental-curves]]). "Whether it belongs to fourth order, or some higher order, or is transcendental we are unable to decide" (source: chapter4.pdf, §73).
+**§73** — the converse fails. From the number of intersections with a single straight line, the order cannot be inferred: $n$ intersections guarantee order $\ge n$, but the curve could be of higher order or even transcendental (see [[algebraic-and-transcendental-curves]]). "Whether it belongs to fourth order, or some higher order, or is transcendental we are unable to decide" (source: chapter4, §73).
 
 **§§74–75** — counting determinations. [[determinations-of-a-general-equation]].
 - **§74**: once the arbitrary constants in the general equation are fixed, the curve is fixed with respect to the given axis. Different values of the constants pick out different curves from the family.

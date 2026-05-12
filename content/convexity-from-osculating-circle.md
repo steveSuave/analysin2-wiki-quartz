@@ -2,7 +2,7 @@
 
 **Summary**: §§311–315. The bare formula $R = (A^2+B^2)^{3/2}/(2(A^2 E - ABD + B^2 C))$ for the [[osculating-circle|osculating radius]] involves the radical $\sqrt{A^2 + B^2}$ whose sign is ambiguous — the formula does not by itself say whether the curve is concave or convex with respect to the chosen normal direction $N$. Euler resolves the ambiguity by asking whether the next point $m$ on the curve lies on the *same* side of the tangent $M\mu$ as the perpendicular foot from $N$, or on the opposite side. The decisive sign is that of $(A^2 E - ABD + B^2 C)/B$. Two special configurations — $B = 0$ (figure 57, ordinate is the tangent) and $A = 0$ (figure 58, tangent parallel to the axis) — collapse the test to simpler ratios.
 
-**Sources**: `raw/chapter14.pdf` (§§311–315). Figures 55, 57, 58, 59 (in `figures55-60.pdf`).
+**Sources**: `chapter14` (§§311–315). Figures 55, 57, 58, 59 (in `figures55-60`).
 
 **Last updated**: 2026-05-11.
 

@@ -2,7 +2,7 @@
 
 **Summary**: If a curve has only two (orthogonal) diameters they must be mutually perpendicular (§344). With more than two, all diameters meet at a common point $C$, and consecutive diameters are separated by *equal angles* (§§344–346). The diameters split into two alternating kinds — odd-indexed ones $CA, CG, CL, \ldots$ all play one role, even-indexed $CE, CI, \ldots$ the other (§346). The angle $\angle ACE$ between adjacent diameters must be a rational fraction of $\pi$ — otherwise the construction generates infinitely many diameters, which an algebraic curve cannot support (the only curve with infinitely many diameters is the circle) (§345). Furthermore no algebraic curve has two *parallel* diameters: a parallel pair would also force infinitely many, contradicting the bounded line–curve intersection count for algebraic curves (§345).
 
-**Sources**: `raw/chapter15.pdf` (§§344–346); figure 69 in `raw/figures68-71.pdf`.
+**Sources**: `chapter15` (§§344–346); figure 69 in `figures68-71`.
 
 **Last updated**: 2026-05-11.
 
@@ -30,7 +30,7 @@ For an *algebraic* (non-circle) curve, the bootstrap must close after finitely m
 
 Suppose two diameters were parallel but distinct. The same kind of argument generates a third parallel diameter all separated by the same distance, then a fourth, and so on — infinitely many parallel diameters at the same spacing. A line transverse to all of them would meet the curve in infinitely many points, contradicting the [[line-curve-intersection-bound]] (a curve of order $n$ meets a line in at most $n$ points). Hence:
 
-> No algebraic curve can have two parallel diameters. (source: chapter15.pdf, §345)
+> No algebraic curve can have two parallel diameters. (source: chapter15, §345)
 
 ## Common point and alternating kinds (§346)
 

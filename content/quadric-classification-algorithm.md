@@ -2,7 +2,7 @@
 
 **Summary**: §§127–128 of the Appendix on Surfaces. The closing **decision procedure** for assigning a second-order surface to its genus directly from the original equation, without first reducing to canonical form. Look only at the six second-degree terms: the same four inequalities (and one equality) from [[bounded-quadric-criterion]] partition the surface into genus 1 (ellipsoid), 2 or 3 (hyperboloid circumscribing or inscribed in its cone), and the three borderline genera 4, 5, 6 according to whether the homogeneous part factors with complex, real, or coincident linear factors.
 
-**Sources**: `raw/appendix5.pdf`, §§127–128.
+**Sources**: `appendix5`, §§127–128.
 
 **Last updated**: 2026-05-12.
 
@@ -10,7 +10,7 @@
 
 ## §127 — Algorithm input
 
-> Although we have arrived at these six genera of second order surfaces from the simplest equation, still we can now easily assign the genus for any second order surface from any given second degree equation. (source: appendix5.pdf, §127)
+> Although we have arrived at these six genera of second order surfaces from the simplest equation, still we can now easily assign the genus for any second order surface from any given second degree equation. (source: appendix5, §127)
 
 Given the surface in its general form
 $$
@@ -65,7 +65,7 @@ then $H(x, y, z)$ **factors as the product of two linear forms** (the asymptotic
 
 ## §128 — Practical caveat
 
-> It is more difficult to make a decision about the second and third genera since one can change into the other. (source: appendix5.pdf, §128)
+> It is more difficult to make a decision about the second and third genera since one can change into the other. (source: appendix5, §128)
 
 The mutual transformation: a hyperboloid of one sheet (genus 2) can morph into a hyperboloid of two sheets (genus 3) as a parameter passes through zero — at the moment of transition the surface becomes the asymptotic cone itself, which is genus 2's limit species $a = 0$. So whether to call a generic equation "genus 2" or "genus 3" requires inspecting the right-hand side after canonical reduction.
 

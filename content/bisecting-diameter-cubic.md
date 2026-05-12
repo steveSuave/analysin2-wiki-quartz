@@ -2,7 +2,7 @@
 
 **Summary**: A cubic admits a *genuine* (chord-bisecting) diameter only when it is cut by some family of parallel lines in only two points each — equivalent to the principal cubic member having a doubled real linear factor in some direction. The midpoints of such two-point chords lie on a hyperbola in general (§253, figure 48); the locus is a straight line iff $\gamma\epsilon^2 - \beta\epsilon\zeta + \beta^2\theta = 0$ (§254). Generalized algebraically (§§255–256) by demanding that, after the substitution $y = nu$, $x = t - mu$, the new $u^3$ coefficient vanish and the resulting $u$-coefficient be divisible by the $u^2$-coefficient. Per-species inventory in §257: I, III, VI, XV, XVI have none; II, VIII, X, XII, XIV have one (chords parallel to axis); IV, VII have one parallel to an asymptote; IX, XI, XIII have two; V has three. Closes with Euler's homage to Newton.
 
-**Sources**: `raw/chapter10.pdf` (§§253–257); figure 48 in `raw/figures47-50.pdf`.
+**Sources**: `chapter10` (§§253–257); figure 48 in `figures47-50`.
 
 **Last updated**: 2026-05-02.
 
@@ -27,7 +27,7 @@ $$z(\beta x + \epsilon) = \gamma x^2 + \zeta x + \theta.$$
 
 Rewritten as $\beta xz + \epsilon z - \gamma x^2 - \zeta x - \theta = 0$, the midpoint locus is a conic of order two. The discriminant of its principal member ($-\gamma x^2 + \beta xz$) is $\beta^2 > 0$, so the conic is a hyperbola.
 
-> Every $O$ which bisects a chord parallel to $MN$ lies on a hyperbola, unless $\gamma x^2 + \zeta x + \theta$ is divisible by $\beta x + \epsilon$, in which case the point $O$ lies on a straight line. (source: chapter10.pdf, §253)
+> Every $O$ which bisects a chord parallel to $MN$ lies on a hyperbola, unless $\gamma x^2 + \zeta x + \theta$ is divisible by $\beta x + \epsilon$, in which case the point $O$ lies on a straight line. (source: chapter10, §253)
 
 ## When the locus collapses to a straight line (§254)
 
@@ -83,7 +83,7 @@ The pattern matches the asymptote structure: species with three rectilinear asym
 
 ## Closing remark (§257)
 
-> These properties of diameters were well known to Newton, and for that reason it has been a pleasure to commemorate his work in this place. (source: chapter10.pdf, §257)
+> These properties of diameters were well known to Newton, and for that reason it has been a pleasure to commemorate his work in this place. (source: chapter10, §257)
 
 A graceful sign-off, paralleling the §124 acknowledgment of Newton's conic-tangent properties in [[tangent-properties-conic]].
 

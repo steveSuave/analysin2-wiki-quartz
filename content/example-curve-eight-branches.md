@@ -2,7 +2,7 @@
 
 **Summary**: Euler's worked example closing chapter 8. The sextic curve $y^3 x^2 (y - x) - xy(y^2 + x^2) + 1 = 0$ has principal member $P = y^3 x^2 (y - x)$, which factors with three different multiplicities — single $(y - x)$, double $x^2$, triple $y^3$ — exercising in one curve every case from §§200–214. Each factor is treated by the chapter's refinement procedure: the single factor produces a hyperbolic-rate curvilinear asymptote $y - x = 2/x$ along the line $y = x$ (2 branches); the double factor produces a parabolic-rate asymptote and a pair of $u = 1/t^3$ asymptotes along the $y$-axis (4 branches); the triple factor produces a single $u = 1/t^3$ asymptote along the $x$-axis (2 branches). Total: 8 branches at infinity, drawn as figure 43.
 
-**Sources**: chapter8.pdf (§§215–217), figures40-43.pdf (figure 43).
+**Sources**: chapter8 (§§215–217), figures40-43 (figure 43).
 
 **Last updated**: 2026-04-28
 

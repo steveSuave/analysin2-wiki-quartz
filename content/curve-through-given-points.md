@@ -2,7 +2,7 @@
 
 **Summary**: An algebraic curve of order $n$ is completely determined by $\frac{n(n+3)}{2}$ points through which it is required to pass — giving the sequence 2, 5, 9, 14, 20, 27, … for orders $n = 1, 2, 3, 4, 5, 6, \dots$. Each point yields one linear equation in the constants of the general equation. Because the system is linear, the coefficients of the fitted curve are always real and uniquely determined (§81). When fewer points are prescribed, an infinite family remains; when the count is exactly $\frac{n(n+3)}{2}$, the curve is unique, with one important exception — configurations that would force a simple curve to violate the [[line-curve-intersection-bound]] instead yield a [[complex-curves|reducible]] equation.
 
-**Sources**: chapter4.pdf, figures15-18.pdf (figures 17, 18)
+**Sources**: chapter4, figures15-18 (figures 17, 18)
 
 **Last updated**: 2026-04-24
 
@@ -10,7 +10,7 @@
 
 ## The basic procedure (§§76–77, figure 17)
 
-> We can always define the arbitrary constants in such a way that the curve will pass through a given point. This gives rise to one of the determinations. (source: chapter4.pdf, §76)
+> We can always define the arbitrary constants in such a way that the curve will pass through a given point. This gives rise to one of the determinations. (source: chapter4, §76)
 
 Given the general equation of order $n$ and a point $B$ through which the curve must pass (*figure 17*): choose any axis with origin $A$, drop the perpendicular $Bb$ from $B$ to the axis, and read off the abscissa $Ab$ and ordinate $Bb$. Substituting these values into the general equation yields a linear equation in the constants $\alpha, \beta, \gamma, \delta, \dots$. This equation pins down one of them in terms of the others — one determination used.
 
@@ -33,7 +33,7 @@ $$2,\;5,\;9,\;14,\;20,\;27,\;35,\;\dots$$
 
 ## Existence and uniqueness (§81)
 
-> Unless more than $\frac{n(n+3)}{2}$ points are proposed, there is always one or an infinite number of lines of order $n$ which pass through these points. There will be exactly one line if the number of points is $\frac{n(n+3)}{2}$, and an infinite number if there are fewer points. It will never happen, no matter how the points may be placed, that the solution cannot be found. (source: chapter4.pdf, §81)
+> Unless more than $\frac{n(n+3)}{2}$ points are proposed, there is always one or an infinite number of lines of order $n$ which pass through these points. There will be exactly one line if the number of points is $\frac{n(n+3)}{2}$, and an infinite number if there are fewer points. It will never happen, no matter how the points may be placed, that the solution cannot be found. (source: chapter4, §81)
 
 Two facts worth separating:
 
@@ -44,7 +44,7 @@ Euler is emphatic: "It will never happen, no matter how the points may be placed
 
 ## The three-collinear-points exception (§79)
 
-> If three of the five points lie on a straight line, then, since a second order line cannot intersect a straight line in three points, there is no continuous curve which will pass through those points. Rather we will have a complex line, that is, two straight lines. (source: chapter4.pdf, §79)
+> If three of the five points lie on a straight line, then, since a second order line cannot intersect a straight line in three points, there is no continuous curve which will pass through those points. Rather we will have a complex line, that is, two straight lines. (source: chapter4, §79)
 
 This is the one subtlety in the existence claim. Because a simple conic meets any straight line in at most 2 points ([[line-curve-intersection-bound]], §70), three of the five given points cannot be collinear if the fitted conic is to be simple. If they are, the unique order-2 equation through the five points factors as a product of two linear factors — that is, it is a [[complex-curves|complex curve]]: the line through the three collinear points, together with a second line through the other two.
 
@@ -70,7 +70,7 @@ The five coordinates are $(0,0), (a,0), (0,b), (c,d), (e,f)$. Substituting into 
 $$
 \alpha + \beta x + \gamma y + \delta x^2 + \epsilon xy + \zeta y^2 = 0
 $$
-gives the five linear equations (source: chapter4.pdf, §83):
+gives the five linear equations (source: chapter4, §83):
 
 $$
 \begin{aligned}
@@ -108,11 +108,11 @@ $$
 \delta = df(be - bc - de + cf),\qquad \zeta = ce(ad - af - de + cf).
 $$
 
-One remaining equation then gives $\epsilon$. All coefficients are polynomial expressions in the data, as §81 guaranteed — no square roots, no case splits. (source: chapter4.pdf, §83)
+One remaining equation then gives $\epsilon$. All coefficients are polynomial expressions in the data, as §81 guaranteed — no square roots, no case splits. (source: chapter4, §83)
 
 ## Plotting the fitted curve (§84)
 
-Once the equation is determined, the curve is drawn point by point: assign the abscissa $x$ successive integer values $0, 1, 2, 3, \dots$ and $-1, -2, -3, \dots$, and solve the equation for the corresponding ordinate(s) $y$. At order 2 the equation is quadratic in $y$ and yields at most two ordinates per abscissa; at order $n$, at most $n$ ordinates per abscissa. "In this way we obtain many points of the curve which are sufficiently close together" (source: chapter4.pdf, §84).
+Once the equation is determined, the curve is drawn point by point: assign the abscissa $x$ successive integer values $0, 1, 2, 3, \dots$ and $-1, -2, -3, \dots$, and solve the equation for the corresponding ordinate(s) $y$. At order 2 the equation is quadratic in $y$ and yields at most two ordinates per abscissa; at order $n$, at most $n$ ordinates per abscissa. "In this way we obtain many points of the curve which are sufficiently close together" (source: chapter4, §84).
 
 This is Euler's practical prescription for making a picture from an equation. It is the workflow he will use repeatedly in later chapters when discussing specific curves.
 

@@ -2,7 +2,7 @@
 
 **Summary**: Chapter 19 generalizes the line–curve bound from chapter 4 to **two arbitrary curves**: their intersections are found by eliminating $y$ from the two simultaneous equations and reading the real roots of the resulting polynomial in $z$. The chapter divides into three movements: the procedure itself (§§457–464); the new phenomenon of *complex intersections* — real roots of the eliminant that fail to give real intersections because the ordinate value is complex (§§465–473); and two systematic methods for performing the elimination — *cascaded subtraction* with closed-form tables for $\deg y = 1, 2, 3, 4$ (§§474–482) and an alternative via *indeterminate multipliers* that is essentially a resultant construction (§§483–485).
 
-**Sources**: `raw/chapter19.pdf` (§§457–485); figures 94, 95, 96 in `raw/figures94-98.pdf`.
+**Sources**: `chapter19` (§§457–485); figures 94, 95, 96 in `figures94-98`.
 
 **Last updated**: 2026-05-12.
 

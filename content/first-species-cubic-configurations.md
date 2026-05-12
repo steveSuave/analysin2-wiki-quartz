@@ -2,7 +2,7 @@
 
 **Summary**: Euler unpacks the simplest first-species cubic from §258 into all its bounded-region varieties. Solved as a quadratic in the ordinate, the curve is governed by the quartic discriminant $b^2 + dx + cx^2 + ax^3 - n^2 x^4$. Two real factors give an asymptotic curve with a single curl (figure 50); four distinct real factors give the same plus a separate conjugate oval (figure 51); double, triple, etc. factors collapse the oval into a conjugate point, then graft it onto the curve as a node (figure 52), then tighten the node into a cusp (figure 53). Five varieties in all — Newton counted each as a different species, Euler counts them as one.
 
-**Sources**: `raw/chapter12.pdf` (§§273–277). Figure 49 (in `figures47-50.pdf`); figure 50 (in `figures47-50.pdf`); figures 51, 52, 53 (in `figures51-54.pdf`).
+**Sources**: `chapter12` (§§273–277). Figure 49 (in `figures47-50`); figure 50 (in `figures47-50`); figures 51, 52, 53 (in `figures51-54`).
 
 **Last updated**: 2026-05-04.
 

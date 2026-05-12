@@ -2,7 +2,7 @@
 
 **Summary**: Euler proves that every first-degree equation in two orthogonal coordinates, $\alpha x + \beta y = a$, represents a straight line — and that conversely every straight line has such an equation. The proof runs the general-equation machinery of chapter 2 backwards: start from the simplest case $y = a$ (a line parallel to the axis), transform by the general rigid motion, and find that every transformed version remains first-degree.
 
-**Sources**: chapter2.pdf (figures 12–13)
+**Sources**: chapter2 (figures 12–13)
 
 **Last updated**: 2026-04-24
 
@@ -38,7 +38,7 @@ $$
 \alpha u + \beta t + b = 0,
 $$
 
-which is the general first-degree equation in the coordinates $t, u$ of the new axis. "It is clear that every first degree equation in two coordinates exhibits not a curve but a straight line" (source: chapter2.pdf, §39).
+which is the general first-degree equation in the coordinates $t, u$ of the new axis. "It is clear that every first degree equation in two coordinates exhibits not a curve but a straight line" (source: chapter2, §39).
 
 ## Every first-degree equation is a straight line (§40)
 

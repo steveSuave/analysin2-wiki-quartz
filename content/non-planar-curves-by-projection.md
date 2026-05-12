@@ -2,7 +2,7 @@
 
 **Summary**: §§131–136 of the Appendix on Surfaces. A **non-planar (skew) curve** in space requires three coordinates and cannot be captured by a single equation — it needs **two equations in $(x, y, z)$**, each defining a surface and the curve being their intersection. The standard analytic tool is the **projection** onto a coordinate plane: eliminate one variable to get a 2D equation in the remaining two, which describes the foot of the perpendicular dropped from each curve point. Two projections suffice to reconstruct the curve.
 
-**Sources**: `raw/appendix6.pdf`, §§131–136. Figure 148 in `raw/figures148-149.pdf`.
+**Sources**: `appendix6`, §§131–136. Figure 148 in `figures148-149`.
 
 **Last updated**: 2026-05-12.
 
@@ -12,7 +12,7 @@
 
 A single equation in $(x, y, z)$ gives a surface (a 2D locus). To pin down a curve (a 1D locus), one needs **two equations**: each fixes a surface, and the curve is where they meet.
 
-> One equation in the three coordinates is not sufficient... For this reason, two equations are required, so that if some value is assigned to one of the variables, the other two will be determined. (source: appendix6.pdf, §132)
+> One equation in the three coordinates is not sufficient... For this reason, two equations are required, so that if some value is assigned to one of the variables, the other two will be determined. (source: appendix6, §132)
 
 ## §§133–134 — Projecting a curve $GMH$ (figure 148)
 
@@ -22,7 +22,7 @@ If the curve is given by two equations $F_1(x, y, z) = 0, F_2(x, y, z) = 0$, eli
 
 ## §135 — Reconstructing the curve from two projections
 
-> The single projection $EQF$ is not sufficient to know the curve $GMH$. However, if we also know, for each point $Q$, the perpendicular $QM = z$, then from the projection $EQF$ we can easily construct the curve $GMH$. (source: appendix6.pdf, §135)
+> The single projection $EQF$ is not sufficient to know the curve $GMH$. However, if we also know, for each point $Q$, the perpendicular $QM = z$, then from the projection $EQF$ we can easily construct the curve $GMH$. (source: appendix6, §135)
 
 To recover the space curve we need:
 
@@ -33,7 +33,7 @@ Two of the three coordinate-plane projections together determine the curve compl
 
 ## §136 — Each pair of equations expresses different things
 
-> The equation in $z$ and $x$ expresses the projection of the curve $GMH$ onto the plane $BAD$, the equation in $z$ and $y$ expresses the projection onto the plane $CAD$, and the equation in the three variables $x, y, z$ expresses the surface on which the curve $GMH$ lies. (source: appendix6.pdf, §136)
+> The equation in $z$ and $x$ expresses the projection of the curve $GMH$ onto the plane $BAD$, the equation in $z$ and $y$ expresses the projection onto the plane $CAD$, and the equation in the three variables $x, y, z$ expresses the surface on which the curve $GMH$ lies. (source: appendix6, §136)
 
 So the original two equations of the curve each define a surface containing it; eliminating one variable at a time gives the three projections. Algebraically: from two equations in 3 variables, eliminate any single variable → equation in the other two. Three choices of variable to eliminate, three projections.
 

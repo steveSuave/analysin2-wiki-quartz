@@ -2,7 +2,7 @@
 
 **Summary**: Opening chapter of the *Appendix on Surfaces*. Euler extends Book II's coordinate apparatus from plane curves to surfaces of solid bodies. Three orthogonal axes give each point of a surface three coordinates $(x, y, z)$; the surface is then characterized by an equation $F(x, y, z) = 0$, just as a curve was by $F(x, y) = 0$. Single-valued vs. multi-valued, algebraic vs. transcendental, and parity-based reflective and central symmetries are all imported from Book II to the new dimension.
 
-**Sources**: `raw/appendix1.pdf`, §§1–25. Figures 119, 120 in `raw/figures119-120.pdf`.
+**Sources**: `appendix1`, §§1–25. Figures 119, 120 in `figures119-120`.
 
 **Last updated**: 2026-05-12.
 

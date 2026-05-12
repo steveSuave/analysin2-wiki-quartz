@@ -2,7 +2,7 @@
 
 **Summary**: §§258–259 give the simplest representative equation of each of the 16 species in oblique coordinates. The simplification uses the substitution $y = \nu u$, $x = t - \mu u$ with $\mu^2 + \nu^2 = 1$, so the new ordinate angle is *chosen* (rather than fixed at perpendicular) to make as many coefficients vanish as possible. Coordinate change preserves species (§258): hyperbolic / parabolic branch character is invariant under any change of axis, origin, or obliquity, so each species has the same defining structure in oblique coordinates as in rectangular ones.
 
-**Sources**: `raw/chapter10.pdf` (§§258–259).
+**Sources**: `chapter10` (§§258–259).
 
 **Last updated**: 2026-05-02.
 
@@ -10,7 +10,7 @@
 
 ## Species are coordinate-invariant (§258)
 
-> Although the equations which we have given above for each of species of third order lines were given in rectangular coordinates $x$ and $y$, the nature of the species is not changed if the coordinates are oblique. Whenever an equation in rectangular coordinates gives branches going to infinity, the same number of such branches remain if oblique coordinates are used. Nor is the nature of the branch going to infinity changed when coordinates are changed. A branch which is hyperbolic remains hyperbolic, and those which are parabolic remain parabolic. Nor does the species of either a hyperbolic or a parabolic branch change. (source: chapter10.pdf, §258)
+> Although the equations which we have given above for each of species of third order lines were given in rectangular coordinates $x$ and $y$, the nature of the species is not changed if the coordinates are oblique. Whenever an equation in rectangular coordinates gives branches going to infinity, the same number of such branches remain if oblique coordinates are used. Nor is the nature of the branch going to infinity changed when coordinates are changed. A branch which is hyperbolic remains hyperbolic, and those which are parabolic remain parabolic. Nor does the species of either a hyperbolic or a parabolic branch change. (source: chapter10, §258)
 
 The same statement extends [[degree-invariance]] (degree preserved under any coordinate change) and the §218 [[hyperbolic-and-parabolic-branches]] dichotomy to the species classification: every species is invariant under arbitrary affine change of coordinates. Therefore the simplest form for each species in oblique coordinates determines the same species as the rectangular form in [[simplest-cubic-equations]].
 

@@ -2,7 +2,7 @@
 
 **Summary**: A curve $P + Q + R + S + \cdots = 0$ (members listed by descending degree, $P$ of degree $n$) has a branch going to infinity iff the highest member $P$ contains at least one real linear factor of the form $ay - bx$. Complex linear factors pair into real quadratic factors $A^2 y^2 - 2ABxy\cos\phi + B^2 x^2$ which never vanish even at infinity, hence cannot license an infinite branch.
 
-**Sources**: chapter7.pdf (§§166-169)
+**Sources**: chapter7 (§§166-169)
 
 **Last updated**: 2026-04-28
 

@@ -2,7 +2,7 @@
 
 **Summary**: Closed-form eliminants for the ordinate $y$ between two curve equations of low degree in $y$, derived by repeated subtraction of suitably-multiplied copies of the two equations. Euler tabulates the cases (deg $y$ = 1 vs $n$), (2,2), (2,3), (3,3), (4,4); the last is built by a cascade of brevity substitutions $A, B, C, D \mid a, b, c, d \mid E, F, G \mid H, I, h, i$ that exploits the recursive symmetries $a = D$, $G = e$, $I = h$.
 
-**Sources**: `raw/chapter19.pdf` (§§474–482).
+**Sources**: `chapter19` (§§474–482).
 
 **Last updated**: 2026-05-12.
 
@@ -128,7 +128,7 @@ $$\boxed{Hi - Ih = 0}$$
 
 ## The general $(m, n)$ case (§482 closing)
 
-> In general, by this method, whatever the power of $y$, both equations may contain, the variable $y$ can always be eliminated to find an equation which contains only $z$. (source: chapter19.pdf, §482)
+> In general, by this method, whatever the power of $y$, both equations may contain, the variable $y$ can always be eliminated to find an equation which contains only $z$. (source: chapter19, §482)
 
 The cascade $(\text{deg } m, \text{deg } n) \to (\text{deg } m-1, \text{deg } n-1) \to \cdots$ terminates in a linear pair, whose elimination is immediate. Each step doubles the size of the symbolic expression, motivating the alternative method by [[indeterminate-multiplier-elimination|indeterminate multipliers]] of §§483–485, which avoids the repeated substitutions.
 

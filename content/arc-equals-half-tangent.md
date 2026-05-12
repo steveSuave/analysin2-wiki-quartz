@@ -2,7 +2,7 @@
 
 **Summary**: Problem VII of chapter 22 (§537, figure 117). Find an arc $AD = s$ whose corresponding sector $ACD$ has area equal to half the tangent-triangle $ACE$ (formed by the radius, the tangent, and the secant). The defining equation $2s = \tan s$ is solved by [[false-position-method]] at $s = 66^\circ\ 46'\ 54''\ 14'''$.
 
-**Sources**: `raw/chapter22.pdf`, §537. Figure 117 (`raw/figures115-118.pdf` p. 493).
+**Sources**: `chapter22`, §537. Figure 117 (`figures115-118` p. 493).
 
 **Last updated**: 2026-05-12.
 

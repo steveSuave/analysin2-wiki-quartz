@@ -2,7 +2,7 @@
 
 **Summary**: §§380–390 of [[chapter-16-on-finding-curves-from-properties-of-the-ordinate]]. The previous strands related ordinates corresponding to the *same* abscissa; this strand relates ordinates $PM$ at $AP = z$ and $QN$ at $AQ = -z$ — i.e., at *symmetric* abscissas. Decomposing the equation $y = X(z)$ into even and odd parts gives the dictionary: $PM + QN$, $PM \cdot QN$, and higher symmetric functions of $(PM, QN)$ are even or odd functions of $z$ in patterns determined by parity. Equal-sum (centered at a point) and equal-product ("alternately equal") families are derived. §388 unifies them under the invariance principle "equation unchanged under simultaneous $z \mapsto -z$ and $y \mapsto a^2/y$." §390 tabulates the resulting curves of orders 1, 2, 3.
 
-**Sources**: `raw/chapter16.pdf` (§§380–390). Figure 80 (in `figures76-80.pdf`).
+**Sources**: `chapter16` (§§380–390). Figure 80 (in `figures76-80`).
 
 **Last updated**: 2026-05-11.
 

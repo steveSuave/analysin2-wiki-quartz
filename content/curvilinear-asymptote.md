@@ -2,7 +2,7 @@
 
 **Summary**: When the highest member of the curve equation factorises as $P = (ay - bx)^k M$ with multiplicity $k \geq 3$, the asymptote is no longer a straight line nor a parabola but an *asymptotic curve* of order up to $k$. After rotating axes onto the asymptote direction, the asymptotic equation takes forms like $u^3 + At^2/g + Bt/g^2 + C/g^3 = 0$ (cubic, $k = 3$) or $u^4 + Au^3/g + \cdots = 0$ (quartic, $k = 4$). When all $k$ factors of $P$ coincide, the simplest curvilinear asymptote is $(u - \alpha)^k = K/t^\mu$ — Euler's normal form. Branches converging to a common straight line may be hyperbolic, super-hyperbolic ($u = C/t^2$), etc., distinguished only by examining successive members.
 
-**Sources**: chapter7.pdf (§§185-197)
+**Sources**: chapter7 (§§185-197)
 
 **Last updated**: 2026-04-28
 

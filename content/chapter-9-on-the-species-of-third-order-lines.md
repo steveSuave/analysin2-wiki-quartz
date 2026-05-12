@@ -2,7 +2,7 @@
 
 **Summary**: Euler classifies third-order lines into exactly 16 species using only the criterion of branches at infinity, with detailed case-by-case derivation and a side-by-side comparison to Newton's 72 species.
 
-**Sources**: `raw/chapter9.pdf` (§§219–238).
+**Sources**: `chapter9` (§§219–238).
 
 **Last updated**: 2026-04-30.
 

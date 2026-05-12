@@ -2,7 +2,7 @@
 
 **Summary**: Euler's term for the constants $a, b, c, \ldots$ that appear in a curve's equation alongside the variables $x, y$. Every term of the equation must have the same **thread degree** — the total count of variable *and* constant factors — because otherwise we would be comparing heterogeneous magnitudes. The same homogeneity that governs purely-variable terms (degree in $x$ and $y$) governs the joint dependence on variables and constants.
 
-**Sources**: `raw/chapter18.pdf` §435.
+**Sources**: `chapter18` §435.
 
 **Last updated**: 2026-05-12.
 

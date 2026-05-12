@@ -2,7 +2,7 @@
 
 **Summary**: A general fourth-degree (biquadratic) equation $z^4 + Bz^2 - Cz + D = 0$ is constructed as the intersection of a circle with a parabola (§§493–495, figure 100). After removing the cubic term by a Tschirnhaus shift, the parabola's parameter $h$ stays free and the circle's center and radius are determined; sign analysis on $D$ shows the construction is always real, with the cubic $z^3 + Bz - C = 0$ recovered as the limit $E = 0$.
 
-**Sources**: `raw/chapter20.pdf` (§§493–495); figure 100 in `raw/figures99-102.pdf`.
+**Sources**: `chapter20` (§§493–495); figure 100 in `figures99-102`.
 
 **Last updated**: 2026-05-12.
 

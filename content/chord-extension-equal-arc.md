@@ -2,7 +2,7 @@
 
 **Summary**: Problem VIII of chapter 22 (§538, figure 118). Given quadrant $ACB$ with $E$ on the arc, extend the chord $AE$ to meet the tangent at $B$ at $F$; find the position of $E$ such that the arc $AE$ equals the extended chord $AF$. Similar-triangles reduce the condition to $s\sin\tfrac{s}{2} = 1$; [[false-position-method]] gives $AE = 84^\circ\ 53'\ 38''\ 51'''$.
 
-**Sources**: `raw/chapter22.pdf`, §538. Figure 118 (`raw/figures115-118.pdf` p. 493).
+**Sources**: `chapter22`, §538. Figure 118 (`figures115-118` p. 493).
 
 **Last updated**: 2026-05-12.
 

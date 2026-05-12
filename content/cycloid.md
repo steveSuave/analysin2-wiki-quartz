@@ -2,7 +2,7 @@
 
 **Summary**: §§521–522. The path of a point attached to a rolling circle. Ordinary when the point is on the circumference ($b = a$), *curtate* if inside ($b < a$), *prolate* if outside ($b > a$). Master equation $y = \sqrt{b^2 - t^2} + a\arccos(t/b)$ with axis through the center of generation. Drawn as figure 105.
 
-**Sources**: chapter21.pdf §§521–522, figures103-105.pdf (figure 105).
+**Sources**: chapter21 §§521–522, figures103-105 (figure 105).
 
 **Last updated**: 2026-05-12
 
@@ -10,7 +10,7 @@
 
 ## Definition (§521)
 
-> A curve of this genus called a CYCLOID or *trochoid*, which is defined to be the path of a point on the circumference of a circle which is rolling along a straight line. (source: chapter21.pdf, §521)
+> A curve of this genus called a CYCLOID or *trochoid*, which is defined to be the path of a point on the circumference of a circle which is rolling along a straight line. (source: chapter21, §521)
 
 The rectangular form Euler gives immediately is
 
@@ -66,7 +66,7 @@ In all three, $y$ is an infinite-valued function of $x$ (or $t$) — any vertica
 
 ## Why it merits attention
 
-> This curve is worthy of note both because of the ease with which it is described, and also because of the many important properties which it possesses. Since most of these properties require analysis of the infinite for their explanation, we will now consider only a few which can be derived immediately from its description. (source: chapter21.pdf, §521)
+> This curve is worthy of note both because of the ease with which it is described, and also because of the many important properties which it possesses. Since most of these properties require analysis of the infinite for their explanation, we will now consider only a few which can be derived immediately from its description. (source: chapter21, §521)
 
 Euler refers to the (then-recent) results on the cycloid being the **brachistochrone** and **tautochrone**, the rectifiability of its arc, and Pascal's quadrature of its area — all requiring integral calculus.
 

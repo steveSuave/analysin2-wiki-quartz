@@ -2,7 +2,7 @@
 
 **Summary**: §§419–425: the chapter-16 power-sum machinery, redirected to chord-distances. $CM^2 + CM\cdot CN + CN^2 = a^2$ is solved by a §419-style framework; $CM^n + CN^n = a^n$ has **genuine solutions only for even $n$** (odd $n$ requires squaring, which doubles intersections). The closed-form solution via the §372 trick (in [[sum-of-ordinate-powers-curves]]) yields $z^n = a^n L^n / (L^n + (L - M)^n)$; §425 extends to mixed-symmetric-function generalizations.
 
-**Sources**: `raw/chapter17.pdf` §§419–425.
+**Sources**: `chapter17` §§419–425.
 
 **Last updated**: 2026-05-11.
 

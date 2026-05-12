@@ -4,7 +4,7 @@
 $$R \;=\; \frac{(a^4 q^2 + b^4 p^2)^{3/2}}{a^4 b^4} \;=\; \frac{a^2 \cdot MN^3}{b^4} \;=\; \frac{a^2 b^2}{MO^3},$$
 where $MN$ is the normal length and $MO$ is the perpendicular from the center to the tangent. The third form makes the formula symmetric between the two principal axes.
 
-**Sources**: `raw/chapter14.pdf` (§§316–317). Figure 60 (in `figures55-60.pdf`).
+**Sources**: `chapter14` (§§316–317). Figure 60 (in `figures55-60`).
 
 **Last updated**: 2026-05-11.
 

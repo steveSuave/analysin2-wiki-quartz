@@ -2,7 +2,7 @@
 
 **Summary**: Euler's polar setup for chapter 17: at a fixed point $C$, write $z = CM$ and $\phi = \angle ACM$ (figure 81); convert to rectangular coordinates via $y/z = \sin\phi$, $x/z = \cos\phi$, $z = \sqrt{x^2 + y^2}$. Curves cut by every line through $C$ in exactly one point are characterized by $z = P$ with $P$ odd in $\sin\phi$ and $\cos\phi$ — equivalently, an order-$n$ curve with a multiplicity-$(n-1)$ point at $C$.
 
-**Sources**: `raw/chapter17.pdf` §§391–398; figures 81–82 in `raw/figures81-85.pdf`.
+**Sources**: `chapter17` §§391–398; figures 81–82 in `figures81-85`.
 
 **Last updated**: 2026-05-11.
 

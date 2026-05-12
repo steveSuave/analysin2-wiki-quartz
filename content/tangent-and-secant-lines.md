@@ -2,7 +2,7 @@
 
 **Summary**: §521. The curves $y = \arctan x$ (tangent line) and $y = \mathrm{arcsec}\, x$ (secant line) — siblings of the [[sine-line]] in the circular-arc genus. The tangent line has infinitely many parallel asymptotes; the secant line has infinitely many infinite branches.
 
-**Sources**: chapter21.pdf §521.
+**Sources**: chapter21 §521.
 
 **Last updated**: 2026-05-12
 
@@ -26,7 +26,7 @@ Each value of $x$ with $|x| \geq 1$ corresponds to infinitely many arcs $y$. For
 
 Euler dispatches these in a single short paragraph, treating them as obvious modifications of the [[sine-line]]:
 
-> The curve has an infinite number of asymptotes parallel to each other. Likewise we can draw the *secant line* from the equation $y = \mathrm{arcsec}\, x$, or $x = \sec y = 1/\cos y$, which has an infinite number of branches, each of which goes to infinity. (source: chapter21.pdf, §521)
+> The curve has an infinite number of asymptotes parallel to each other. Likewise we can draw the *secant line* from the equation $y = \mathrm{arcsec}\, x$, or $x = \sec y = 1/\cos y$, which has an infinite number of branches, each of which goes to infinity. (source: chapter21, §521)
 
 He immediately moves on to the cycloid as the genus's most important example.
 

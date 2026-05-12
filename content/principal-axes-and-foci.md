@@ -4,7 +4,7 @@
 $$DM = \frac{cd}{d - (d - c)\cos v}$$
 (with $d$ = focus-to-vertex distance, $c$ = semilatus rectum, $v$ = angle from the transverse axis) is the form Newton uses for orbital mechanics (§130).
 
-**Sources**: chapter5.pdf §§125–130, figures26-29.pdf (figure 29)
+**Sources**: chapter5 §§125–130, figures26-29 (figure 29)
 
 **Last updated**: 2026-04-25
 
@@ -27,13 +27,13 @@ $$\tan p = \tan q - \frac{CG^2}{CM^2}\tan q$$
 combined with $CM^2 + CK^2 = CG^2 + CE^2$ (from §119) and $CK \cdot CM = CG \cdot CE \sin q$ (the equal-parallelogram theorem of §117), gives explicit lengths:
 $$CM + CK = \sqrt{CG^2 + 2\,CG \cdot CE \sin q + CE^2},\qquad CM - CK = \sqrt{CG^2 - 2\,CG\cdot CE \sin q + CE^2}.$$
 
-> It follows that the two conjugate diameters are indeed orthogonal. (source: chapter5.pdf, §125)
+> It follows that the two conjugate diameters are indeed orthogonal. (source: chapter5, §125)
 
 That is, given any conjugate pair, one can compute the unique pair that is also orthogonal.
 
 ## Naming and the equation $y^2 = b^2 - (b^2/a^2)x^2$ (§126, figure 29)
 
-> Let $CA$ and $CE$ be two orthogonal semidiameters of a conic section, as in figure 29. These are usually called the **PRINCIPAL DIAMETERS**, and they meet at the center in a right angle. (source: chapter5.pdf, §126)
+> Let $CA$ and $CE$ be two orthogonal semidiameters of a conic section, as in figure 29. These are usually called the **PRINCIPAL DIAMETERS**, and they meet at the center in a right angle. (source: chapter5, §126)
 
 Take them as the coordinate axes, with $CP = x$, $PM = y$. The center-form equation $y^2 = \alpha - \beta x^2$ (from [[center-of-conic]] §110) specializes to: at $x = 0$, $y = \pm\sqrt{\alpha}$, so $\sqrt{\alpha} = CE = b$, giving $\alpha = b^2$; and at $y = 0$, $\beta x^2 = b^2$ gives $x = \pm\sqrt{b^2/\beta}$, so $\sqrt{b^2/\beta} = CA = a$, giving $\beta = b^2/a^2$.
 
@@ -43,7 +43,7 @@ Symmetry: the equation is unchanged under $x \to -x$ and $y \to -y$, so the coni
 
 ## Circle as a special case (§127)
 
-> If $b = a$, or $CE = Ca$, then $CM = \sqrt{b^2} = b = a$. In this case all straight lines which join the center to the curve are equal to each other. This is the property of a circle. (source: chapter5.pdf, §127)
+> If $b = a$, or $CE = Ca$, then $CM = \sqrt{b^2} = b = a$. In this case all straight lines which join the center to the curve are equal to each other. This is the property of a circle. (source: chapter5, §127)
 
 When the two principal semidiameters are equal, every diameter is its own conjugate, every diameter is principal, and every radius equals $a$. The equation collapses to $x^2 + y^2 = a^2$ — the circle.
 
@@ -66,7 +66,7 @@ $$DM = a - \frac{x\sqrt{a^2 - b^2}}{a} = AC - \frac{CD \cdot CP}{AC}.$$
 
 ## The vertices, latus rectum, semiparameter (§129)
 
-> Due to the special properties which these points $D$ possess, these points on the principal diameter are worthy of the most careful attention. They have many other outstanding properties and for this reason they have been given particular names. They are called either the **FOCI** or the **NAVELS** of the conic section. (source: chapter5.pdf, §129)
+> Due to the special properties which these points $D$ possess, these points on the principal diameter are worthy of the most careful attention. They have many other outstanding properties and for this reason they have been given particular names. They are called either the **FOCI** or the **NAVELS** of the conic section. (source: chapter5, §129)
 
 Names introduced in §129:
 - The principal diameter $a$ on which the foci lie is the **principal** or **transverse axis**.
@@ -96,7 +96,7 @@ This is the conic in **focal polar form**. Expanding:
 - Parabola ($d = c$, the focus-to-vertex distance equals the semilatus rectum): denominator becomes $d$ — $DM = c$ — a circle? No, the limiting case where the constant term $cd$ swamps, but actually here the formula degenerates and one returns to a different parametrization. (Chapter 7 will address the parabolic case separately.)
 - Hyperbola ($d < c$): $d - c < 0$ — the denominator can vanish at $\cos v = d/(d-c)$, which is where the curve recedes to infinity along the asymptote.
 
-> $\cos v = \frac{d(DM - DG)}{(d - c)DM}$. (source: chapter5.pdf, §130)
+> $\cos v = \frac{d(DM - DG)}{(d - c)DM}$. (source: chapter5, §130)
 
 This is the equation that — almost word-for-word — appears in Newton's *Principia* as the description of an orbit. With $D$ as the gravitating body's location, $v$ as the *true anomaly*, and the ratio $(d-c)/d$ acting as the *eccentricity*, this is the orbit equation of Keplerian dynamics.
 

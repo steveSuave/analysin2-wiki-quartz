@@ -2,7 +2,7 @@
 
 **Summary**: Euler's local classification of singular points on an algebraic curve, derived from collisions between consecutive real roots of the discriminant $P^2 - QR$. Two roots merging produces either a node (double point) or a vanishing oval that becomes a conjugate point; three give a cusp; four or more produce composites — joined ovals, node-on-cusp, twin cusps. A node is the same thing as a double point because any straight line through it cuts the curve in two points there. Triple points arise when a node is hit by a third branch; in general, multiple points are vanishing ovals, double points, or cusps stacked.
 
-**Sources**: `raw/chapter12.pdf` (§§281–282). Figures 52, 53 (in `figures51-54.pdf`).
+**Sources**: `chapter12` (§§281–282). Figures 52, 53 (in `figures51-54`).
 
 **Last updated**: 2026-05-04.
 

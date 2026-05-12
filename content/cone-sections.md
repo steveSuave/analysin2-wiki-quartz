@@ -2,7 +2,7 @@
 
 **Summary**: §§68–80 of the Appendix on Surfaces. The algebraic Apollonius. Working from the canonical scalene cone $m^2 n^2 z^2 = m^2 y^2 + n^2 x^2$ with vertex at the origin (figure 134), every plane section is derived by direct substitution and classified by sign of $(\cos\phi)^2 - m^2(\sin\phi)^2$: **parabola** at the borderline $\tan\phi = 1/m$ (§73), **ellipse** when $\tan\phi < 1/m$ (§74) with a subcontrary-circle condition $\sin\phi = \sqrt{n^2 - m^2}/(n\sqrt{1 + m^2})$, **hyperbola** when $\tan\phi > 1/m$ (§75). The right cone is the $m = n$ specialization; the equilateral hyperbola appears at the boundary $m^2 + n^2 = m^2 n^2$.
 
-**Sources**: `raw/appendix3.pdf`, §§68–80. Figures 134–137 in `raw/figures133-134.pdf` and `raw/figures135-137.pdf`.
+**Sources**: `appendix3`, §§68–80. Figures 134–137 in `figures133-134` and `figures135-137`.
 
 **Last updated**: 2026-05-12.
 
@@ -10,7 +10,7 @@
 
 ## §68 — Equation of the cone (figure 134)
 
-Cone with vertex $O$ at the origin and axis $Oc$ perpendicular to the base. Let $ab, ef$ be parallel to the principal axes of any section perpendicular to the axis with $OP = z, PQ = y, QM = z$ (relabelling). With $ac = bc = mz$ and $ec = fc = nz$ (proportional semiaxes), the surface satisfies (source: appendix3.pdf, §68):
+Cone with vertex $O$ at the origin and axis $Oc$ perpendicular to the base. Let $ab, ef$ be parallel to the principal axes of any section perpendicular to the axis with $OP = z, PQ = y, QM = z$ (relabelling). With $ac = bc = mz$ and $ec = fc = nz$ (proportional semiaxes), the surface satisfies (source: appendix3, §68):
 $$
 m^2 n^2 z^2 = m^2 y^2 + n^2 x^2 .
 $$
@@ -26,7 +26,7 @@ Substituting $x = a$ (perpendicular to one base axis) gives
 $$
 m^2 n^2 z^2 = m^2 y^2 + n^2 a^2 ,
 $$
-a **hyperbola** with center on $Pp$, transverse semiaxis $a/m$, conjugate semiaxis $na/m$. The same for $y = $ const (source: appendix3.pdf, §69).
+a **hyperbola** with center on $Pp$, transverse semiaxis $a/m$, conjugate semiaxis $na/m$. The same for $y = $ const (source: appendix3, §69).
 
 ## §§70–71 — Section perpendicular to the base, oblique to both base axes (figure 135)
 
@@ -34,7 +34,7 @@ The cutting plane meets the base $AEBF$ in $BE$ with $OB = a, OE = b$. Following
 $$
 m^2 n^2 c^2 z^2 = (m^2 b^2 + n^2 a^2) u^2 + \frac{m^2 n^2 a^2 b^2 c^2}{m^2 b^2 + n^2 a^2} ,\qquad c = \sqrt{a^2 + b^2} .
 $$
-Hyperbola with center $G$, transverse semiaxis $Ga = ab/\sqrt{m^2 b^2 + n^2 a^2}$, conjugate semiaxis $mnabc/(m^2 b^2 + n^2 a^2)$, asymptote angle $\arctan(mnc/\sqrt{n^2 b^2 + m^2 a^2})$ (source: appendix3.pdf, §71). Equilateral hyperbola when $m^2 n^2 = m^2 b^2 + n^2 a^2$, i.e. $b/a = \tan\angle OBE = (n\sqrt{m^2 - 1})/(m\sqrt{1 - n^2})$.
+Hyperbola with center $G$, transverse semiaxis $Ga = ab/\sqrt{m^2 b^2 + n^2 a^2}$, conjugate semiaxis $mnabc/(m^2 b^2 + n^2 a^2)$, asymptote angle $\arctan(mnc/\sqrt{n^2 b^2 + m^2 a^2})$ (source: appendix3, §71). Equilateral hyperbola when $m^2 n^2 = m^2 b^2 + n^2 a^2$, i.e. $b/a = \tan\angle OBE = (n\sqrt{m^2 - 1})/(m\sqrt{1 - n^2})$.
 
 ## §§72–75 — Section oblique to the axis, perpendicular to $AB$ (figure 136)
 

@@ -2,7 +2,7 @@
 
 **Summary**: Euler's weakening of similarity. If abscissa and ordinate are scaled by *different* ratios — $x \mapsto X/m, y \mapsto Y/n$ with $m \neq n$ — the resulting curves are no longer similar, but they share order, genus, and many qualitative properties. Headline example: every ellipse is affine to a circle, and every two ellipses are affine to each other. Unlike similarity, affinity is **not intrinsic to the curve** but depends on the chosen axis.
 
-**Sources**: `raw/chapter18.pdf` §§442–446.
+**Sources**: `chapter18` §§442–446.
 
 **Last updated**: 2026-05-12.
 

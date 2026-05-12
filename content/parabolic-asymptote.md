@@ -2,7 +2,7 @@
 
 **Summary**: When the highest member factorises as $P = (ay - bx)^2 M$, the curve coincides at infinity with a parabola whose axis is the asymptote direction $y/x = b/a$. After rotating coordinates to align with the asymptote ($t = (ax + by)/g$, $u = (ay - bx)/g$, with $g = \sqrt{a^2 + b^2}$), the asymptotic equation reads $u^2 + At/g + B/g^2 = 0$ — a parabola, generically. Three degenerations arise when $A = 0$: parallel-line asymptotes, a bounded curve, or a hyperbolic curvilinear asymptote $u^2 = -C/(g^3 t)$ requiring deeper case analysis.
 
-**Sources**: chapter7.pdf (§§178-184)
+**Sources**: chapter7 (§§178-184)
 
 **Last updated**: 2026-04-28
 

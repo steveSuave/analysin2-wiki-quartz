@@ -2,7 +2,7 @@
 
 **Summary**: §§108–112 of the Appendix on Surfaces. The conditions for a second-order surface to lie in a bounded region — i.e., its asymptotic cone to be complex (reduced to the vertex). Three inequalities $4\alpha\zeta > \gamma^2$, $4\alpha\delta > \beta^2$, $4\delta\zeta > \epsilon^2$ together with $\alpha\epsilon^2 + \delta\gamma^2 + \zeta\beta^2 < \beta\gamma\epsilon + 4\alpha\delta\zeta$. The borderline equality $=$ in the fourth condition gives the **intermediate case** (§112), the threshold between bounded and going-to-infinity, where the cone degenerates to two asymptotic planes — the source of Genera 4, 5, 6.
 
-**Sources**: `raw/appendix5.pdf`, §§108–112.
+**Sources**: `appendix5`, §§108–112.
 
 **Last updated**: 2026-05-12.
 
@@ -45,7 +45,7 @@ $$
 $$
 This is the fourth, and crucial, condition. Assuming $\alpha > 0$ for normalization (no loss of generality), the other three conditions automatically imply $\delta, \zeta > 0$ as well.
 
-> A surface of the second order is confined to a bounded region if in its equation the four following conditions are satisfied. (source: appendix5.pdf, §110)
+> A surface of the second order is confined to a bounded region if in its equation the four following conditions are satisfied. (source: appendix5, §110)
 
 The sphere $x^2 + y^2 + z^2 = a^2$ has $\alpha = \delta = \zeta = 1$ and $\beta = \gamma = \epsilon = 0$, so all four conditions hold. More generally any equation $\alpha z^2 + \delta y^2 + \zeta x^2 = a^2$ with all three coefficients positive is bounded.
 
@@ -65,7 +65,7 @@ factors — the homogeneous cone equation now has **two linear factors**, which 
 - **Real**: the surface is **Genus 5** (parabolic hyperboloid with two intersecting asymptotic planes).
 - **Equal** (a perfect square): the surface is **Genus 6** (parabolic cylinder, see [[parabolic-cylinder-quadric]]).
 
-> This threefold diversity gives the three genera of surfaces which go to infinity. Thus we have all together five genera of second order surfaces. (source: appendix5.pdf, §112)
+> This threefold diversity gives the three genera of surfaces which go to infinity. Thus we have all together five genera of second order surfaces. (source: appendix5, §112)
 
 (Plus the bounded ellipsoid family for a total of six — Euler's count.)
 

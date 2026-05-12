@@ -2,7 +2,7 @@
 
 **Summary**: Construction of linear and quadratic equations as intersections of low-order curves. A linear equation $z = ab(d - c)/(bc + ad)$ is realized by two crossing lines (§488, figure 97); the general quadratic $Az^2 + Bz + C = 0$ is realized by the intersection of a straight line and a circle (§§489–491, figure 98), and the simplest case $b = 0$ reduces it to a circle on the axis with center at $z = -B/(2A)$ — geometric form of the quadratic formula.
 
-**Sources**: `raw/chapter20.pdf` (§§488–491); figures 97, 98 in `raw/figures94-98.pdf`.
+**Sources**: `chapter20` (§§488–491); figures 97, 98 in `figures94-98`.
 
 **Last updated**: 2026-05-12.
 

@@ -2,7 +2,7 @@
 
 **Summary**: Having classified second-order lines into ellipse/parabola/hyperbola in [[chapter-6-on-the-subdivision-of-second-order-lines-into-genera]] by reading off behavior at infinity from the leading coefficients, Euler now generalises to algebraic curves of *any* order. The principle is unchanged but more powerful: writing the equation as $P + Q + R + S + \cdots = 0$ in members of descending degree, the highest member $P$ alone decides whether and how the curve escapes to infinity. Branches at infinity exist iff $P$ has a real linear factor of the form $ay - bx$; the *multiplicity* of such factors determines the *type* of asymptote — straight line (multiplicity 1), parabolic (multiplicity 2), curvilinear of order $k$ (multiplicity $k$). The chapter is a complete catalog through multiplicity 4, with a general principle stated for higher multiplicities. The actual *shape* of the resulting curvilinear asymptotes is deferred to chapter 8.
 
-**Sources**: chapter7.pdf
+**Sources**: chapter7
 
 **Last updated**: 2026-04-28
 

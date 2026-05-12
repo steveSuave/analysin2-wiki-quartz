@@ -2,7 +2,7 @@
 
 **Summary**: The starting point of [[chapter-16-on-finding-curves-from-properties-of-the-ordinate]] (§§364–366). For any curve $y^2 - Py + Q = 0$ with $P, Q$ non-irrational in $x$, the two ordinates for each abscissa have sum $P$ and product $Q$ (Vieta). Constancy of the sum gives a diameter, constancy of the product gives the chord-product property, and §365 packages all four conic species under one family. §366 records Pierre Variot's prize-winning property of central conics.
 
-**Sources**: `raw/chapter16.pdf` (§§364–366). Figure 19 (in `figures19-22.pdf`, hyperbola with asymptote as axis), figure 77 (in `figures76-80.pdf`, central conic with $\pi/4$ chords).
+**Sources**: `chapter16` (§§364–366). Figure 19 (in `figures19-22`, hyperbola with asymptote as axis), figure 77 (in `figures76-80`, central conic with $\pi/4$ chords).
 
 **Last updated**: 2026-05-11.
 
@@ -54,7 +54,7 @@ For any central conic $AEBF$ with principal axes $AB$ and $EF$ (figure 77), draw
 
 $$m h \cdot n h \;=\; p h \cdot q h.$$
 
-In particular, taking the two lines $PQ$ and $MN$ through the center $C$ at $\pm \pi/4$: $MC \cdot NC = PC \cdot QC$. Since this holds for every interior point $h$, any pair of parallel translates of the two $\pi/4$ chords inherits the same equal-rectangle relation. Pierre Variot won an Académie prize for this theorem, hence the "prize-winning" tag (source: chapter16.pdf, §366).
+In particular, taking the two lines $PQ$ and $MN$ through the center $C$ at $\pm \pi/4$: $MC \cdot NC = PC \cdot QC$. Since this holds for every interior point $h$, any pair of parallel translates of the two $\pi/4$ chords inherits the same equal-rectangle relation. Pierre Variot won an Académie prize for this theorem, hence the "prize-winning" tag (source: chapter16, §366).
 
 A weaker variant of the same property: if $MN$ and $PQ$ are drawn at the *same* angle to $AB$ (so $PCA = NCA$, hence $CP = CN$), then again $mh \cdot hn = ph \cdot hq$. This case is just the chord-rectangle property of [[chord-rectangle-property]] applied to two equally-inclined chords; the genuine prize property is the $\pi/4$ specialization.
 

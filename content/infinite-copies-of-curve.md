@@ -2,7 +2,7 @@
 
 **Summary**: A single equation can encode an entire infinite family of *congruent* copies of one curve, placed in the plane according to some law (a directrix, a rotation, or both). The technique is to write the curve in body-fixed coordinates $(t, u)$ and substitute the rigid-motion expressions for $t, u$ in terms of laboratory coordinates $(z, y)$ and a varying constant $a$. Examples: circles of fixed radius with vertices on a directrix (figure 90); rotated copies around a center (figure 91); the most general "vertex on directrix + rotating axis" hybrid (figure 92); meridian circles through a fixed point (figure 93).
 
-**Sources**: `raw/chapter18.pdf` §§448–456; figures 90–93 in `raw/figures90-93.pdf`.
+**Sources**: `chapter18` §§448–456; figures 90–93 in `figures90-93`.
 
 **Last updated**: 2026-05-12.
 

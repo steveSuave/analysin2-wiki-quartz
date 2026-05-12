@@ -2,7 +2,7 @@
 
 **Summary**: After fifteen chapters of *classifying* curves, Euler turns to the *relations between curves*: when do two equations describe the same shape up to scale (**similarity**), up to independent horizontal and vertical scalings (**affinity**), or up to rigid motion (**equal curves in different positions**)? The answer hinges on what Euler calls *thread constants* — the dimensional bookkeeping of an equation. A single equation with a varying constant always describes either an infinite family of similar curves, or an infinite family of congruent copies positioned along a directrix.
 
-**Sources**: `raw/chapter18.pdf` (§§435–456); figures 88–89 in `raw/figures86-89.pdf`; figures 90–93 in `raw/figures90-93.pdf`.
+**Sources**: `chapter18` (§§435–456); figures 88–89 in `figures86-89`; figures 90–93 in `figures90-93`.
 
 **Last updated**: 2026-05-12.
 

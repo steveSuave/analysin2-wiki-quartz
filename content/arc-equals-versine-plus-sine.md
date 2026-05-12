@@ -2,7 +2,7 @@
 
 **Summary**: Problem VI of chapter 22 (§536, figure 116). In semicircle $AEB$ find arc $AE$ equal to the sum of versine $AD$ and sine $DE$. Algebraic reduction via the half-angle product identity $1 + \cos s + \sin s = 2\sqrt 2 \cos\tfrac{s}{2}\cos(45^\circ - \tfrac{s}{2})$ tames the equation; [[false-position-method]] gives $AE = 138^\circ\ 11'\ 53''$.
 
-**Sources**: `raw/chapter22.pdf`, §536. Figure 116 (`raw/figures115-118.pdf` p. 493).
+**Sources**: `chapter22`, §536. Figure 116 (`figures115-118` p. 493).
 
 **Last updated**: 2026-05-12.
 

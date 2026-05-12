@@ -2,7 +2,7 @@
 
 **Summary**: §§323–331. The §305 derivation of the [[osculating-parabola|osculating parabola]] assumes a *simple* point: $A$ and $B$ not both zero. When $A = B = 0$ — the [[singular-points-by-jet|case of a multiple point]], figure 56 — Euler treats each branch through $M$ separately. For a double point, each branch reduces to a leading equation $r = \alpha s^2 + \beta s^3 + \cdots$ and the simple-point analysis applies branch-by-branch. When two or more branches share the same tangent, the leading equation is $r^j = \alpha s^n + \cdots$ with $j \geq 2$. The branch is then of **order $j$**, and the relation between $n$ and $j$ classifies the local picture into a small zoo: cusps (figure 63), pairs of internally or externally tangent circular arcs (figures 64, 65), and higher-order analogues.
 
-**Sources**: `raw/chapter14.pdf` (§§323–331). Figures 56, 63, 64, 65 (in `figures55-60.pdf`, `figures61-67.pdf`).
+**Sources**: `chapter14` (§§323–331). Figures 56, 63, 64, 65 (in `figures55-60`, `figures61-67`).
 
 **Last updated**: 2026-05-11.
 

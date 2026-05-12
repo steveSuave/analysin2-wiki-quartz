@@ -2,7 +2,7 @@
 
 **Summary**: Euler's catalogue of the principal transcendental curves. After 20 chapters spent entirely on algebraic curves, he turns to the curves whose defining equation cannot be brought to polynomial form. Five clusters: definition and intercendental/complex-exponent curves (§§506–511); the logarithmic curve with its paradoxes (§§512–517); exponential curves (§§518–519); the circular-arc curves — sine line, tangent line, cycloid, epicycloid, $y = \arccos\log z$ — (§§520–525); spirals (§§526–528).
 
-**Sources**: chapter21.pdf, figures99-102.pdf, figures103-105.pdf, figures106-108.pdf, figures109-110.pdf, figures111-114.pdf.
+**Sources**: chapter21, figures99-102, figures103-105, figures106-108, figures109-110, figures111-114.
 
 **Last updated**: 2026-05-12
 

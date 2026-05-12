@@ -2,7 +2,7 @@
 
 **Summary**: §§523–524. Curves traced by a point on (or extending from) a circle that rolls around the outside (epicycloid) or inside (hypocycloid) of a stationary circle. Parametric equations $z = (a+c)\cos(s/c) + b\cos((a+c)s/(ac))$ and $y$ analogue with sines. Algebraic when $(a+c)/a$ is rational; transcendental otherwise. Special case $b = -(a+c)$ collapses to a curve through the center; $c = 2a$ yields the sixth-degree curve $(z^2+y^2)^3 - 2f^2(z^2+y^2)^2 + f^4 z^2 = 0$. Drawn as figure 106.
 
-**Sources**: chapter21.pdf §§523–524, figures106-108.pdf (figure 106).
+**Sources**: chapter21 §§523–524, figures106-108 (figure 106).
 
 **Last updated**: 2026-05-12
 
@@ -38,7 +38,7 @@ $$\boxed{\,z = (a+c)\cos\frac{z'}{c} + b\cos\frac{(a+c)z'}{ac},\quad y = (a+c)\s
 
 ## When is it algebraic? (§523)
 
-> It should be clear that if $(a+c)/a$ is a rational number, then because of the commensurability of the angle $z/c$ and $(a+c)z/(ac)$, the unknown quantity $z$ can be eliminated so that it is possible to find an algebraic equation in $z$ and $y$. In the other cases the curve described in this way will be transcendental. (source: chapter21.pdf, §523)
+> It should be clear that if $(a+c)/a$ is a rational number, then because of the commensurability of the angle $z/c$ and $(a+c)z/(ac)$, the unknown quantity $z$ can be eliminated so that it is possible to find an algebraic equation in $z$ and $y$. In the other cases the curve described in this way will be transcendental. (source: chapter21, §523)
 
 This is the central observation: rational ratio $\Rightarrow$ algebraic curve (the moving circle closes up after finitely many rotations); irrational $\Rightarrow$ transcendental (the path never closes).
 
@@ -46,7 +46,7 @@ This is the central observation: rational ratio $\Rightarrow$ algebraic curve (t
 
 ## Hypocycloid case
 
-> Here note that if we take $a$ to be negative, then the result will be a hypocycloid, since the moving circle lies inside the stationary circle. (source: chapter21.pdf, §523)
+> Here note that if we take $a$ to be negative, then the result will be a hypocycloid, since the moving circle lies inside the stationary circle. (source: chapter21, §523)
 
 So the same formulas, with $a < 0$, describe the hypocycloid. *Proper* epicycloids/hypocycloids take $b = a$ (point on the circumference); $b \neq a$ gives the **epitrochoid/hypotrochoid**.
 
@@ -86,7 +86,7 @@ $$\boxed{\,(z^2+y^2)^3 - 2f^2(z^2+y^2)^2 + f^4 z^2 = 0.\,}$$
 
 A sextic, hence **algebraic** for this rational-ratio case (consistent with $(a+c)/a = 3$). Euler closes:
 
-> Since we are now concerned with transcendental rather than algebraic curves, we will leave this topic and move on to curves whose construction requires both logarithms and circular arcs. (source: chapter21.pdf, §524)
+> Since we are now concerned with transcendental rather than algebraic curves, we will leave this topic and move on to curves whose construction requires both logarithms and circular arcs. (source: chapter21, §524)
 
 ## Figures
 

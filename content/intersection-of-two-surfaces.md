@@ -2,7 +2,7 @@
 
 **Summary**: §§137–138 of the Appendix on Surfaces. Given two surfaces $F_1(x, y, z) = 0, F_2(x, y, z) = 0$ in three coordinates, the intersection is found by **eliminating one variable** between the two equations. The result is an equation in the other two, giving the **projection** of the intersection onto the coordinate plane spanned by them. Special case: surface meets plane $\alpha z + \beta y + \gamma x = f$ — substitute $z = (f - \beta y - \gamma x)/\alpha$ to get the section equation, identical to the [[oblique-plane-section-method]].
 
-**Sources**: `raw/appendix6.pdf`, §§137–138.
+**Sources**: `appendix6`, §§137–138.
 
 **Last updated**: 2026-05-12.
 
@@ -10,13 +10,13 @@
 
 ## §137 — Setup
 
-> Just as the intersection of two planes is a straight line, so the intersection of two surfaces is either a straight line or a curve, which may lie on a plane or it may not. Whatever kind it may be, each of its points must lie on both surfaces, so that it will satisfy both equations. (source: appendix6.pdf, §137)
+> Just as the intersection of two planes is a straight line, so the intersection of two surfaces is either a straight line or a curve, which may lie on a plane or it may not. Whatever kind it may be, each of its points must lie on both surfaces, so that it will satisfy both equations. (source: appendix6, §137)
 
 So a point $(x, y, z)$ lies on the intersection iff it satisfies both surface equations simultaneously. Two equations in three variables yield a 1D locus.
 
 ## §138 — Elimination procedure
 
-> Suppose we are given two surfaces which intersect each other, each expressed by an equation in three coordinates with respect to the same set of principal axes. Thus we have two equations in the three coordinates $x, y$ and $z$. If we eliminate one of these coordinates, we have an equation in the two other variables which gives the projection of the intersection onto the plane determined by these two coordinates. (source: appendix6.pdf, §138)
+> Suppose we are given two surfaces which intersect each other, each expressed by an equation in three coordinates with respect to the same set of principal axes. Thus we have two equations in the three coordinates $x, y$ and $z$. If we eliminate one of these coordinates, we have an equation in the two other variables which gives the projection of the intersection onto the plane determined by these two coordinates. (source: appendix6, §138)
 
 Eliminate $z$ (using a resultant or substitution) → equation $E(x, y) = 0$, the projection onto plane $xy$.
 Eliminate $y$ → equation $E'(x, z) = 0$, the projection onto plane $xz$.

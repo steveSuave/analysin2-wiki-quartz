@@ -2,7 +2,7 @@
 
 **Summary**: §§97–100 of the Appendix on Surfaces. **First-order surfaces are exactly planes** (§§96–98) — the 3D analogue of [[straight-line-equation]]. Given the plane $\alpha x + \beta y + \gamma z = a$, Euler then computes its angles of inclination to all three coordinate planes (§§99–100, figure 142): the tangent of the inclination to the plane $APQ$ is $-\sqrt{\alpha^2 + \beta^2}/\gamma$, with cyclic versions $-\sqrt{\alpha^2 + \gamma^2}/\beta$ and $-\sqrt{\beta^2 + \gamma^2}/\alpha$. These are the **direction-cosine** computations in elementary 3D analytic geometry.
 
-**Sources**: `raw/appendix4.pdf`, §§97–100. Figure 142 in `raw/figures142-144.pdf`.
+**Sources**: `appendix4`, §§97–100. Figure 142 in `figures142-144`.
 
 **Last updated**: 2026-05-12.
 
@@ -10,7 +10,7 @@
 
 ## §§96–98 — Planes = first-order surfaces
 
-> A surface whose intersection with a plane is always a straight line must be a plane. (source: appendix4.pdf, §97)
+> A surface whose intersection with a plane is always a straight line must be a plane. (source: appendix4, §97)
 
 The argument:
 

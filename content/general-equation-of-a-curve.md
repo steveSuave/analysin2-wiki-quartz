@@ -2,7 +2,7 @@
 
 **Summary**: The single equation in two coordinates $t, u$ obtained by substituting the full rigid motion $x = mu + nt - f$, $y = nu - mt - g$ (with $m^2 + n^2 = 1$) into a curve's equation. It contains four free parameters $f, g, m, n$ and therefore subsumes every equation of the curve in any orthogonal coordinate system. Equivalence of two equations — i.e., whether they represent the same curve — reduces to solving for these parameters.
 
-**Sources**: chapter2.pdf
+**Sources**: chapter2
 
 **Last updated**: 2026-04-24
 
@@ -16,7 +16,7 @@ $$
 x = mu + nt - f, \qquad y = nu - mt - g, \qquad m^2 + n^2 = 1
 $$
 
-produces an equation in $t, u$ that holds in any rotated-and-translated orthogonal coordinate system (see [[coordinate-transformations]]). Since no axis $rs$ "lying in the same plane with the curve can be conceived which is not included in this last determination" (source: chapter2.pdf, §35), every possible orthogonal equation of $LM$ appears as a specialization. For this reason Euler calls the resulting equation in $t, u, f, g, m, n$ the **general equation** of the curve.
+produces an equation in $t, u$ that holds in any rotated-and-translated orthogonal coordinate system (see [[coordinate-transformations]]). Since no axis $rs$ "lying in the same plane with the curve can be conceived which is not included in this last determination" (source: chapter2, §35), every possible orthogonal equation of $LM$ appears as a specialization. For this reason Euler calls the resulting equation in $t, u, f, g, m, n$ the **general equation** of the curve.
 
 The general equation is not a new equation in the usual sense — it is the original equation with four auxiliary symbols held formal, to be specialized by choice.
 
@@ -70,7 +70,7 @@ The two values agree, so the linear terms match.
 
 **Match the constant.** The transformed equation has constant $16 g^2 + 16 a f = 16 a^2 + 16 a f$, the target has constant $0$. This gives $f = -a$. Since $f$ was not previously determined, no conflict arises.
 
-With $m = 3/5$, $n = 4/5$, $g = a$, $f = -a$ the two equations agree up to the overall factor $n^2 = 16/25$ (absorbed by the $n^2$-vs-$16$ scaling), so they define the same curve (source: chapter2.pdf, §36).
+With $m = 3/5$, $n = 4/5$, $g = a$, $f = -a$ the two equations agree up to the overall factor $n^2 = 16/25$ (absorbed by the $n^2$-vs-$16$ scaling), so they define the same curve (source: chapter2, §36).
 
 Geometrically: the target equation is the semicubical/parabolic curve $y^2 = ax$ (a parabola with axis along the $x$-direction) viewed from an orthogonal coordinate system rotated by angle $\arctan(3/4)$ and translated by $(f, g) = (-a, a)$.
 

@@ -2,7 +2,7 @@
 
 **Summary**: Chapter 7 catalogued *which* asymptotic curves arise from each multiplicity profile of real linear factors of the highest member $P$ but deferred their *shape*. Chapter 8 closes the loop in two complementary directions. (a) For every straight-line asymptote already found, refine it: take the simple-factor case $P = (ay - bx)M$, drop into rotated coordinates $(t, u)$, substitute $u = c$ everywhere except the leading term, and read off a sequence of curvilinear asymptotes $(u - c) + A/t^k = 0$ that approach the curve faster than the straight line itself. (b) Repeat the operation for double, triple, and higher factors, getting in each case a complete sub-classification of the resulting branches by $z = C/t^k$ shapes. The chapter ends with a worked 8-branch curve $y^3 x^2 (y - x) - xy(y^2 + x^2) + 1 = 0$ that exercises every case (single, double, triple factor) and a final §218 dichotomy: every infinite branch of an algebraic curve is either *hyperbolic* (converges to a straight line) or *parabolic* (does not), with infinitely many species in each class.
 
-**Sources**: chapter8.pdf, figures35-39.pdf (figures 35, 36, 37, 38, 39), figures40-43.pdf (figures 40, 41, 42, 43).
+**Sources**: chapter8, figures35-39 (figures 35, 36, 37, 38, 39), figures40-43 (figures 40, 41, 42, 43).
 
 **Last updated**: 2026-04-28
 

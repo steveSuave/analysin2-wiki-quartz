@@ -2,7 +2,7 @@
 
 **Summary**: Generalizes the conic-diameter / conic-center / chord-rectangle theorems of chapter 5 to cubics. Vieta on the general cubic gives a "diameter" line of points $O$ for which $LO = MO + NO$, a chord-product invariant $PL\cdot PM\cdot PN/(PB\cdot PC\cdot PD)$, and a three-asymptote sum rule $FL + GM = HN$. A genuine bisecting diameter exists only when the cubic is cut by parallel lines in two points; criteria are derived and applied to the sixteen species. Closes with the simplest oblique-coordinate equation for each species.
 
-**Sources**: `raw/chapter10.pdf` (§§239–259); figures 44, 45, 46, 47, 48 in `raw/figures44-46.pdf` and `raw/figures47-50.pdf`.
+**Sources**: `chapter10` (§§239–259); figures 44, 45, 46, 47, 48 in `figures44-46` and `figures47-50`.
 
 **Last updated**: 2026-05-02.
 
